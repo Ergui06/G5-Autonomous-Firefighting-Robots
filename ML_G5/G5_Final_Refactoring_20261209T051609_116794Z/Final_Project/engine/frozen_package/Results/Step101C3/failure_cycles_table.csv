@@ -1,0 +1,4 @@
+Controller,Full 25D,Without Thermal,Without Time,Without Memory
+DQN | Enhanced 25D,0,5,0,26
+QR-DQN | Enhanced 25D,4,8,5,27
+PPO | Enhanced 25D,3,28,2,7

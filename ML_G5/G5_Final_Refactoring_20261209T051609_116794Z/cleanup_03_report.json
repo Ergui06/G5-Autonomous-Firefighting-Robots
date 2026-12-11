@@ -1,0 +1,66 @@
+{
+  "project_root": "/content/drive/MyDrive/ML_G5/G5_Final_Refactoring_20261209T051609_116794Z/Final_Project",
+  "recovery_notebook": "/content/drive/MyDrive/ML_G5/G5_Final_Refactoring_20261209T051609_116794Z/Final_Project/notebooks/G5_One_Cell_Recovery.ipynb",
+  "recovery_module": "/content/drive/MyDrive/ML_G5/G5_Final_Refactoring_20261209T051609_116794Z/Final_Project/engine/recovery.py",
+  "recovery_module_sha256": "a2c739ad5e21ba5d8cb265277fa66a6c43387dafffdcf01d8c49432cc914b9a8",
+  "recovery_notebook_sha256": "29b989b4bb1f6b1531d9e43fc567b639ac22fe3245a8a45d27592771fd40bcf0",
+  "bootstrap_sha256": "8d6641462316e559abf141657dc7fd9bb2f599f595abb076e3b9edd47c11330d",
+  "independent_test_sha256": "247df7a2d18691a38350a88f8400e68c0d4f19a3ab32d8566324c67afbf7f72f",
+  "verification": {
+    "models_restored": 16,
+    "observation_action_checks": 16,
+    "demo_checks": 6,
+    "verified_files": 271,
+    "demo_results": [
+      {
+        "algorithm": "DQN",
+        "model": "Enhanced 25D",
+        "actions": 32,
+        "reversals": 4,
+        "success": true
+      },
+      {
+        "algorithm": "DQN",
+        "model": "Reward 25D",
+        "actions": 38,
+        "reversals": 0,
+        "success": true
+      },
+      {
+        "algorithm": "QR-DQN",
+        "model": "Enhanced 25D",
+        "actions": 80,
+        "reversals": 16,
+        "success": true
+      },
+      {
+        "algorithm": "QR-DQN",
+        "model": "Reward 25D",
+        "actions": 20,
+        "reversals": 0,
+        "success": true
+      },
+      {
+        "algorithm": "PPO",
+        "model": "Enhanced 25D",
+        "actions": 20,
+        "reversals": 0,
+        "success": true
+      },
+      {
+        "algorithm": "PPO",
+        "model": "Reward 25D",
+        "actions": 28,
+        "reversals": 0,
+        "success": true
+      }
+    ],
+    "training_performed": false
+  },
+  "independent_process_passed": true,
+  "historical_runtime_variables_required": false,
+  "model_weights_modified": false,
+  "environment_modified": false,
+  "training_performed": false,
+  "actual_colab_restart_test_completed": false
+}

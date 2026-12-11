@@ -1,0 +1,614 @@
+{
+  "environment": {
+    "rows": 10,
+    "cols": 10,
+    "cabinets": 12,
+    "max_actions": 200
+  },
+  "planner_checks": [
+    {
+      "seed": 200000,
+      "planner_actions": 11
+    },
+    {
+      "seed": 200001,
+      "planner_actions": 5
+    },
+    {
+      "seed": 200002,
+      "planner_actions": 10
+    },
+    {
+      "seed": 200003,
+      "planner_actions": 8
+    },
+    {
+      "seed": 200004,
+      "planner_actions": 2
+    },
+    {
+      "seed": 200005,
+      "planner_actions": 7
+    },
+    {
+      "seed": 200006,
+      "planner_actions": 15
+    },
+    {
+      "seed": 200007,
+      "planner_actions": 16
+    },
+    {
+      "seed": 200008,
+      "planner_actions": 17
+    },
+    {
+      "seed": 200009,
+      "planner_actions": 10
+    },
+    {
+      "seed": 200010,
+      "planner_actions": 10
+    },
+    {
+      "seed": 200011,
+      "planner_actions": 13
+    },
+    {
+      "seed": 200012,
+      "planner_actions": 9
+    },
+    {
+      "seed": 200013,
+      "planner_actions": 8
+    },
+    {
+      "seed": 200014,
+      "planner_actions": 14
+    },
+    {
+      "seed": 200015,
+      "planner_actions": 12
+    },
+    {
+      "seed": 200016,
+      "planner_actions": 8
+    },
+    {
+      "seed": 200017,
+      "planner_actions": 6
+    },
+    {
+      "seed": 200018,
+      "planner_actions": 13
+    },
+    {
+      "seed": 200019,
+      "planner_actions": 1
+    },
+    {
+      "seed": 200020,
+      "planner_actions": 9
+    },
+    {
+      "seed": 200021,
+      "planner_actions": 8
+    },
+    {
+      "seed": 200022,
+      "planner_actions": 5
+    },
+    {
+      "seed": 200023,
+      "planner_actions": 4
+    },
+    {
+      "seed": 200024,
+      "planner_actions": 13
+    },
+    {
+      "seed": 200025,
+      "planner_actions": 18
+    },
+    {
+      "seed": 200026,
+      "planner_actions": 7
+    },
+    {
+      "seed": 200027,
+      "planner_actions": 7
+    },
+    {
+      "seed": 200028,
+      "planner_actions": 11
+    },
+    {
+      "seed": 200029,
+      "planner_actions": 10
+    },
+    {
+      "seed": 200030,
+      "planner_actions": 14
+    },
+    {
+      "seed": 200031,
+      "planner_actions": 14
+    },
+    {
+      "seed": 200032,
+      "planner_actions": 9
+    },
+    {
+      "seed": 200033,
+      "planner_actions": 13
+    },
+    {
+      "seed": 200034,
+      "planner_actions": 12
+    },
+    {
+      "seed": 200035,
+      "planner_actions": 12
+    },
+    {
+      "seed": 200036,
+      "planner_actions": 6
+    },
+    {
+      "seed": 200037,
+      "planner_actions": 11
+    },
+    {
+      "seed": 200038,
+      "planner_actions": 4
+    },
+    {
+      "seed": 200039,
+      "planner_actions": 1
+    },
+    {
+      "seed": 200040,
+      "planner_actions": 2
+    },
+    {
+      "seed": 200041,
+      "planner_actions": 12
+    },
+    {
+      "seed": 200042,
+      "planner_actions": 15
+    },
+    {
+      "seed": 200043,
+      "planner_actions": 13
+    },
+    {
+      "seed": 200044,
+      "planner_actions": 2
+    },
+    {
+      "seed": 200045,
+      "planner_actions": 2
+    },
+    {
+      "seed": 200046,
+      "planner_actions": 13
+    },
+    {
+      "seed": 200047,
+      "planner_actions": 16
+    },
+    {
+      "seed": 200048,
+      "planner_actions": 2
+    },
+    {
+      "seed": 200049,
+      "planner_actions": 14
+    },
+    {
+      "seed": 300000,
+      "planner_actions": 5
+    },
+    {
+      "seed": 300001,
+      "planner_actions": 7
+    },
+    {
+      "seed": 300002,
+      "planner_actions": 14
+    },
+    {
+      "seed": 300003,
+      "planner_actions": 1
+    },
+    {
+      "seed": 300004,
+      "planner_actions": 8
+    },
+    {
+      "seed": 300005,
+      "planner_actions": 10
+    },
+    {
+      "seed": 300006,
+      "planner_actions": 12
+    },
+    {
+      "seed": 300007,
+      "planner_actions": 6
+    },
+    {
+      "seed": 300008,
+      "planner_actions": 12
+    },
+    {
+      "seed": 300009,
+      "planner_actions": 6
+    },
+    {
+      "seed": 300010,
+      "planner_actions": 12
+    },
+    {
+      "seed": 300011,
+      "planner_actions": 12
+    },
+    {
+      "seed": 300012,
+      "planner_actions": 13
+    },
+    {
+      "seed": 300013,
+      "planner_actions": 5
+    },
+    {
+      "seed": 300014,
+      "planner_actions": 6
+    },
+    {
+      "seed": 300015,
+      "planner_actions": 10
+    },
+    {
+      "seed": 300016,
+      "planner_actions": 14
+    },
+    {
+      "seed": 300017,
+      "planner_actions": 7
+    },
+    {
+      "seed": 300018,
+      "planner_actions": 15
+    },
+    {
+      "seed": 300019,
+      "planner_actions": 17
+    },
+    {
+      "seed": 300020,
+      "planner_actions": 8
+    },
+    {
+      "seed": 300021,
+      "planner_actions": 9
+    },
+    {
+      "seed": 300022,
+      "planner_actions": 14
+    },
+    {
+      "seed": 300023,
+      "planner_actions": 12
+    },
+    {
+      "seed": 300024,
+      "planner_actions": 12
+    },
+    {
+      "seed": 300025,
+      "planner_actions": 16
+    },
+    {
+      "seed": 300026,
+      "planner_actions": 10
+    },
+    {
+      "seed": 300027,
+      "planner_actions": 14
+    },
+    {
+      "seed": 300028,
+      "planner_actions": 12
+    },
+    {
+      "seed": 300029,
+      "planner_actions": 6
+    },
+    {
+      "seed": 300030,
+      "planner_actions": 9
+    },
+    {
+      "seed": 300031,
+      "planner_actions": 11
+    },
+    {
+      "seed": 300032,
+      "planner_actions": 7
+    },
+    {
+      "seed": 300033,
+      "planner_actions": 17
+    },
+    {
+      "seed": 300034,
+      "planner_actions": 13
+    },
+    {
+      "seed": 300035,
+      "planner_actions": 15
+    },
+    {
+      "seed": 300036,
+      "planner_actions": 8
+    },
+    {
+      "seed": 300037,
+      "planner_actions": 13
+    },
+    {
+      "seed": 300038,
+      "planner_actions": 8
+    },
+    {
+      "seed": 300039,
+      "planner_actions": 2
+    },
+    {
+      "seed": 300040,
+      "planner_actions": 2
+    },
+    {
+      "seed": 300041,
+      "planner_actions": 6
+    },
+    {
+      "seed": 300042,
+      "planner_actions": 11
+    },
+    {
+      "seed": 300043,
+      "planner_actions": 12
+    },
+    {
+      "seed": 300044,
+      "planner_actions": 13
+    },
+    {
+      "seed": 300045,
+      "planner_actions": 8
+    },
+    {
+      "seed": 300046,
+      "planner_actions": 9
+    },
+    {
+      "seed": 300047,
+      "planner_actions": 11
+    },
+    {
+      "seed": 300048,
+      "planner_actions": 4
+    },
+    {
+      "seed": 300049,
+      "planner_actions": 13
+    },
+    {
+      "seed": 300050,
+      "planner_actions": 10
+    },
+    {
+      "seed": 300051,
+      "planner_actions": 12
+    },
+    {
+      "seed": 300052,
+      "planner_actions": 3
+    },
+    {
+      "seed": 300053,
+      "planner_actions": 17
+    },
+    {
+      "seed": 300054,
+      "planner_actions": 13
+    },
+    {
+      "seed": 300055,
+      "planner_actions": 12
+    },
+    {
+      "seed": 300056,
+      "planner_actions": 8
+    },
+    {
+      "seed": 300057,
+      "planner_actions": 9
+    },
+    {
+      "seed": 300058,
+      "planner_actions": 11
+    },
+    {
+      "seed": 300059,
+      "planner_actions": 6
+    },
+    {
+      "seed": 300060,
+      "planner_actions": 19
+    },
+    {
+      "seed": 300061,
+      "planner_actions": 12
+    },
+    {
+      "seed": 300062,
+      "planner_actions": 20
+    },
+    {
+      "seed": 300063,
+      "planner_actions": 1
+    },
+    {
+      "seed": 300064,
+      "planner_actions": 3
+    },
+    {
+      "seed": 300065,
+      "planner_actions": 10
+    },
+    {
+      "seed": 300066,
+      "planner_actions": 6
+    },
+    {
+      "seed": 300067,
+      "planner_actions": 8
+    },
+    {
+      "seed": 300068,
+      "planner_actions": 18
+    },
+    {
+      "seed": 300069,
+      "planner_actions": 9
+    },
+    {
+      "seed": 300070,
+      "planner_actions": 6
+    },
+    {
+      "seed": 300071,
+      "planner_actions": 13
+    },
+    {
+      "seed": 300072,
+      "planner_actions": 13
+    },
+    {
+      "seed": 300073,
+      "planner_actions": 10
+    },
+    {
+      "seed": 300074,
+      "planner_actions": 8
+    },
+    {
+      "seed": 300075,
+      "planner_actions": 6
+    },
+    {
+      "seed": 300076,
+      "planner_actions": 13
+    },
+    {
+      "seed": 300077,
+      "planner_actions": 8
+    },
+    {
+      "seed": 300078,
+      "planner_actions": 8
+    },
+    {
+      "seed": 300079,
+      "planner_actions": 7
+    },
+    {
+      "seed": 300080,
+      "planner_actions": 5
+    },
+    {
+      "seed": 300081,
+      "planner_actions": 4
+    },
+    {
+      "seed": 300082,
+      "planner_actions": 14
+    },
+    {
+      "seed": 300083,
+      "planner_actions": 17
+    },
+    {
+      "seed": 300084,
+      "planner_actions": 11
+    },
+    {
+      "seed": 300085,
+      "planner_actions": 3
+    },
+    {
+      "seed": 300086,
+      "planner_actions": 3
+    },
+    {
+      "seed": 300087,
+      "planner_actions": 8
+    },
+    {
+      "seed": 300088,
+      "planner_actions": 13
+    },
+    {
+      "seed": 300089,
+      "planner_actions": 10
+    },
+    {
+      "seed": 300090,
+      "planner_actions": 12
+    },
+    {
+      "seed": 300091,
+      "planner_actions": 9
+    },
+    {
+      "seed": 300092,
+      "planner_actions": 4
+    },
+    {
+      "seed": 300093,
+      "planner_actions": 7
+    },
+    {
+      "seed": 300094,
+      "planner_actions": 10
+    },
+    {
+      "seed": 300095,
+      "planner_actions": 13
+    },
+    {
+      "seed": 300096,
+      "planner_actions": 5
+    },
+    {
+      "seed": 300097,
+      "planner_actions": 7
+    },
+    {
+      "seed": 300098,
+      "planner_actions": 13
+    },
+    {
+      "seed": 300099,
+      "planner_actions": 23
+    }
+  ],
+  "sb3_check_passed": true,
+  "split_layout_count": 150,
+  "training_performed": false,
+  "learned_model_evaluation_performed": false
+}

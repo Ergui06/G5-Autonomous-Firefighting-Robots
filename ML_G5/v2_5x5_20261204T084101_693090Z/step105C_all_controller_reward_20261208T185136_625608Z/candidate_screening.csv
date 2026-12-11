@@ -1,0 +1,4 @@
+Algorithm,Baseline_Success,Control_Success,Candidate_Success,Success_Change_pp,Baseline_Mean_Actions,Candidate_Mean_Actions,Baseline_Reversals,Candidate_Reversals,Baseline_Repeated_Blocks,Candidate_Repeated_Blocks,Decision
+DQN,30,30,30,0.0,25.366666666666667,52.666666666666664,0.16666666666666666,0.13333333333333333,0.3333333333333333,19.1,Pending independent review
+QR-DQN,29,28,29,0.0,46.0,46.06666666666667,9.233333333333333,0.13333333333333333,1.2333333333333334,19.266666666666666,Pending independent review
+PPO,26,27,29,10.0,113.96666666666667,43.56666666666667,0.0,0.0,74.56666666666666,1.9666666666666666,Pending independent review

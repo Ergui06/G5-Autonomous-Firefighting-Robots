@@ -1,0 +1,7 @@
+{
+  "file": "diagnostic_replay.mp4",
+  "bytes": 258224,
+  "sha256": "225b8f3ff7e5ad672118e1de751fb3d797b193a40cfcc48c0b5e53a860c59fdb",
+  "fps": 4,
+  "scope": "Playback of recorded grid actions, not physical-time fire dynamics."
+}

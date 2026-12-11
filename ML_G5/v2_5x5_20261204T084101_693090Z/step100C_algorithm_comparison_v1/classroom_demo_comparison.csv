@@ -1,0 +1,4 @@
+Controller,Room seed,Outcome,Actions,New fires at action 25,Remaining fires
+DQN | Enhanced 25D,1300024,SUCCESS,43,4,0
+QR-DQN | Enhanced 25D,1300024,SUCCESS,43,4,0
+PPO | Enhanced 25D,1300024,SUCCESS,40,4,0

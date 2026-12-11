@@ -1,0 +1,20 @@
+[
+  {
+    "controller": "DQN | Enhanced 25D",
+    "archive": "DQN_advanced_replays.json.gz",
+    "sha256": "7b1e516346a00391f4dd374f65d51a0d7990ed13642ae3c5e6165d5559a5ad60",
+    "episodes": 30
+  },
+  {
+    "controller": "QR-DQN | Enhanced 25D",
+    "archive": "QR-DQN_advanced_replays.json.gz",
+    "sha256": "cdd059b00d763f5794c3a34d2c8f481193d05db86bb9eba19ac72d2073339490",
+    "episodes": 30
+  },
+  {
+    "controller": "PPO | Enhanced 25D",
+    "archive": "PPO_advanced_replays.json.gz",
+    "sha256": "192ef2d5c158aba83f51a67a2426bee42d02e37bf9960f17dc4f17caccf6afe9",
+    "episodes": 30
+  }
+]

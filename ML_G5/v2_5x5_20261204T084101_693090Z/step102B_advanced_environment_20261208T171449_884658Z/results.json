@@ -1,0 +1,94 @@
+{
+  "tests": [
+    {
+      "Test": "7D observation compatibility",
+      "Result": "PASS"
+    },
+    {
+      "Test": "14D observation compatibility",
+      "Result": "PASS"
+    },
+    {
+      "Test": "25D observation compatibility",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Original room generation preserved",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Heat-triggered fan collapse",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Fallen fan blocks actual robot movement",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Distance sensor detects new obstacle",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Wooden furniture ignites while remaining an obstacle",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Progressive secondary fire spread",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Metal furniture and debris do not ignite",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Fan collapse deferred until robot leaves",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Adjacent furniture extinguishing",
+      "Result": "PASS"
+    },
+    {
+      "Test": "All fires extinguished means success",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Maximum total ignited cells respected",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Extinguished cells cannot reignite",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Stop preserves position but advances time",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Final fire extinguished on action 600",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Timeout with remaining fires",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Same seed and actions reproduce incident",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Reset clears dynamic fire and debris",
+      "Result": "PASS"
+    },
+    {
+      "Test": "Original package unchanged",
+      "Result": "PASS"
+    }
+  ],
+  "tests_passed": 21,
+  "package_integrity": "168/168 PASS",
+  "training_performed": false,
+  "original_models_modified": false,
+  "policy_evaluation_performed": false,
+  "advanced_source_sha256": "ddb20af5ae62c1ee2c424b2c73a285e1eff8ca3108600d817ebd211c59fd3cee"
+}

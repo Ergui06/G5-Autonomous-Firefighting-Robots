@@ -1,0 +1,3 @@
+Experiment,Initial success (%),Best success (%),Best checkpoint step,Final success (%),Mean checkpoint success (%),Lowest checkpoint success (%),Checkpoint success SD,Selected mean return,Final mean return,Final mean actions
+Control - Original reward,60.0,72.0,40000,68.0,58.666666666666664,32.0,13.743685418725535,-0.8532893342127926,-1.7645331634846146,205.08
+Candidate - Partial reward,60.0,60.0,50000,50.0,43.333333333333336,28.0,10.749676997731399,-1.724763519782948,-3.300137430880255,307.84

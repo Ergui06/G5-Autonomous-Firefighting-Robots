@@ -1,0 +1,8 @@
+Controller,Normal,Early accurate,Early outdated,Late accurate,Late outdated,No spread,Low density 8%,High density 18%
+DQN | Trained 7D,63.0,60.0,60.0,64.0,64.0,58.0,71.0,44.0
+DQN | Enhanced 25D,100.0,100.0,100.0,100.0,100.0,100.0,100.0,95.0
+QR-DQN | Trained 7D,65.0,61.0,61.0,66.0,66.0,59.0,73.0,46.0
+QR-DQN | Enhanced 25D,96.0,95.0,96.0,98.0,98.0,98.0,93.0,93.0
+PPO | Trained 7D,97.0,94.0,94.0,98.0,98.0,98.0,96.0,86.0
+PPO | Enhanced 25D,97.0,97.0,97.0,97.0,97.0,97.0,100.0,92.0
+Guard-only (corrected),100.0,100.0,100.0,100.0,100.0,100.0,100.0,100.0

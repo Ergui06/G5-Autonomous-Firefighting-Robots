@@ -1,0 +1,56 @@
+{
+  "selected_step": 200000,
+  "validation": [
+    {
+      "step": 20000,
+      "success": 1,
+      "mean_return": -2.5118701121164024
+    },
+    {
+      "step": 40000,
+      "success": 2,
+      "mean_return": -2.372991130703811
+    },
+    {
+      "step": 60000,
+      "success": 1,
+      "mean_return": -2.1867339988381933
+    },
+    {
+      "step": 80000,
+      "success": 8,
+      "mean_return": -1.5526485082049133
+    },
+    {
+      "step": 100000,
+      "success": 32,
+      "mean_return": 0.009744505296953134
+    },
+    {
+      "step": 120000,
+      "success": 40,
+      "mean_return": 0.38654924967136095
+    },
+    {
+      "step": 140000,
+      "success": 45,
+      "mean_return": 0.8678942026435651
+    },
+    {
+      "step": 160000,
+      "success": 47,
+      "mean_return": 1.062028528807142
+    },
+    {
+      "step": 180000,
+      "success": 46,
+      "mean_return": 0.9325593843034818
+    },
+    {
+      "step": 200000,
+      "success": 48,
+      "mean_return": 1.1627952603045042
+    }
+  ],
+  "sha256": "3014689603031b05edd1c77beba2ac85874f241d5f4eab4e5397b5622c2ebc72"
+}

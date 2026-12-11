@@ -1,0 +1,7 @@
+Algorithm,Baseline,Both success,Enhanced only success,Baseline only success,Both timeout,Success improvement (pp),Exact paired p-value
+DQN,Original,56,43,0,1,42.99999999999999,2.2737367544323206e-13
+DQN,Trained 7D,63,36,0,1,36.0,2.9103830456733704e-11
+QR-DQN,Original,52,47,0,1,47.0,1.4210854715202004e-14
+QR-DQN,Trained 7D,59,40,0,1,40.0,1.8189894035458565e-12
+PPO,Original,91,3,4,2,-1.0000000000000009,1.0
+PPO,Trained 7D,91,3,6,0,-3.0000000000000027,0.5078125

@@ -1,0 +1,9 @@
+Rank,Action_Budget,Success_Rate,Mean_Actions,Mean_Return,Decision
+1,300,98.33333333333333,37.736666666666665,1.0661630439873777,Selected according to predefined multi-criteria ranking
+2,800,98.33333333333333,48.61,0.9562941349658051,Equivalent ranked success performance but 10.87 additional mean actions
+3,400,98.0,40.68,1.0331940109271593,Lower overall success: 1 fewer successful missions
+4,500,98.0,43.053333333333335,1.0094725790453822,Lower overall success: 1 fewer successful missions
+5,600,98.0,45.443333333333335,0.9853469857085744,Lower overall success: 1 fewer successful missions
+6,700,98.0,47.7,0.9625360863242569,Lower overall success: 1 fewer successful missions
+7,200,97.66666666666667,36.596666666666664,1.0640793884985602,Lower overall success: 2 fewer successful missions
+8,100,96.0,33.596666666666664,1.0793162880599645,Lower overall success: 7 fewer successful missions

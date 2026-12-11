@@ -1,0 +1,7 @@
+Case,Handle timeout termination,Actual current setting,TimeLimit.truncated,Raw done,Stored timeout,Sampled done,Bootstrap multiplier,Immediate reward,Future value included
+Ordinary transition,True,True,False,0.0,0.0,0.0,1.0,-0.009999999776482582,True
+Ordinary transition,False,False,False,0.0,0.0,0.0,1.0,-0.009999999776482582,True
+Timeout at action 600,True,True,True,1.0,1.0,0.0,1.0,-0.009999999776482582,True
+Timeout at action 600,False,False,True,1.0,0.0,1.0,0.0,-0.009999999776482582,False
+Success at action 600,True,True,False,1.0,0.0,1.0,0.0,0.9900000095367432,False
+Success at action 600,False,False,False,1.0,0.0,1.0,0.0,0.9900000095367432,False

@@ -1,0 +1,13 @@
+{
+  "unique_rooms": 1000,
+  "total_episodes": 3000,
+  "successful_episodes": 2888,
+  "failed_episodes": 112,
+  "overall_success_rate": 96.26666666666667,
+  "rooms_with_failure": 105,
+  "all_success_rooms": 895,
+  "all_failed_rooms": 0,
+  "action_budget": 300,
+  "training_performed": false,
+  "elapsed_seconds": 90.85
+}

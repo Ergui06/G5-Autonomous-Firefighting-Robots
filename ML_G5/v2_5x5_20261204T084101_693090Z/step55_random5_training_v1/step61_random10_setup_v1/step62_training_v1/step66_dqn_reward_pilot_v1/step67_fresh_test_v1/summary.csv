@@ -1,0 +1,3 @@
+﻿policy,episodes,success,collision,fire_entry_attempt,timeout,successful_actions,mean_return
+Original DQN,100,86.0,0.0,0.0,14.000000000000002,10.325581395348838,0.7686978715650074
+Selected DQN pilot,100,76.0,0.0,0.0,24.0,9.657894736842104,0.4995702195672731

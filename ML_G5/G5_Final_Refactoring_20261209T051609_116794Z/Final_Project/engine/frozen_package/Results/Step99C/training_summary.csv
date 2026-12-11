@@ -1,0 +1,7 @@
+Algorithm,Seed,Initial validation (%),Best validation (%),Final validation (%),Selected checkpoint
+DQN,123,60.0,100.0,100.0,60000
+DQN,456,60.0,100.0,100.0,60000
+QR-DQN,123,60.0,96.0,94.0,50000
+QR-DQN,456,60.0,98.0,96.0,40000
+PPO,123,96.0,96.0,96.0,60000
+PPO,456,96.0,96.0,96.0,0

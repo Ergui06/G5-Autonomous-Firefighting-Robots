@@ -1,0 +1,547 @@
+{
+  "signature": "7e9cc85ecfffe2f64622b54311dce06efd02904b29d35935d9ade555f73852dc",
+  "case": {
+    "seed": 300001,
+    "scenario": {
+      "rows": 10,
+      "cols": 10,
+      "entrance": [
+        8,
+        0
+      ],
+      "initial_heading": 0,
+      "cabinets": [
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          2,
+          6
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          0
+        ],
+        [
+          4,
+          2
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          5,
+          0
+        ],
+        [
+          5,
+          4
+        ],
+        [
+          6,
+          4
+        ],
+        [
+          9,
+          5
+        ]
+      ],
+      "fire": [
+        8,
+        7
+      ]
+    }
+  },
+  "rollouts": {
+    "DQN": [
+      {
+        "position": [
+          8,
+          0
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 0,
+        "action": "start",
+        "reward": 0.0,
+        "return": 0.0,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          1
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 1,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.06856742013183861,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          2
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 2,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.13713484026367723,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          3
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 3,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.20570226039551584,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          3
+        ],
+        "heading": 1,
+        "fire_active": true,
+        "steps": 4,
+        "action": "turn_right",
+        "reward": -0.01,
+        "return": 0.19570226039551583,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          3
+        ],
+        "heading": 2,
+        "fire_active": true,
+        "steps": 5,
+        "action": "turn_right",
+        "reward": -0.01,
+        "return": 0.18570226039551582,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          4
+        ],
+        "heading": 2,
+        "fire_active": true,
+        "steps": 6,
+        "action": "backward",
+        "reward": 0.06856742013183861,
+        "return": 0.25426968052735444,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 1,
+        "backward_moves": 1
+      },
+      {
+        "position": [
+          8,
+          5
+        ],
+        "heading": 2,
+        "fire_active": true,
+        "steps": 7,
+        "action": "backward",
+        "reward": 0.06856742013183861,
+        "return": 0.322837100659193,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 2,
+        "backward_moves": 2
+      },
+      {
+        "position": [
+          8,
+          6
+        ],
+        "heading": 2,
+        "fire_active": true,
+        "steps": 8,
+        "action": "backward",
+        "reward": 0.06856742013183861,
+        "return": 0.3914045207910316,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 3,
+        "backward_moves": 3
+      },
+      {
+        "position": [
+          8,
+          6
+        ],
+        "heading": 2,
+        "fire_active": false,
+        "steps": 9,
+        "action": "extinguish",
+        "reward": 0.99,
+        "return": 1.3814045207910315,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 3,
+        "backward_moves": 3
+      }
+    ],
+    "QR-DQN": [
+      {
+        "position": [
+          8,
+          0
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 0,
+        "action": "start",
+        "reward": 0.0,
+        "return": 0.0,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          1
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 1,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.06856742013183861,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          2
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 2,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.13713484026367723,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          3
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 3,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.20570226039551584,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          4
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 4,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.27426968052735445,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          5
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 5,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.34283710065919304,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          6
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 6,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.4114045207910316,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          6
+        ],
+        "heading": 0,
+        "fire_active": false,
+        "steps": 7,
+        "action": "extinguish",
+        "reward": 0.99,
+        "return": 1.4014045207910315,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      }
+    ],
+    "PPO": [
+      {
+        "position": [
+          8,
+          0
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 0,
+        "action": "start",
+        "reward": 0.0,
+        "return": 0.0,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          1
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 1,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.06856742013183861,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          2
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 2,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.13713484026367723,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          3
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 3,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.20570226039551584,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          4
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 4,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.27426968052735445,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          5
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 5,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.34283710065919304,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          6
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "steps": 6,
+        "action": "forward",
+        "reward": 0.06856742013183861,
+        "return": 0.4114045207910316,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      },
+      {
+        "position": [
+          8,
+          6
+        ],
+        "heading": 0,
+        "fire_active": false,
+        "steps": 7,
+        "action": "extinguish",
+        "reward": 0.99,
+        "return": 1.4014045207910315,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "backward_attempts": 0,
+        "backward_moves": 0
+      }
+    ]
+  },
+  "training_performed": false,
+  "guard_applied": false
+}

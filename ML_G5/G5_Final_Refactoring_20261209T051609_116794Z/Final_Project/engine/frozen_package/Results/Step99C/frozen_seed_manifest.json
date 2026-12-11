@@ -1,0 +1,44 @@
+[
+  {
+    "algorithm": "DQN",
+    "seed": 123,
+    "archive": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/DQN_seed_123/policy_weights.pt",
+    "sha256": "64bf425f2c9bf24fdc0a6b8be2e3810cb8efb03a0ddceb6fb4b29541ca5a3f49",
+    "checkpoint": "selected"
+  },
+  {
+    "algorithm": "DQN",
+    "seed": 456,
+    "archive": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/DQN_seed_456/policy_weights.pt",
+    "sha256": "d203f243a4fe075da6aac597b2c09df74eb0520bef31fbb7c5f0079b147127cb",
+    "checkpoint": "selected"
+  },
+  {
+    "algorithm": "QR-DQN",
+    "seed": 123,
+    "archive": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/QR-DQN_seed_123/policy_weights.pt",
+    "sha256": "d3c317f6be6ec76979a2317a75ebec9ba3efa68950e93ab6ff7d6e6a3c4f82f8",
+    "checkpoint": "selected"
+  },
+  {
+    "algorithm": "QR-DQN",
+    "seed": 456,
+    "archive": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/QR-DQN_seed_456/policy_weights.pt",
+    "sha256": "22095c3cc52baa66d40cce1f800e85de3c9a913a73439d83d90c13ee8838a917",
+    "checkpoint": "selected"
+  },
+  {
+    "algorithm": "PPO",
+    "seed": 123,
+    "archive": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/PPO_seed_123/policy_weights.pt",
+    "sha256": "64217a0b42bc70233dc687f6e2011200c51cbaeee7299a434ee86748f3bd78f8",
+    "checkpoint": "selected"
+  },
+  {
+    "algorithm": "PPO",
+    "seed": 456,
+    "archive": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/PPO_seed_456/policy_weights.pt",
+    "sha256": "213c2c1b65916d3840a5c56883a422966f63a4e68a7c7517b8a915aa139b3e82",
+    "checkpoint": "selected"
+  }
+]

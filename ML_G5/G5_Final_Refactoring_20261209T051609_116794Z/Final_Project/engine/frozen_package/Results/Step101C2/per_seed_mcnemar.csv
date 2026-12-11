@@ -1,0 +1,100 @@
+Family,Level,Controller,Noise seed,Both success,Stress only success,Baseline only success,Both timeout,Change (pp),Exact McNemar p,Holm adjusted p,Significant at 0.05
+distance,0.02,DQN | Enhanced 25D,17001,100,0,0,0,0.0,1.0,1.0,False
+distance,0.02,DQN | Enhanced 25D,17002,99,0,1,0,-1.0000000000000009,1.0,1.0,False
+distance,0.02,DQN | Enhanced 25D,17003,100,0,0,0,0.0,1.0,1.0,False
+distance,0.02,DQN | Trained 7D,17001,62,28,1,9,27.0,1.1175870895385742e-07,5.6996941566467285e-06,True
+distance,0.02,DQN | Trained 7D,17002,59,28,4,9,24.0,1.9301194697618484e-05,0.0009457585401833057,True
+distance,0.02,DQN | Trained 7D,17003,61,23,2,14,20.999999999999996,1.9431114196777344e-05,0.0009457585401833057,True
+distance,0.02,Guard-only (corrected),17001,100,0,0,0,0.0,1.0,1.0,False
+distance,0.02,Guard-only (corrected),17002,100,0,0,0,0.0,1.0,1.0,False
+distance,0.02,Guard-only (corrected),17003,100,0,0,0,0.0,1.0,1.0,False
+distance,0.02,PPO | Enhanced 25D,17001,97,2,0,1,2.0000000000000018,0.5,1.0,False
+distance,0.02,PPO | Enhanced 25D,17002,97,2,0,1,2.0000000000000018,0.5,1.0,False
+distance,0.02,PPO | Enhanced 25D,17003,97,2,0,1,2.0000000000000018,0.5,1.0,False
+distance,0.02,PPO | Trained 7D,17001,96,1,1,2,0.0,1.0,1.0,False
+distance,0.02,PPO | Trained 7D,17002,97,1,0,2,1.0000000000000009,1.0,1.0,False
+distance,0.02,PPO | Trained 7D,17003,97,2,0,1,2.0000000000000018,0.5,1.0,False
+distance,0.02,QR-DQN | Enhanced 25D,17001,95,3,1,1,2.0000000000000018,0.625,1.0,False
+distance,0.02,QR-DQN | Enhanced 25D,17002,95,3,1,1,2.0000000000000018,0.625,1.0,False
+distance,0.02,QR-DQN | Enhanced 25D,17003,94,3,2,1,1.0000000000000009,1.0,1.0,False
+distance,0.02,QR-DQN | Trained 7D,17001,64,26,1,9,25.0,4.172325134277344e-07,2.086162567138672e-05,True
+distance,0.02,QR-DQN | Trained 7D,17002,63,23,2,12,20.999999999999996,1.9431114196777344e-05,0.0009457585401833057,True
+distance,0.02,QR-DQN | Trained 7D,17003,63,23,2,12,20.999999999999996,1.9431114196777344e-05,0.0009457585401833057,True
+distance,0.05,DQN | Enhanced 25D,17001,100,0,0,0,0.0,1.0,1.0,False
+distance,0.05,DQN | Enhanced 25D,17002,100,0,0,0,0.0,1.0,1.0,False
+distance,0.05,DQN | Enhanced 25D,17003,100,0,0,0,0.0,1.0,1.0,False
+distance,0.05,DQN | Trained 7D,17001,63,33,0,4,32.99999999999999,2.3283064365386963e-10,1.3969838619232178e-08,True
+distance,0.05,DQN | Trained 7D,17002,63,34,0,3,34.0,1.1641532182693481e-10,7.101334631443024e-09,True
+distance,0.05,DQN | Trained 7D,17003,62,33,1,4,31.999999999999996,4.0745362639427185e-09,2.3224856704473495e-07,True
+distance,0.05,Guard-only (corrected),17001,99,0,1,0,-1.0000000000000009,1.0,1.0,False
+distance,0.05,Guard-only (corrected),17002,99,0,1,0,-1.0000000000000009,1.0,1.0,False
+distance,0.05,Guard-only (corrected),17003,100,0,0,0,0.0,1.0,1.0,False
+distance,0.05,PPO | Enhanced 25D,17001,97,2,0,1,2.0000000000000018,0.5,1.0,False
+distance,0.05,PPO | Enhanced 25D,17002,97,1,0,2,1.0000000000000009,1.0,1.0,False
+distance,0.05,PPO | Enhanced 25D,17003,97,2,0,1,2.0000000000000018,0.5,1.0,False
+distance,0.05,PPO | Trained 7D,17001,96,2,1,1,1.0000000000000009,1.0,1.0,False
+distance,0.05,PPO | Trained 7D,17002,96,2,1,1,1.0000000000000009,1.0,1.0,False
+distance,0.05,PPO | Trained 7D,17003,96,2,1,1,1.0000000000000009,1.0,1.0,False
+distance,0.05,QR-DQN | Enhanced 25D,17001,96,4,0,0,4.0000000000000036,0.125,1.0,False
+distance,0.05,QR-DQN | Enhanced 25D,17002,94,3,2,1,1.0000000000000009,1.0,1.0,False
+distance,0.05,QR-DQN | Enhanced 25D,17003,96,2,0,2,2.0000000000000018,0.5,1.0,False
+distance,0.05,QR-DQN | Trained 7D,17001,63,32,2,3,29.999999999999993,6.938353180885315e-08,3.6079436540603638e-06,True
+distance,0.05,QR-DQN | Trained 7D,17002,64,32,1,3,30.999999999999993,7.916241884231567e-09,4.353933036327362e-07,True
+distance,0.05,QR-DQN | Trained 7D,17003,65,28,0,7,28.000000000000004,7.450580596923828e-09,4.172325134277344e-07,True
+distance,0.1,DQN | Enhanced 25D,17001,100,0,0,0,0.0,1.0,1.0,False
+distance,0.1,DQN | Enhanced 25D,17002,100,0,0,0,0.0,1.0,1.0,False
+distance,0.1,DQN | Enhanced 25D,17003,99,0,1,0,-1.0000000000000009,1.0,1.0,False
+distance,0.1,DQN | Trained 7D,17001,63,36,0,1,36.0,2.9103830456733704e-11,1.8335413187742233e-09,True
+distance,0.1,DQN | Trained 7D,17002,63,35,0,2,35.0,5.820766091346741e-11,3.6088749766349792e-09,True
+distance,0.1,DQN | Trained 7D,17003,62,35,1,2,34.0,1.076841726899147e-09,6.245682016015053e-08,True
+distance,0.1,Guard-only (corrected),17001,99,0,1,0,-1.0000000000000009,1.0,1.0,False
+distance,0.1,Guard-only (corrected),17002,100,0,0,0,0.0,1.0,1.0,False
+distance,0.1,Guard-only (corrected),17003,99,0,1,0,-1.0000000000000009,1.0,1.0,False
+distance,0.1,PPO | Enhanced 25D,17001,97,3,0,0,3.0000000000000027,0.25,1.0,False
+distance,0.1,PPO | Enhanced 25D,17002,97,3,0,0,3.0000000000000027,0.25,1.0,False
+distance,0.1,PPO | Enhanced 25D,17003,97,1,0,2,1.0000000000000009,1.0,1.0,False
+distance,0.1,PPO | Trained 7D,17001,96,3,1,0,2.0000000000000018,0.625,1.0,False
+distance,0.1,PPO | Trained 7D,17002,96,3,1,0,2.0000000000000018,0.625,1.0,False
+distance,0.1,PPO | Trained 7D,17003,96,3,1,0,2.0000000000000018,0.625,1.0,False
+distance,0.1,QR-DQN | Enhanced 25D,17001,96,4,0,0,4.0000000000000036,0.125,1.0,False
+distance,0.1,QR-DQN | Enhanced 25D,17002,96,4,0,0,4.0000000000000036,0.125,1.0,False
+distance,0.1,QR-DQN | Enhanced 25D,17003,96,4,0,0,4.0000000000000036,0.125,1.0,False
+distance,0.1,QR-DQN | Trained 7D,17001,65,32,0,3,31.999999999999996,4.656612873077393e-10,2.7474015951156616e-08,True
+distance,0.1,QR-DQN | Trained 7D,17002,64,31,1,4,29.999999999999993,1.5366822481155396e-08,8.298084139823914e-07,True
+distance,0.1,QR-DQN | Trained 7D,17003,64,30,1,5,28.999999999999993,2.9802322387695312e-08,1.5795230865478516e-06,True
+thermal,0.1,DQN | Enhanced 25D,17001,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.1,DQN | Enhanced 25D,17002,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.1,DQN | Enhanced 25D,17003,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.1,Guard-only (corrected),17001,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.1,Guard-only (corrected),17002,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.1,Guard-only (corrected),17003,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.1,PPO | Enhanced 25D,17001,97,0,0,3,0.0,1.0,1.0,False
+thermal,0.1,PPO | Enhanced 25D,17002,97,0,0,3,0.0,1.0,1.0,False
+thermal,0.1,PPO | Enhanced 25D,17003,97,0,0,3,0.0,1.0,1.0,False
+thermal,0.1,QR-DQN | Enhanced 25D,17001,96,3,0,1,3.0000000000000027,0.25,1.0,False
+thermal,0.1,QR-DQN | Enhanced 25D,17002,96,3,0,1,3.0000000000000027,0.25,1.0,False
+thermal,0.1,QR-DQN | Enhanced 25D,17003,96,2,0,2,2.0000000000000018,0.5,1.0,False
+thermal,0.3,DQN | Enhanced 25D,17001,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.3,DQN | Enhanced 25D,17002,99,0,1,0,-1.0000000000000009,1.0,1.0,False
+thermal,0.3,DQN | Enhanced 25D,17003,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.3,Guard-only (corrected),17001,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.3,Guard-only (corrected),17002,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.3,Guard-only (corrected),17003,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.3,PPO | Enhanced 25D,17001,97,0,0,3,0.0,1.0,1.0,False
+thermal,0.3,PPO | Enhanced 25D,17002,97,0,0,3,0.0,1.0,1.0,False
+thermal,0.3,PPO | Enhanced 25D,17003,97,0,0,3,0.0,1.0,1.0,False
+thermal,0.3,QR-DQN | Enhanced 25D,17001,96,3,0,1,3.0000000000000027,0.25,1.0,False
+thermal,0.3,QR-DQN | Enhanced 25D,17002,96,2,0,2,2.0000000000000018,0.5,1.0,False
+thermal,0.3,QR-DQN | Enhanced 25D,17003,96,3,0,1,3.0000000000000027,0.25,1.0,False
+thermal,0.5,DQN | Enhanced 25D,17001,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.5,DQN | Enhanced 25D,17002,99,0,1,0,-1.0000000000000009,1.0,1.0,False
+thermal,0.5,DQN | Enhanced 25D,17003,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.5,Guard-only (corrected),17001,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.5,Guard-only (corrected),17002,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.5,Guard-only (corrected),17003,100,0,0,0,0.0,1.0,1.0,False
+thermal,0.5,PPO | Enhanced 25D,17001,97,0,0,3,0.0,1.0,1.0,False
+thermal,0.5,PPO | Enhanced 25D,17002,97,0,0,3,0.0,1.0,1.0,False
+thermal,0.5,PPO | Enhanced 25D,17003,97,0,0,3,0.0,1.0,1.0,False
+thermal,0.5,QR-DQN | Enhanced 25D,17001,96,3,0,1,3.0000000000000027,0.25,1.0,False
+thermal,0.5,QR-DQN | Enhanced 25D,17002,96,2,0,2,2.0000000000000018,0.5,1.0,False
+thermal,0.5,QR-DQN | Enhanced 25D,17003,96,3,0,1,3.0000000000000027,0.25,1.0,False

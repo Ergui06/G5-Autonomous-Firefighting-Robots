@@ -1,0 +1,10 @@
+{
+  "source_patches": 4,
+  "configuration_checks": 3,
+  "baseline_equivalence_actions": 1200,
+  "timing_tests_passed": 6,
+  "original_environment_modified": false,
+  "original_notebook_overwritten": false,
+  "training_performed": false,
+  "new_test_evaluated": false
+}

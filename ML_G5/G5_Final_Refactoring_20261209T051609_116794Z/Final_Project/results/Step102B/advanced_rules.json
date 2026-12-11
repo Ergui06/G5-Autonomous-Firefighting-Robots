@@ -1,0 +1,38 @@
+{
+  "mode": "Advanced Emergency",
+  "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step102B_advanced_environment_20261208T171449_884658Z/advanced_fire_env.py",
+  "source_sha256": "ddb20af5ae62c1ee2c424b2c73a285e1eff8ca3108600d817ebd211c59fd3cee",
+  "base_package": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101F_clean_package_20261208T151536_205509Z",
+  "ignition_thresholds": {
+    "cardboard_boxes": 8,
+    "wooden_desk": 12,
+    "bookshelf": 12,
+    "sofa": 15,
+    "floor_covering": 20
+  },
+  "maximum_ignited_cells": 12,
+  "fan_heat_threshold": 8,
+  "fire_spread": "Progressive material-dependent heat exposure",
+  "reignition": false,
+  "falling_objects": "One heat-triggered ceiling fan",
+  "crush_damage": false,
+  "observation_dimensions": [
+    7,
+    14,
+    25
+  ],
+  "timer_feature": "Original fixed 25-action expectation retained",
+  "actions": [
+    "forward",
+    "turn_left",
+    "turn_right",
+    "stop",
+    "extinguish",
+    "backward"
+  ],
+  "max_actions": 600,
+  "training_performed": false,
+  "original_environment_modified": false,
+  "advanced_policy_performance_evaluated": false,
+  "physical_model": "Simplified simulation, not calibrated fire physics"
+}

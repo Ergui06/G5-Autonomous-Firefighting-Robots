@@ -1,0 +1,1001 @@
+controller,seed,success,timeout,outcome,steps,return,cells_ignited,fires_remaining,cells_extinguished,blocked_moves,ineffective_extinguish,immediate_reversals,unique_cells_visited,failure_cycle_period,spread_on_robot
+DQN | Original,1300000,True,False,success,8,1.0644177117689977,1,0,1,0,0,0,7,0,False
+DQN | Original,1300001,True,False,success,14,1.059939970319372,1,0,1,0,0,0,10,0,False
+DQN | Original,1300002,True,False,success,9,1.0417329843877567,1,0,1,0,0,0,7,0,False
+DQN | Original,1300003,False,True,timeout,600,-5.802219077138628,4,4,0,0,0,588,8,2,False
+DQN | Original,1300004,True,False,success,11,1.1534659687755138,1,0,1,0,0,0,9,0,False
+DQN | Original,1300005,True,False,success,10,1.099939970319372,1,0,1,0,0,0,8,0,False
+DQN | Original,1300006,False,True,timeout,600,-5.937206711361369,4,4,0,0,0,595,6,2,False
+DQN | Original,1300007,True,False,success,8,1.0517329843877568,1,0,1,0,0,0,7,0,False
+DQN | Original,1300008,False,True,timeout,600,-5.6468236909461424,4,4,0,0,0,0,14,2,False
+DQN | Original,1300009,True,False,success,4,1.0007077308955463,1,0,1,0,0,0,3,0,False
+DQN | Original,1300010,False,True,timeout,600,-5.625196986264691,4,4,0,0,0,0,13,1,False
+DQN | Original,1300011,True,False,success,9,1.0417329843877567,1,0,1,0,0,0,7,0,False
+DQN | Original,1300012,False,True,timeout,600,-5.624823310681882,4,3,1,0,0,0,17,2,False
+DQN | Original,1300013,True,False,success,23,1.3627984297449056,1,0,1,0,0,0,21,0,False
+DQN | Original,1300014,False,True,timeout,600,-5.873721431352157,2,2,0,0,0,0,7,1,False
+DQN | Original,1300015,True,False,success,19,1.1332942763130267,1,0,1,0,0,0,15,0,False
+DQN | Original,1300016,True,False,success,42,0.938863323929226,4,0,4,0,0,0,18,0,False
+DQN | Original,1300017,True,False,success,10,1.059098927635415,1,0,1,0,0,0,8,0,False
+DQN | Original,1300018,True,False,success,13,1.118448531900773,1,0,1,0,0,0,11,0,False
+DQN | Original,1300019,False,True,timeout,600,-5.942430574874002,5,3,2,0,0,0,3,1,False
+DQN | Original,1300020,False,True,timeout,600,-5.924115346033389,5,5,0,0,0,594,5,2,False
+DQN | Original,1300021,True,False,success,31,1.2542867587535187,5,0,5,0,0,0,23,0,True
+DQN | Original,1300022,True,False,success,4,1.0258664921938785,1,0,1,0,0,0,3,0,False
+DQN | Original,1300023,False,True,timeout,600,-11.437190337316544,3,2,1,0,583,0,15,1,False
+DQN | Original,1300024,False,True,timeout,600,-5.416372579593713,5,5,0,0,0,0,24,1,False
+DQN | Original,1300025,False,True,timeout,600,-6.000048042587355,5,5,0,0,0,599,2,2,False
+DQN | Original,1300026,True,False,success,21,1.219306890196814,1,0,1,0,0,0,17,0,False
+DQN | Original,1300027,False,True,timeout,600,-5.660846118825136,5,5,0,0,0,586,13,2,False
+DQN | Original,1300028,False,True,timeout,600,-5.872191873986217,4,4,0,0,0,595,6,2,False
+DQN | Original,1300029,True,False,success,23,1.3636644947626375,1,0,1,0,0,0,20,0,False
+DQN | Original,1300030,False,True,timeout,600,-5.057998701703991,5,1,4,0,0,536,35,2,False
+DQN | Original,1300031,True,False,success,16,1.1825635325877828,1,0,1,0,0,0,14,0,False
+DQN | Original,1300032,False,True,timeout,600,-5.757301062454425,4,4,0,0,0,574,12,2,False
+DQN | Original,1300033,True,False,success,13,1.199332460969392,1,0,1,0,0,0,11,0,False
+DQN | Original,1300034,True,False,success,37,1.047369507491547,3,0,3,0,0,12,17,0,False
+DQN | Original,1300035,False,True,timeout,600,-5.705923992370364,5,5,0,0,0,587,12,2,False
+DQN | Original,1300036,True,False,success,22,1.2583282196268686,1,0,1,0,0,0,19,0,False
+DQN | Original,1300037,True,False,success,9,0.9702160404695852,1,0,1,0,0,0,6,0,False
+DQN | Original,1300038,True,False,success,16,1.2022657070663314,1,0,1,0,0,0,14,0,False
+DQN | Original,1300039,True,False,success,14,1.1084485319007733,1,0,1,0,0,0,11,0,False
+DQN | Original,1300040,True,False,success,8,1.1175994765816353,1,0,1,0,0,0,7,0,False
+DQN | Original,1300041,False,True,timeout,600,-5.864205847980084,4,4,0,0,0,22,6,1,False
+DQN | Original,1300042,False,True,timeout,600,-5.739900847403313,4,4,0,0,0,0,9,1,False
+DQN | Original,1300043,False,True,timeout,600,-5.894048462840423,5,5,0,0,0,0,6,1,False
+DQN | Original,1300044,True,False,success,31,1.4310311786840189,3,0,3,0,0,0,26,0,False
+DQN | Original,1300045,False,True,timeout,600,-5.802400523418285,4,4,0,0,0,0,7,2,False
+DQN | Original,1300046,False,True,timeout,600,-5.176035749967951,5,3,2,0,0,0,27,1,False
+DQN | Original,1300047,False,True,timeout,600,-5.744701207080468,4,4,0,0,0,583,15,2,False
+DQN | Original,1300048,True,False,success,16,1.240235975844452,1,0,1,0,0,0,15,0,False
+DQN | Original,1300049,True,False,success,14,1.0925830724247318,1,0,1,0,0,0,11,0,False
+DQN | Original,1300050,False,True,timeout,600,-5.898302237312082,4,4,0,0,0,0,6,1,False
+DQN | Original,1300051,False,True,timeout,600,-5.26873315494725,4,4,0,0,0,566,31,2,False
+DQN | Original,1300052,False,True,timeout,600,-5.915747948668422,4,4,0,0,0,0,4,1,False
+DQN | Original,1300053,True,False,success,36,1.179275310691682,4,0,4,0,0,0,25,0,False
+DQN | Original,1300054,False,True,timeout,600,-11.381795115037418,5,5,0,0,575,0,16,1,False
+DQN | Original,1300055,False,True,timeout,600,-5.648640716634166,5,3,2,0,0,0,15,1,False
+DQN | Original,1300056,True,False,success,18,1.1711311013677694,1,0,1,0,0,0,16,0,False
+DQN | Original,1300057,True,False,success,21,1.293181158762335,1,0,1,0,0,0,19,0,False
+DQN | Original,1300058,True,False,success,38,0.7523839046563114,5,0,5,0,0,0,7,0,False
+DQN | Original,1300059,True,False,success,25,1.2377870959489523,1,0,1,0,0,0,22,0,False
+DQN | Original,1300060,False,True,timeout,600,-5.897403832467917,5,5,0,0,0,593,6,2,False
+DQN | Original,1300061,True,False,success,39,1.3209310750645296,4,0,4,0,0,0,30,0,False
+DQN | Original,1300062,False,True,timeout,600,-5.826108841597362,4,3,1,0,0,0,8,1,False
+DQN | Original,1300063,False,True,timeout,600,-5.984255049676264,5,5,0,0,0,574,3,2,False
+DQN | Original,1300064,False,True,timeout,600,-10.564362934786695,4,4,0,0,544,0,31,1,False
+DQN | Original,1300065,False,True,timeout,600,-5.813701426866872,4,2,2,0,0,0,9,1,False
+DQN | Original,1300066,False,True,timeout,600,-5.905936320844544,4,4,0,0,0,0,6,2,False
+DQN | Original,1300067,False,True,timeout,600,-5.801891394073935,4,4,0,0,0,0,10,1,False
+DQN | Original,1300068,True,False,success,1,0.99,1,0,1,0,0,0,1,0,False
+DQN | Original,1300069,True,False,success,16,1.1363992148724529,1,0,1,0,0,0,14,0,False
+DQN | Original,1300070,True,False,success,5,1.0487997382908176,1,0,1,0,0,0,4,0,False
+DQN | Original,1300071,True,False,success,16,1.1617686696349343,1,0,1,0,0,0,14,0,False
+DQN | Original,1300072,False,True,timeout,600,-11.528369758320675,5,3,2,0,585,0,12,1,False
+DQN | Original,1300073,True,False,success,32,1.2794676686436524,4,0,4,0,0,0,26,0,False
+DQN | Original,1300074,False,True,timeout,600,-5.368401411770369,4,3,1,0,0,0,24,2,False
+DQN | Original,1300075,False,True,timeout,600,-5.88142675559535,4,4,0,0,0,0,6,1,False
+DQN | Original,1300076,True,False,success,17,1.230235975844452,1,0,1,0,0,0,15,0,False
+DQN | Original,1300077,True,False,success,20,1.1797191447377744,1,0,1,0,0,0,17,0,False
+DQN | Original,1300078,True,False,success,11,1.1534659687755138,1,0,1,0,0,0,9,0,False
+DQN | Original,1300079,False,True,timeout,600,-5.90261218859726,5,5,0,0,0,17,6,1,False
+DQN | Original,1300080,False,True,timeout,600,-5.787040090481269,4,2,2,0,0,0,9,1,False
+DQN | Original,1300081,True,False,success,19,1.2051989531632703,1,0,1,0,0,0,17,0,False
+DQN | Original,1300082,True,False,success,15,1.1206962804167593,1,0,1,0,0,0,13,0,False
+DQN | Original,1300083,True,False,success,6,1.0258092613730494,1,0,1,0,0,0,5,0,False
+DQN | Original,1300084,True,False,success,12,1.112583072424732,1,0,1,0,0,0,11,0,False
+DQN | Original,1300085,False,True,timeout,600,-5.717242182313793,3,2,1,0,0,0,19,1,False
+DQN | Original,1300086,True,False,success,45,1.2575169378980124,5,0,5,0,0,0,35,0,False
+DQN | Original,1300087,False,True,timeout,600,-11.459881384383763,4,4,0,0,575,10,14,1,False
+DQN | Original,1300088,True,False,success,8,1.084666230484696,1,0,1,0,0,0,6,0,False
+DQN | Original,1300089,False,True,timeout,600,-5.803051157283365,5,5,0,0,0,594,7,2,False
+DQN | Original,1300090,True,False,success,8,1.0267906837528475,1,0,1,0,0,0,6,0,False
+DQN | Original,1300091,True,False,success,22,1.1764637482356546,1,0,1,0,0,0,18,0,False
+DQN | Original,1300092,True,False,success,21,1.0606962804167592,1,0,1,0,0,0,15,0,False
+DQN | Original,1300093,True,False,success,13,1.057989684880518,1,0,1,0,0,0,9,0,False
+DQN | Original,1300094,True,False,success,19,1.1936430275397742,1,0,1,0,0,0,16,0,False
+DQN | Original,1300095,True,False,success,34,0.7677477256273346,4,0,4,0,0,0,6,0,False
+DQN | Original,1300096,False,True,timeout,600,-6.736079159051954,4,4,0,0,0,571,24,2,False
+DQN | Original,1300097,True,False,success,23,1.2085990785518808,1,0,1,0,0,0,19,0,False
+DQN | Original,1300098,True,False,success,25,1.1920367837830153,1,0,1,0,0,0,20,0,False
+DQN | Original,1300099,False,True,timeout,600,-5.836207183382923,5,5,0,0,0,0,6,1,False
+DQN | Trained 7D,1300000,True,False,success,8,1.0644177117689977,1,0,1,0,0,0,7,0,False
+DQN | Trained 7D,1300001,False,True,timeout,600,-5.980034705356023,5,5,0,0,0,597,3,2,False
+DQN | Trained 7D,1300002,True,False,success,9,1.0417329843877567,1,0,1,0,0,0,7,0,False
+DQN | Trained 7D,1300003,False,True,timeout,600,-5.835333769515269,4,4,0,0,0,593,7,2,False
+DQN | Trained 7D,1300004,True,False,success,11,1.1534659687755138,1,0,1,0,0,0,9,0,False
+DQN | Trained 7D,1300005,True,False,success,10,1.099939970319372,1,0,1,0,0,0,8,0,False
+DQN | Trained 7D,1300006,True,False,success,14,1.1306962804167593,1,0,1,0,0,0,13,0,False
+DQN | Trained 7D,1300007,True,False,success,10,1.0317329843877567,1,0,1,0,0,0,7,0,False
+DQN | Trained 7D,1300008,False,True,timeout,600,-5.71910239002944,4,4,0,0,0,587,12,2,False
+DQN | Trained 7D,1300009,True,False,success,7,0.9707077308955464,1,0,1,0,0,0,3,0,False
+DQN | Trained 7D,1300010,False,True,timeout,600,-5.3896756162264285,4,4,0,0,0,576,23,2,False
+DQN | Trained 7D,1300011,True,False,success,10,1.0317329843877567,1,0,1,0,0,0,7,0,False
+DQN | Trained 7D,1300012,False,True,timeout,600,-5.670200779962875,4,4,0,0,0,578,17,2,False
+DQN | Trained 7D,1300013,True,False,success,21,1.3827984297449056,1,0,1,0,0,0,19,0,False
+DQN | Trained 7D,1300014,False,True,timeout,600,-5.979672968511693,2,2,0,0,0,598,2,2,False
+DQN | Trained 7D,1300015,True,False,success,19,1.1332942763130267,1,0,1,0,0,0,15,0,False
+DQN | Trained 7D,1300016,True,False,success,48,0.8981551728398421,4,0,4,0,0,0,18,0,False
+DQN | Trained 7D,1300017,True,False,success,10,1.059098927635415,1,0,1,0,0,0,8,0,False
+DQN | Trained 7D,1300018,True,False,success,13,1.118448531900773,1,0,1,0,0,0,11,0,False
+DQN | Trained 7D,1300019,True,False,success,8,0.9912108223122392,1,0,1,0,0,0,4,0,False
+DQN | Trained 7D,1300020,True,False,success,14,1.066824404499497,1,0,1,0,0,0,11,0,False
+DQN | Trained 7D,1300021,True,False,success,33,1.234286758753519,5,0,5,0,0,0,23,0,True
+DQN | Trained 7D,1300022,True,False,success,4,1.0258664921938785,1,0,1,0,0,0,3,0,False
+DQN | Trained 7D,1300023,False,True,timeout,600,-5.62648218622724,3,3,0,0,0,0,15,2,False
+DQN | Trained 7D,1300024,True,False,success,40,1.2821210370911011,5,0,5,0,0,0,29,0,False
+DQN | Trained 7D,1300025,False,True,timeout,600,-5.9999999999999165,5,5,0,0,0,0,1,2,False
+DQN | Trained 7D,1300026,False,True,timeout,600,-5.868689999698231,4,4,0,0,0,595,6,2,False
+DQN | Trained 7D,1300027,False,True,timeout,600,-5.728639525903039,5,5,0,0,0,587,12,2,False
+DQN | Trained 7D,1300028,True,False,success,14,1.1306962804167593,1,0,1,0,0,0,11,0,False
+DQN | Trained 7D,1300029,True,False,success,23,1.3636644947626375,1,0,1,0,0,0,20,0,False
+DQN | Trained 7D,1300030,False,True,timeout,600,-5.837341505751856,5,5,0,0,0,0,6,1,False
+DQN | Trained 7D,1300031,False,True,timeout,600,-5.968599021642157,4,4,0,0,0,598,2,2,False
+DQN | Trained 7D,1300032,False,True,timeout,600,-5.792664463231488,4,4,0,0,0,0,11,1,False
+DQN | Trained 7D,1300033,True,False,success,13,1.199332460969392,1,0,1,0,0,0,11,0,False
+DQN | Trained 7D,1300034,True,False,success,22,1.1636430275397742,1,0,1,0,0,0,16,0,False
+DQN | Trained 7D,1300035,False,True,timeout,600,-5.73399692910681,5,5,0,12,0,574,11,2,False
+DQN | Trained 7D,1300036,True,False,success,22,1.2583282196268688,1,0,1,0,0,0,19,0,False
+DQN | Trained 7D,1300037,True,False,success,9,0.9702160404695852,1,0,1,0,0,0,4,0,False
+DQN | Trained 7D,1300038,False,True,timeout,600,-5.934133507806084,5,5,0,0,0,597,4,2,False
+DQN | Trained 7D,1300039,False,True,timeout,600,-5.867429733353202,5,5,0,0,0,594,6,2,False
+DQN | Trained 7D,1300040,True,False,success,8,1.1175994765816353,1,0,1,0,0,0,7,0,False
+DQN | Trained 7D,1300041,False,True,timeout,600,-5.906046170179007,4,4,0,0,0,0,4,2,False
+DQN | Trained 7D,1300042,True,False,success,41,1.363995924615692,4,0,4,0,0,0,30,0,False
+DQN | Trained 7D,1300043,True,False,success,15,1.100369248928494,1,0,1,0,0,0,12,0,False
+DQN | Trained 7D,1300044,False,True,timeout,600,-5.272610218502236,3,1,2,0,0,0,25,1,False
+DQN | Trained 7D,1300045,False,True,timeout,600,-5.835333769515269,4,4,0,0,0,593,7,2,False
+DQN | Trained 7D,1300046,False,True,timeout,600,-5.121686621886083,5,1,4,0,0,0,32,1,False
+DQN | Trained 7D,1300047,False,True,timeout,600,-5.68611237128613,4,4,0,0,0,581,16,2,False
+DQN | Trained 7D,1300048,True,False,success,20,1.200235975844452,1,0,1,0,0,0,17,0,False
+DQN | Trained 7D,1300049,True,False,success,14,1.0925830724247318,1,0,1,0,0,0,11,0,False
+DQN | Trained 7D,1300050,False,True,timeout,600,-5.902356505176511,4,4,0,0,0,593,7,2,False
+DQN | Trained 7D,1300051,False,True,timeout,600,-5.212981006281763,4,4,0,0,0,0,31,1,False
+DQN | Trained 7D,1300052,True,False,success,35,1.11939185719006,4,0,4,0,0,4,21,0,False
+DQN | Trained 7D,1300053,False,True,timeout,600,-5.714340341976281,4,4,0,0,0,585,13,2,False
+DQN | Trained 7D,1300054,True,False,success,24,1.168912615857975,1,0,1,0,0,0,18,0,False
+DQN | Trained 7D,1300055,True,False,success,23,1.1350006805520814,1,0,1,0,0,0,16,0,False
+DQN | Trained 7D,1300056,True,False,success,20,1.1511311013677694,1,0,1,0,0,0,16,0,False
+DQN | Trained 7D,1300057,True,False,success,25,1.253181158762335,1,0,1,0,0,0,19,0,False
+DQN | Trained 7D,1300058,True,False,success,10,1.0143487078880322,1,0,1,0,0,0,6,0,False
+DQN | Trained 7D,1300059,False,True,timeout,600,-5.588768056481684,3,3,0,0,0,577,20,2,False
+DQN | Trained 7D,1300060,False,True,timeout,600,-5.842364603948945,5,5,0,0,0,594,6,2,False
+DQN | Trained 7D,1300061,False,True,timeout,600,-10.833820507744262,4,2,2,0,0,568,26,2,False
+DQN | Trained 7D,1300062,True,False,success,11,1.096824404499497,1,0,1,0,0,0,9,0,False
+DQN | Trained 7D,1300063,True,False,success,20,1.1232942763130267,1,0,1,0,0,0,15,0,False
+DQN | Trained 7D,1300064,False,True,timeout,600,-5.638648400538631,4,4,0,0,0,0,14,2,False
+DQN | Trained 7D,1300065,True,False,success,13,1.069939970319372,1,0,1,0,0,0,10,0,False
+DQN | Trained 7D,1300066,True,False,success,14,1.0842836285582342,1,0,1,0,0,0,11,0,False
+DQN | Trained 7D,1300067,True,False,success,35,1.249603450294693,4,0,4,0,0,0,25,0,False
+DQN | Trained 7D,1300068,True,False,success,1,0.99,1,0,1,0,0,0,1,0,False
+DQN | Trained 7D,1300069,True,False,success,16,1.1363992148724529,1,0,1,0,0,0,14,0,False
+DQN | Trained 7D,1300070,True,False,success,5,1.0487997382908176,1,0,1,0,0,0,4,0,False
+DQN | Trained 7D,1300071,True,False,success,17,1.1517686696349343,1,0,1,0,0,0,14,0,False
+DQN | Trained 7D,1300072,False,True,timeout,600,-5.678369758320757,5,3,2,0,0,0,12,1,False
+DQN | Trained 7D,1300073,True,False,success,39,1.1945696193149926,4,0,4,0,0,0,26,0,False
+DQN | Trained 7D,1300074,True,False,success,36,1.3196463443185822,4,0,4,0,0,0,26,0,False
+DQN | Trained 7D,1300075,True,False,success,40,1.1433797357635462,4,0,4,0,0,0,25,0,False
+DQN | Trained 7D,1300076,True,False,success,17,1.230235975844452,1,0,1,0,0,0,15,0,False
+DQN | Trained 7D,1300077,True,False,success,20,1.1797191447377744,1,0,1,0,0,0,17,0,False
+DQN | Trained 7D,1300078,True,False,success,11,1.1534659687755138,1,0,1,0,0,0,9,0,False
+DQN | Trained 7D,1300079,False,True,timeout,600,-5.902612188597304,5,5,0,0,0,594,6,2,False
+DQN | Trained 7D,1300080,True,False,success,40,0.8219295340046796,4,0,4,0,0,0,10,0,False
+DQN | Trained 7D,1300081,True,False,success,19,1.2051989531632703,1,0,1,0,0,0,17,0,False
+DQN | Trained 7D,1300082,True,False,success,15,1.1206962804167593,1,0,1,0,0,0,13,0,False
+DQN | Trained 7D,1300083,True,False,success,6,1.0258092613730494,1,0,1,0,0,0,5,0,False
+DQN | Trained 7D,1300084,True,False,success,14,1.0925830724247318,1,0,1,0,0,0,11,0,False
+DQN | Trained 7D,1300085,False,True,timeout,600,-5.736534031224409,3,3,0,0,0,0,17,1,False
+DQN | Trained 7D,1300086,False,True,timeout,600,-5.967208402276108,5,5,0,0,0,0,2,1,False
+DQN | Trained 7D,1300087,False,True,timeout,600,-5.80363227665401,4,4,0,0,0,594,7,2,False
+DQN | Trained 7D,1300088,True,False,success,8,1.084666230484696,1,0,1,0,0,0,6,0,False
+DQN | Trained 7D,1300089,False,True,timeout,600,-5.770247314905739,5,5,0,0,0,0,8,1,False
+DQN | Trained 7D,1300090,True,False,success,9,1.0167906837528475,1,0,1,0,0,0,6,0,False
+DQN | Trained 7D,1300091,True,False,success,22,1.1764637482356546,1,0,1,0,0,0,18,0,False
+DQN | Trained 7D,1300092,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,13,0,False
+DQN | Trained 7D,1300093,True,False,success,13,1.057989684880518,1,0,1,0,0,0,9,0,False
+DQN | Trained 7D,1300094,True,False,success,21,1.1736430275397742,1,0,1,0,0,0,16,0,False
+DQN | Trained 7D,1300095,True,False,success,8,1.0058092613730494,1,0,1,0,0,0,5,0,False
+DQN | Trained 7D,1300096,False,True,timeout,600,-5.496337238093103,4,4,0,0,0,579,21,2,False
+DQN | Trained 7D,1300097,False,True,timeout,600,-5.695898111446324,5,5,0,8,0,574,15,2,False
+DQN | Trained 7D,1300098,True,False,success,25,1.1920367837830153,1,0,1,0,0,0,20,0,False
+DQN | Trained 7D,1300099,False,True,timeout,600,-5.868927269296477,5,5,0,0,0,0,5,1,False
+DQN | Enhanced 25D,1300000,True,False,success,8,1.0644177117689977,1,0,1,0,0,0,7,0,False
+DQN | Enhanced 25D,1300001,True,False,success,15,1.049939970319372,1,0,1,0,0,0,10,0,False
+DQN | Enhanced 25D,1300002,True,False,success,9,1.0417329843877567,1,0,1,0,0,0,7,0,False
+DQN | Enhanced 25D,1300003,True,False,success,34,1.1496383019837717,4,0,4,0,0,0,22,0,False
+DQN | Enhanced 25D,1300004,True,False,success,11,1.1534659687755138,1,0,1,0,0,0,9,0,False
+DQN | Enhanced 25D,1300005,True,False,success,10,1.099939970319372,1,0,1,0,0,0,8,0,False
+DQN | Enhanced 25D,1300006,True,False,success,14,1.1306962804167593,1,0,1,0,0,0,13,0,False
+DQN | Enhanced 25D,1300007,True,False,success,8,1.0517329843877568,1,0,1,0,0,0,7,0,False
+DQN | Enhanced 25D,1300008,True,False,success,76,0.9301119825531308,4,0,4,0,0,0,38,0,False
+DQN | Enhanced 25D,1300009,True,False,success,5,0.9907077308955464,1,0,1,0,0,0,3,0,False
+DQN | Enhanced 25D,1300010,True,False,success,38,1.3450061120410224,4,0,4,2,0,0,28,0,False
+DQN | Enhanced 25D,1300011,True,False,success,9,1.0417329843877567,1,0,1,0,0,0,7,0,False
+DQN | Enhanced 25D,1300012,True,False,success,38,1.0224594836906882,4,0,4,0,0,0,19,0,False
+DQN | Enhanced 25D,1300013,True,False,success,21,1.3827984297449056,1,0,1,0,0,0,19,0,False
+DQN | Enhanced 25D,1300014,True,False,success,30,0.966563192804475,2,0,2,1,1,1,18,0,False
+DQN | Enhanced 25D,1300015,True,False,success,19,1.1332942763130267,1,0,1,0,0,0,15,0,False
+DQN | Enhanced 25D,1300016,True,False,success,22,1.1436355515659966,1,0,1,0,0,0,17,0,False
+DQN | Enhanced 25D,1300017,True,False,success,10,1.059098927635415,1,0,1,0,0,0,8,0,False
+DQN | Enhanced 25D,1300018,True,False,success,14,1.1084485319007733,1,0,1,0,0,0,11,0,False
+DQN | Enhanced 25D,1300019,True,False,success,6,1.0112108223122391,1,0,1,0,0,0,4,0,False
+DQN | Enhanced 25D,1300020,True,False,success,19,1.016824404499497,1,0,1,1,0,0,13,0,False
+DQN | Enhanced 25D,1300021,True,False,success,33,1.234286758753519,5,0,5,0,0,0,23,0,True
+DQN | Enhanced 25D,1300022,True,False,success,4,1.0258664921938785,1,0,1,0,0,0,3,0,False
+DQN | Enhanced 25D,1300023,True,False,success,33,1.0900924570559465,3,0,3,9,0,0,17,0,False
+DQN | Enhanced 25D,1300024,True,False,success,43,1.237144031100129,5,0,5,0,1,0,29,0,False
+DQN | Enhanced 25D,1300025,True,False,success,42,1.1952968374109905,5,0,5,0,0,0,27,0,False
+DQN | Enhanced 25D,1300026,True,False,success,30,1.1429482873831371,4,0,4,0,0,0,19,0,True
+DQN | Enhanced 25D,1300027,True,False,success,32,1.212769954036589,5,0,5,0,0,0,22,0,True
+DQN | Enhanced 25D,1300028,True,False,success,14,1.1306962804167593,1,0,1,0,0,0,11,0,False
+DQN | Enhanced 25D,1300029,True,False,success,23,1.3636644947626375,1,0,1,0,0,0,20,0,False
+DQN | Enhanced 25D,1300030,True,False,success,59,1.3352083050222812,5,0,5,9,0,0,36,0,False
+DQN | Enhanced 25D,1300031,True,False,success,16,1.1825635325877828,1,0,1,0,0,0,14,0,False
+DQN | Enhanced 25D,1300032,True,False,success,17,1.1361352750592506,1,0,1,0,0,0,14,0,False
+DQN | Enhanced 25D,1300033,True,False,success,11,1.219332460969392,1,0,1,0,0,0,11,0,False
+DQN | Enhanced 25D,1300034,True,False,success,21,1.1736430275397742,1,0,1,0,0,0,16,0,False
+DQN | Enhanced 25D,1300035,True,False,success,39,1.0127742637934178,5,0,5,10,0,0,19,0,False
+DQN | Enhanced 25D,1300036,True,False,success,23,1.2483282196268686,1,0,1,0,0,0,19,0,False
+DQN | Enhanced 25D,1300037,True,False,success,6,1.0002160404695852,1,0,1,0,0,0,4,0,False
+DQN | Enhanced 25D,1300038,True,False,success,16,1.2022657070663314,1,0,1,0,0,0,14,0,False
+DQN | Enhanced 25D,1300039,True,False,success,20,1.0484485319007733,1,0,1,0,0,0,12,0,False
+DQN | Enhanced 25D,1300040,True,False,success,8,1.1175994765816353,1,0,1,0,0,0,7,0,False
+DQN | Enhanced 25D,1300041,True,False,success,37,1.3103263419773796,4,0,4,0,0,0,27,0,False
+DQN | Enhanced 25D,1300042,True,False,success,37,1.3901380667659464,4,0,4,0,0,0,29,0,False
+DQN | Enhanced 25D,1300043,True,False,success,15,1.100369248928494,1,0,1,0,0,0,12,0,False
+DQN | Enhanced 25D,1300044,True,False,success,31,1.4310311786840189,3,0,3,0,0,0,26,0,False
+DQN | Enhanced 25D,1300045,True,False,success,168,-0.4168092609870262,4,0,4,44,2,5,23,0,False
+DQN | Enhanced 25D,1300046,True,False,success,62,1.1976056472183063,5,0,5,0,2,0,31,0,False
+DQN | Enhanced 25D,1300047,False,True,timeout,600,-5.785980420165299,4,4,0,60,10,61,26,7,False
+DQN | Enhanced 25D,1300048,True,False,success,17,1.230235975844452,1,0,1,0,0,0,15,0,False
+DQN | Enhanced 25D,1300049,True,False,success,18,1.0525830724247318,1,0,1,0,0,1,13,0,False
+DQN | Enhanced 25D,1300050,True,False,success,42,0.8233519273276929,4,0,4,0,0,10,19,0,False
+DQN | Enhanced 25D,1300051,True,False,success,46,1.379052310648281,4,0,4,0,1,0,34,0,False
+DQN | Enhanced 25D,1300052,True,False,success,24,1.2133203053234904,1,0,1,0,0,0,20,0,False
+DQN | Enhanced 25D,1300053,True,False,success,34,1.1858503741687816,4,0,4,0,0,0,23,0,False
+DQN | Enhanced 25D,1300054,True,False,success,22,1.188912615857975,1,0,1,0,0,0,18,0,False
+DQN | Enhanced 25D,1300055,True,False,success,19,1.1750006805520812,1,0,1,0,0,0,16,0,False
+DQN | Enhanced 25D,1300056,True,False,success,20,1.1511311013677694,1,0,1,0,0,0,16,0,False
+DQN | Enhanced 25D,1300057,True,False,success,21,1.2931811587623352,1,0,1,0,0,0,19,0,False
+DQN | Enhanced 25D,1300058,True,False,success,7,1.0443487078880322,1,0,1,0,0,0,6,0,False
+DQN | Enhanced 25D,1300059,True,False,success,32,1.2007203420458916,3,0,3,0,0,0,23,0,False
+DQN | Enhanced 25D,1300060,True,False,success,24,1.0629212828915535,1,0,1,0,0,0,15,0,False
+DQN | Enhanced 25D,1300061,True,False,success,37,1.3067411768252537,4,0,4,0,0,0,27,0,False
+DQN | Enhanced 25D,1300062,True,False,success,11,1.096824404499497,1,0,1,0,0,0,9,0,False
+DQN | Enhanced 25D,1300063,True,False,success,20,1.1232942763130267,1,0,1,0,0,0,15,0,False
+DQN | Enhanced 25D,1300064,True,False,success,48,1.4561865427752727,4,0,4,0,0,0,34,0,False
+DQN | Enhanced 25D,1300065,True,False,success,13,1.069939970319372,1,0,1,0,0,0,10,0,False
+DQN | Enhanced 25D,1300066,True,False,success,35,0.890355180424804,4,0,4,0,0,5,14,0,False
+DQN | Enhanced 25D,1300067,True,False,success,38,1.2296880664970415,4,0,4,0,0,0,25,0,False
+DQN | Enhanced 25D,1300068,True,False,success,1,0.99,1,0,1,0,0,0,1,0,False
+DQN | Enhanced 25D,1300069,True,False,success,17,1.1263992148724529,1,0,1,0,0,0,14,0,False
+DQN | Enhanced 25D,1300070,True,False,success,5,1.0487997382908176,1,0,1,0,0,0,4,0,False
+DQN | Enhanced 25D,1300071,True,False,success,17,1.1517686696349343,1,0,1,0,0,0,14,0,False
+DQN | Enhanced 25D,1300072,True,False,success,16,1.1752716388654894,1,0,1,0,0,0,13,0,False
+DQN | Enhanced 25D,1300073,True,False,success,34,1.265334581031368,4,0,4,0,0,0,26,0,False
+DQN | Enhanced 25D,1300074,True,False,success,38,1.2730144702144908,4,0,4,0,0,0,26,0,False
+DQN | Enhanced 25D,1300075,True,False,success,55,1.0260965211970627,4,0,4,0,0,8,31,0,False
+DQN | Enhanced 25D,1300076,True,False,success,17,1.230235975844452,1,0,1,0,0,0,15,0,False
+DQN | Enhanced 25D,1300077,True,False,success,22,1.1597191447377744,1,0,1,0,0,0,17,0,False
+DQN | Enhanced 25D,1300078,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+DQN | Enhanced 25D,1300079,True,False,success,17,1.1006962804167593,1,0,1,0,0,0,13,0,False
+DQN | Enhanced 25D,1300080,True,False,success,12,1.067989684880518,1,0,1,0,0,0,9,0,False
+DQN | Enhanced 25D,1300081,True,False,success,32,1.0888403503495936,5,0,5,0,0,1,20,0,True
+DQN | Enhanced 25D,1300082,True,False,success,15,1.1206962804167593,1,0,1,0,0,0,13,0,False
+DQN | Enhanced 25D,1300083,True,False,success,9,0.9958092613730494,1,0,1,0,0,0,7,0,False
+DQN | Enhanced 25D,1300084,True,False,success,12,1.112583072424732,1,0,1,0,0,0,11,0,False
+DQN | Enhanced 25D,1300085,True,False,success,25,1.046399214872453,1,0,1,7,0,0,14,0,False
+DQN | Enhanced 25D,1300086,True,False,success,39,1.319020570161351,5,0,5,0,0,0,27,0,False
+DQN | Enhanced 25D,1300087,True,False,success,31,1.0244677436979506,4,0,4,0,1,0,18,0,False
+DQN | Enhanced 25D,1300088,True,False,success,8,1.084666230484696,1,0,1,0,0,0,6,0,False
+DQN | Enhanced 25D,1300089,True,False,success,47,1.450511466334412,5,0,5,0,0,0,37,0,False
+DQN | Enhanced 25D,1300090,True,False,success,9,1.0167906837528475,1,0,1,0,0,0,6,0,False
+DQN | Enhanced 25D,1300091,True,False,success,24,1.1564637482356546,1,0,1,0,0,0,18,0,False
+DQN | Enhanced 25D,1300092,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,13,0,False
+DQN | Enhanced 25D,1300093,True,False,success,11,1.077989684880518,1,0,1,0,0,0,9,0,False
+DQN | Enhanced 25D,1300094,True,False,success,19,1.1936430275397742,1,0,1,0,0,0,16,0,False
+DQN | Enhanced 25D,1300095,True,False,success,22,0.8658092613730495,1,0,1,2,0,0,7,0,False
+DQN | Enhanced 25D,1300096,True,False,success,61,1.2179957813890925,4,0,4,0,0,0,36,0,False
+DQN | Enhanced 25D,1300097,True,False,success,22,1.2185990785518808,1,0,1,0,0,0,19,0,False
+DQN | Enhanced 25D,1300098,True,False,success,31,1.1456781809693382,5,0,5,0,0,0,21,0,True
+DQN | Enhanced 25D,1300099,True,False,success,49,1.2182273363065177,5,0,5,0,0,0,30,0,False
+QR-DQN | Original,1300000,True,False,success,8,1.0644177117689977,1,0,1,0,0,0,7,0,False
+QR-DQN | Original,1300001,False,True,timeout,600,-5.978002449884258,5,5,0,0,0,0,2,2,False
+QR-DQN | Original,1300002,True,False,success,9,1.0417329843877567,1,0,1,0,0,0,7,0,False
+QR-DQN | Original,1300003,True,False,success,31,1.197640088640411,4,0,4,0,0,0,21,0,False
+QR-DQN | Original,1300004,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+QR-DQN | Original,1300005,True,False,success,10,1.099939970319372,1,0,1,0,0,0,8,0,False
+QR-DQN | Original,1300006,True,False,success,14,1.1306962804167593,1,0,1,0,0,0,13,0,False
+QR-DQN | Original,1300007,True,False,success,10,1.0317329843877567,1,0,1,0,0,0,7,0,False
+QR-DQN | Original,1300008,True,False,success,40,1.295679285402412,4,0,4,0,0,0,31,0,False
+QR-DQN | Original,1300009,False,True,timeout,600,-11.94293366629061,4,3,1,0,597,0,2,1,False
+QR-DQN | Original,1300010,True,False,success,40,1.3317069952490754,4,0,4,0,0,0,30,0,False
+QR-DQN | Original,1300011,True,False,success,8,1.0517329843877568,1,0,1,0,0,0,7,0,False
+QR-DQN | Original,1300012,False,True,timeout,600,-5.843764985920286,4,4,0,0,0,0,8,2,False
+QR-DQN | Original,1300013,True,False,success,19,1.4027984297449057,1,0,1,0,0,0,19,0,False
+QR-DQN | Original,1300014,False,True,timeout,600,-5.770011450478831,2,2,0,0,0,586,13,2,False
+QR-DQN | Original,1300015,True,False,success,20,1.1232942763130267,1,0,1,0,0,0,15,0,False
+QR-DQN | Original,1300016,True,False,success,22,1.1436355515659966,1,0,1,0,0,0,17,0,False
+QR-DQN | Original,1300017,True,False,success,10,1.059098927635415,1,0,1,0,0,0,8,0,False
+QR-DQN | Original,1300018,True,False,success,13,1.118448531900773,1,0,1,0,0,0,11,0,False
+QR-DQN | Original,1300019,False,True,timeout,600,-11.89243057487392,5,3,2,0,595,0,3,1,False
+QR-DQN | Original,1300020,False,True,timeout,600,-5.79882604722484,5,1,4,0,0,561,12,2,False
+QR-DQN | Original,1300021,True,False,success,64,1.0071186619246213,5,0,5,0,0,0,27,0,False
+QR-DQN | Original,1300022,True,False,success,4,1.0258664921938785,1,0,1,0,0,0,3,0,False
+QR-DQN | Original,1300023,False,True,timeout,600,-5.6071903373166245,3,2,1,0,0,0,15,1,False
+QR-DQN | Original,1300024,False,True,timeout,600,-5.417935353341982,5,5,0,0,0,0,25,4,False
+QR-DQN | Original,1300025,False,True,timeout,600,-5.871772705648036,5,5,0,0,0,0,8,1,False
+QR-DQN | Original,1300026,False,True,timeout,600,-5.673547115958311,4,4,0,0,0,0,13,2,False
+QR-DQN | Original,1300027,False,True,timeout,600,-5.529353658843926,5,4,1,0,0,574,20,2,False
+QR-DQN | Original,1300028,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,11,0,False
+QR-DQN | Original,1300029,True,False,success,21,1.3836644947626373,1,0,1,0,0,0,20,0,False
+QR-DQN | Original,1300030,False,True,timeout,600,-5.321410983097904,5,5,0,0,0,0,31,2,False
+QR-DQN | Original,1300031,False,True,timeout,600,-11.521077864598384,4,2,2,0,585,0,13,1,False
+QR-DQN | Original,1300032,True,False,success,17,1.1361352750592506,1,0,1,0,0,0,14,0,False
+QR-DQN | Original,1300033,True,False,success,11,1.219332460969392,1,0,1,0,0,0,11,0,False
+QR-DQN | Original,1300034,False,True,timeout,600,-11.24110088063256,3,3,0,0,558,0,14,1,False
+QR-DQN | Original,1300035,False,True,timeout,600,-5.703493837690117,5,5,0,0,0,573,12,2,False
+QR-DQN | Original,1300036,True,False,success,22,1.2583282196268688,1,0,1,0,0,0,19,0,False
+QR-DQN | Original,1300037,True,False,success,6,1.0002160404695852,1,0,1,0,0,0,4,0,False
+QR-DQN | Original,1300038,False,True,timeout,600,-5.935249276568331,5,5,0,0,0,595,5,2,False
+QR-DQN | Original,1300039,False,True,timeout,600,-5.8659001759871785,5,5,0,0,0,0,6,2,False
+QR-DQN | Original,1300040,True,False,success,8,1.1175994765816353,1,0,1,0,0,0,7,0,False
+QR-DQN | Original,1300041,False,True,timeout,600,-5.855482641837629,4,4,0,0,0,0,7,2,False
+QR-DQN | Original,1300042,False,True,timeout,600,-6.678536126736724,4,4,0,0,0,573,19,2,False
+QR-DQN | Original,1300043,True,False,success,17,1.080369248928494,1,0,1,0,0,0,12,0,False
+QR-DQN | Original,1300044,False,True,timeout,600,-10.98261021850216,3,1,2,0,571,0,25,1,False
+QR-DQN | Original,1300045,False,True,timeout,600,-5.802400523418285,4,4,0,0,0,0,7,2,False
+QR-DQN | Original,1300046,False,True,timeout,600,-10.886035749967874,5,3,2,0,571,0,27,1,False
+QR-DQN | Original,1300047,False,True,timeout,600,-11.404469187442972,4,4,0,0,575,0,16,1,False
+QR-DQN | Original,1300048,False,True,timeout,600,-11.463405421341715,3,2,1,0,585,0,14,1,False
+QR-DQN | Original,1300049,False,True,timeout,600,-11.631058324761431,4,3,1,0,585,0,10,1,False
+QR-DQN | Original,1300050,False,True,timeout,600,-5.843930446851162,4,4,0,0,0,589,10,2,False
+QR-DQN | Original,1300051,False,True,timeout,600,-5.212611756153958,4,3,1,0,0,559,35,2,False
+QR-DQN | Original,1300052,False,True,timeout,600,-5.525263812691618,4,1,3,0,0,570,21,2,True
+QR-DQN | Original,1300053,False,True,timeout,600,-5.520724269114408,4,3,1,0,0,0,21,1,False
+QR-DQN | Original,1300054,True,False,success,22,1.188912615857975,1,0,1,0,0,0,18,0,False
+QR-DQN | Original,1300055,True,False,success,19,1.1750006805520812,1,0,1,0,0,0,16,0,False
+QR-DQN | Original,1300056,False,True,timeout,600,-5.826811318835864,4,4,0,0,0,0,8,2,False
+QR-DQN | Original,1300057,True,False,success,21,1.293181158762335,1,0,1,0,0,0,19,0,False
+QR-DQN | Original,1300058,True,False,success,8,1.0343487078880322,1,0,1,0,0,0,6,0,False
+QR-DQN | Original,1300059,False,True,timeout,600,-5.519987388849581,3,2,1,0,0,0,23,1,False
+QR-DQN | Original,1300060,False,True,timeout,600,-5.841496428877364,5,5,0,0,0,0,6,2,False
+QR-DQN | Original,1300061,False,True,timeout,600,-11.047059450203516,4,3,1,0,569,0,27,1,False
+QR-DQN | Original,1300062,False,True,timeout,600,-11.583883326395892,4,4,0,0,575,16,9,1,False
+QR-DQN | Original,1300063,True,False,success,23,1.093294276313027,1,0,1,0,0,0,17,0,False
+QR-DQN | Original,1300064,False,True,timeout,600,-5.605829207692512,4,4,0,0,0,582,16,2,False
+QR-DQN | Original,1300065,True,False,success,13,1.069939970319372,1,0,1,0,0,0,10,0,False
+QR-DQN | Original,1300066,False,True,timeout,600,-5.934815299077099,4,4,0,0,0,0,4,1,False
+QR-DQN | Original,1300067,False,True,timeout,600,-5.441104280600782,4,3,1,0,0,0,23,2,False
+QR-DQN | Original,1300068,True,False,success,1,0.99,1,0,1,0,0,0,1,0,False
+QR-DQN | Original,1300069,True,False,success,17,1.1263992148724529,1,0,1,0,0,0,14,0,False
+QR-DQN | Original,1300070,True,False,success,5,1.0487997382908176,1,0,1,0,0,0,4,0,False
+QR-DQN | Original,1300071,True,False,success,17,1.1517686696349343,1,0,1,0,0,0,14,0,False
+QR-DQN | Original,1300072,True,False,success,16,1.1752716388654894,1,0,1,0,0,0,13,0,False
+QR-DQN | Original,1300073,False,True,timeout,600,-11.204881459438068,4,4,0,0,575,0,23,1,False
+QR-DQN | Original,1300074,True,False,success,44,1.2583433045109615,4,0,4,0,0,0,29,0,False
+QR-DQN | Original,1300075,False,True,timeout,600,-5.939390317750255,4,4,0,0,0,0,4,2,False
+QR-DQN | Original,1300076,True,False,success,24,1.160235975844452,1,0,1,0,0,0,17,0,False
+QR-DQN | Original,1300077,True,False,success,23,1.1497191447377744,1,0,1,0,0,0,17,0,False
+QR-DQN | Original,1300078,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+QR-DQN | Original,1300079,True,False,success,19,1.0806962804167592,1,0,1,0,0,0,13,0,False
+QR-DQN | Original,1300080,True,False,success,42,0.837887782559602,4,0,4,0,0,0,12,0,False
+QR-DQN | Original,1300081,True,False,success,20,1.1951989531632703,1,0,1,0,0,0,17,0,False
+QR-DQN | Original,1300082,True,False,success,33,0.9543376776030824,4,0,4,0,0,0,14,0,False
+QR-DQN | Original,1300083,False,True,timeout,600,-11.83783213581311,4,2,2,0,591,0,4,1,False
+QR-DQN | Original,1300084,False,True,timeout,600,-11.621058324761432,4,2,2,0,584,0,10,1,False
+QR-DQN | Original,1300085,False,True,timeout,600,-5.697733872739874,3,1,2,0,0,579,17,2,False
+QR-DQN | Original,1300086,False,True,timeout,600,-5.80043117704344,5,5,0,0,0,589,9,2,False
+QR-DQN | Original,1300087,True,False,success,43,0.9372349118275234,4,0,4,0,0,12,20,0,False
+QR-DQN | Original,1300088,True,False,success,6,1.104666230484696,1,0,1,0,0,0,6,0,False
+QR-DQN | Original,1300089,False,True,timeout,600,-5.9999999999999165,5,5,0,0,0,0,1,1,False
+QR-DQN | Original,1300090,True,False,success,8,1.0267906837528475,1,0,1,0,0,0,6,0,False
+QR-DQN | Original,1300091,True,False,success,22,1.1764637482356544,1,0,1,0,0,0,18,0,False
+QR-DQN | Original,1300092,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,13,0,False
+QR-DQN | Original,1300093,True,False,success,11,1.077989684880518,1,0,1,0,0,0,9,0,False
+QR-DQN | Original,1300094,False,True,timeout,600,-11.449998369646394,4,3,1,0,582,0,15,1,False
+QR-DQN | Original,1300095,False,True,timeout,600,-5.942430574874002,4,4,0,0,0,0,3,1,False
+QR-DQN | Original,1300096,False,True,timeout,600,-5.2297484522886295,4,3,1,0,0,553,35,2,False
+QR-DQN | Original,1300097,True,False,success,22,1.2185990785518808,1,0,1,0,0,0,19,0,False
+QR-DQN | Original,1300098,True,False,success,25,1.1920367837830153,1,0,1,0,0,0,20,0,False
+QR-DQN | Original,1300099,False,True,timeout,600,-5.568880029655245,5,5,0,0,0,0,16,4,False
+QR-DQN | Trained 7D,1300000,True,False,success,8,1.0644177117689977,1,0,1,0,0,0,7,0,False
+QR-DQN | Trained 7D,1300001,False,True,timeout,600,-7.648122915052579,5,5,0,0,0,599,2,2,False
+QR-DQN | Trained 7D,1300002,False,True,timeout,600,-5.934133507806084,4,4,0,0,0,597,4,2,False
+QR-DQN | Trained 7D,1300003,False,True,timeout,600,-5.802219077138628,4,4,0,0,0,591,8,2,False
+QR-DQN | Trained 7D,1300004,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+QR-DQN | Trained 7D,1300005,True,False,success,8,1.119939970319372,1,0,1,0,0,0,8,0,False
+QR-DQN | Trained 7D,1300006,True,False,success,14,1.1306962804167593,1,0,1,0,0,0,13,0,False
+QR-DQN | Trained 7D,1300007,True,False,success,11,1.0217329843877567,1,0,1,0,0,0,7,0,False
+QR-DQN | Trained 7D,1300008,False,True,timeout,600,-5.645340200093196,4,4,0,0,0,584,14,2,False
+QR-DQN | Trained 7D,1300009,True,False,success,35,0.710216040469585,4,0,4,0,0,25,5,0,False
+QR-DQN | Trained 7D,1300010,False,True,timeout,600,-5.777712443348151,4,4,0,0,0,0,8,2,False
+QR-DQN | Trained 7D,1300011,True,False,success,8,1.0517329843877568,1,0,1,0,0,0,7,0,False
+QR-DQN | Trained 7D,1300012,False,True,timeout,600,-5.8717962895021065,4,4,0,0,0,590,9,2,False
+QR-DQN | Trained 7D,1300013,True,False,success,19,1.4027984297449057,1,0,1,0,0,0,19,0,False
+QR-DQN | Trained 7D,1300014,True,False,success,17,1.1006962804167593,1,0,1,0,0,0,15,0,False
+QR-DQN | Trained 7D,1300015,True,False,success,19,1.1332942763130267,1,0,1,0,0,0,15,0,False
+QR-DQN | Trained 7D,1300016,True,False,success,48,0.903315133408685,4,0,4,0,0,0,18,0,False
+QR-DQN | Trained 7D,1300017,True,False,success,9,1.069098927635415,1,0,1,0,0,0,8,0,False
+QR-DQN | Trained 7D,1300018,True,False,success,35,0.917956841474812,5,0,5,0,0,16,12,0,False
+QR-DQN | Trained 7D,1300019,True,False,success,5,1.0212108223122391,1,0,1,0,0,0,4,0,False
+QR-DQN | Trained 7D,1300020,False,True,timeout,600,-5.924115346033389,5,5,0,0,0,594,5,2,False
+QR-DQN | Trained 7D,1300021,False,True,timeout,600,-5.991575809024792,5,5,0,0,0,0,2,2,False
+QR-DQN | Trained 7D,1300022,True,False,success,4,1.0258664921938785,1,0,1,0,0,0,3,0,False
+QR-DQN | Trained 7D,1300023,True,False,success,20,1.2064510598696234,1,0,1,0,0,0,16,0,False
+QR-DQN | Trained 7D,1300024,False,True,timeout,600,-5.385002107245149,5,5,0,0,0,569,27,2,False
+QR-DQN | Trained 7D,1300025,True,False,success,39,1.2252968374109905,5,0,5,0,0,0,27,0,False
+QR-DQN | Trained 7D,1300026,True,False,success,37,1.1195229306663994,4,0,4,0,0,8,21,0,False
+QR-DQN | Trained 7D,1300027,False,True,timeout,600,-9.80372851288238,5,4,1,0,0,551,20,2,False
+QR-DQN | Trained 7D,1300028,True,False,success,13,1.1406962804167593,1,0,1,0,0,0,11,0,False
+QR-DQN | Trained 7D,1300029,True,False,success,23,1.3636644947626375,1,0,1,0,0,0,20,0,False
+QR-DQN | Trained 7D,1300030,False,True,timeout,600,-5.9999999999999165,5,5,0,0,0,0,1,2,False
+QR-DQN | Trained 7D,1300031,False,True,timeout,600,-5.968599021642025,4,4,0,0,0,0,2,4,False
+QR-DQN | Trained 7D,1300032,True,False,success,17,1.1361352750592506,1,0,1,0,0,0,14,0,False
+QR-DQN | Trained 7D,1300033,True,False,success,11,1.219332460969392,1,0,1,0,0,0,11,0,False
+QR-DQN | Trained 7D,1300034,True,False,success,22,1.163643027539774,1,0,1,0,0,0,16,0,False
+QR-DQN | Trained 7D,1300035,False,True,timeout,600,-5.768070267629942,5,5,0,0,0,585,12,2,False
+QR-DQN | Trained 7D,1300036,True,False,success,22,1.2583282196268686,1,0,1,0,0,0,19,0,False
+QR-DQN | Trained 7D,1300037,True,False,success,6,1.0002160404695852,1,0,1,0,0,0,4,0,False
+QR-DQN | Trained 7D,1300038,False,True,timeout,600,-5.900973924347462,5,5,0,0,0,595,5,2,False
+QR-DQN | Trained 7D,1300039,False,True,timeout,600,-5.867429733353202,5,5,0,0,0,594,6,2,False
+QR-DQN | Trained 7D,1300040,True,False,success,8,1.1175994765816353,1,0,1,0,0,0,7,0,False
+QR-DQN | Trained 7D,1300041,False,True,timeout,600,-5.9999999999999165,4,4,0,0,0,0,1,2,False
+QR-DQN | Trained 7D,1300042,False,True,timeout,600,-6.80483390660148,4,4,0,4,0,569,21,2,False
+QR-DQN | Trained 7D,1300043,True,False,success,15,1.100369248928494,1,0,1,0,0,0,12,0,False
+QR-DQN | Trained 7D,1300044,True,False,success,33,1.4110311786840188,3,0,3,0,0,0,26,0,False
+QR-DQN | Trained 7D,1300045,False,True,timeout,600,-5.835333769515269,4,4,0,0,0,574,7,2,False
+QR-DQN | Trained 7D,1300046,False,True,timeout,600,-5.9999999999999165,5,5,0,0,0,0,1,2,False
+QR-DQN | Trained 7D,1300047,False,True,timeout,600,-5.654469187443049,4,4,0,7,0,0,16,1,False
+QR-DQN | Trained 7D,1300048,True,False,success,16,1.240235975844452,1,0,1,0,0,0,15,0,False
+QR-DQN | Trained 7D,1300049,True,False,success,35,0.9020913819987706,4,0,4,0,0,15,13,0,False
+QR-DQN | Trained 7D,1300050,False,True,timeout,600,-5.861314723350804,4,4,0,0,0,591,9,2,False
+QR-DQN | Trained 7D,1300051,False,True,timeout,600,-5.906489022390792,4,4,0,0,0,0,4,2,False
+QR-DQN | Trained 7D,1300052,False,True,timeout,600,-5.525263812691618,4,1,3,0,0,568,21,2,False
+QR-DQN | Trained 7D,1300053,False,True,timeout,600,-5.6484147646503695,4,4,0,0,0,581,16,2,False
+QR-DQN | Trained 7D,1300054,True,False,success,24,1.168912615857975,1,0,1,0,0,0,18,0,False
+QR-DQN | Trained 7D,1300055,True,False,success,19,1.1750006805520812,1,0,1,0,0,0,16,0,False
+QR-DQN | Trained 7D,1300056,False,True,timeout,600,-5.807967826267566,4,4,0,0,0,0,9,2,False
+QR-DQN | Trained 7D,1300057,True,False,success,21,1.2931811587623352,1,0,1,0,0,0,19,0,False
+QR-DQN | Trained 7D,1300058,True,False,success,8,1.0343487078880322,1,0,1,0,0,0,6,0,False
+QR-DQN | Trained 7D,1300059,False,True,timeout,600,-5.981983842088397,3,3,0,0,0,0,2,2,False
+QR-DQN | Trained 7D,1300060,False,True,timeout,600,-5.842364603948945,5,5,0,0,0,594,6,2,False
+QR-DQN | Trained 7D,1300061,False,True,timeout,600,-5.705645198572107,4,4,0,0,0,0,11,2,False
+QR-DQN | Trained 7D,1300062,False,True,timeout,600,-5.828016414008379,4,3,1,0,0,588,10,2,False
+QR-DQN | Trained 7D,1300063,False,True,timeout,600,-5.966713284420226,5,5,0,0,0,598,3,2,False
+QR-DQN | Trained 7D,1300064,False,True,timeout,600,-5.934133507806054,4,4,0,0,0,0,5,6,False
+QR-DQN | Trained 7D,1300065,True,False,success,11,1.089939970319372,1,0,1,0,0,0,10,0,False
+QR-DQN | Trained 7D,1300066,True,False,success,15,1.0742836285582342,1,0,1,0,0,0,11,0,False
+QR-DQN | Trained 7D,1300067,False,True,timeout,600,-5.438957585147397,4,3,1,0,0,569,23,2,False
+QR-DQN | Trained 7D,1300068,True,False,success,1,0.99,1,0,1,0,0,0,1,0,False
+QR-DQN | Trained 7D,1300069,True,False,success,17,1.1263992148724529,1,0,1,0,0,0,14,0,False
+QR-DQN | Trained 7D,1300070,True,False,success,5,1.0487997382908176,1,0,1,0,0,0,4,0,False
+QR-DQN | Trained 7D,1300071,True,False,success,17,1.1517686696349343,1,0,1,0,0,0,14,0,False
+QR-DQN | Trained 7D,1300072,True,False,success,16,1.1752716388654894,1,0,1,0,0,0,13,0,False
+QR-DQN | Trained 7D,1300073,False,True,timeout,600,-5.970368298385534,4,4,0,0,0,0,2,2,False
+QR-DQN | Trained 7D,1300074,False,True,timeout,600,-5.7377988262967925,4,4,0,0,0,0,10,2,False
+QR-DQN | Trained 7D,1300075,False,True,timeout,600,-5.982914183167281,4,4,0,0,0,0,2,2,False
+QR-DQN | Trained 7D,1300076,True,False,success,18,1.220235975844452,1,0,1,0,0,0,15,0,False
+QR-DQN | Trained 7D,1300077,True,False,success,20,1.1797191447377744,1,0,1,0,0,0,17,0,False
+QR-DQN | Trained 7D,1300078,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+QR-DQN | Trained 7D,1300079,True,False,success,17,1.1006962804167593,1,0,1,0,0,0,13,0,False
+QR-DQN | Trained 7D,1300080,True,False,success,12,1.067989684880518,1,0,1,0,0,0,9,0,False
+QR-DQN | Trained 7D,1300081,True,False,success,22,1.1751989531632705,1,0,1,0,0,0,17,0,False
+QR-DQN | Trained 7D,1300082,True,False,success,17,1.1006962804167593,1,0,1,0,0,0,13,0,False
+QR-DQN | Trained 7D,1300083,True,False,success,7,1.0158092613730494,1,0,1,0,0,0,5,0,False
+QR-DQN | Trained 7D,1300084,True,False,success,15,1.0825830724247318,1,0,1,0,0,0,11,0,False
+QR-DQN | Trained 7D,1300085,True,False,success,33,1.005199373357108,3,0,3,0,0,11,16,0,False
+QR-DQN | Trained 7D,1300086,False,True,timeout,600,-5.9999999999999165,5,5,0,0,0,0,1,2,False
+QR-DQN | Trained 7D,1300087,False,True,timeout,600,-5.702106899585278,4,4,0,0,0,588,11,2,False
+QR-DQN | Trained 7D,1300088,True,False,success,6,1.104666230484696,1,0,1,0,0,0,6,0,False
+QR-DQN | Trained 7D,1300089,False,True,timeout,600,-5.770055747217517,5,5,0,0,0,589,9,2,False
+QR-DQN | Trained 7D,1300090,True,False,success,8,1.0267906837528475,1,0,1,0,0,0,6,0,False
+QR-DQN | Trained 7D,1300091,False,True,timeout,600,-5.65201846745854,5,4,1,0,0,577,19,2,False
+QR-DQN | Trained 7D,1300092,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,13,0,False
+QR-DQN | Trained 7D,1300093,True,False,success,11,1.077989684880518,1,0,1,0,0,0,9,0,False
+QR-DQN | Trained 7D,1300094,False,True,timeout,600,-5.806393079048025,4,4,0,0,0,574,9,2,False
+QR-DQN | Trained 7D,1300095,True,False,success,6,1.0258092613730494,1,0,1,0,0,0,5,0,False
+QR-DQN | Trained 7D,1300096,True,False,success,42,1.4059698772716152,4,0,4,0,0,0,34,0,False
+QR-DQN | Trained 7D,1300097,True,False,success,22,1.2185990785518808,1,0,1,0,0,0,19,0,False
+QR-DQN | Trained 7D,1300098,True,False,success,24,1.2020367837830153,1,0,1,0,0,0,20,0,False
+QR-DQN | Trained 7D,1300099,False,True,timeout,600,-5.934430868930792,5,5,0,0,0,0,3,2,False
+QR-DQN | Enhanced 25D,1300000,True,False,success,9,1.0544177117689977,1,0,1,0,0,0,7,0,False
+QR-DQN | Enhanced 25D,1300001,True,False,success,19,1.009939970319372,1,0,1,0,0,1,13,0,False
+QR-DQN | Enhanced 25D,1300002,True,False,success,19,0.9417329843877568,1,0,1,10,0,0,7,0,False
+QR-DQN | Enhanced 25D,1300003,True,False,success,39,1.1003443068743144,4,0,4,0,0,1,26,0,False
+QR-DQN | Enhanced 25D,1300004,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+QR-DQN | Enhanced 25D,1300005,True,False,success,8,1.119939970319372,1,0,1,0,0,0,8,0,False
+QR-DQN | Enhanced 25D,1300006,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,13,0,False
+QR-DQN | Enhanced 25D,1300007,True,False,success,8,1.0517329843877568,1,0,1,0,0,0,7,0,False
+QR-DQN | Enhanced 25D,1300008,True,False,success,78,0.91432370007593,4,0,4,0,0,3,36,0,False
+QR-DQN | Enhanced 25D,1300009,True,False,success,5,0.9907077308955464,1,0,1,0,0,0,3,0,False
+QR-DQN | Enhanced 25D,1300010,True,False,success,34,1.3837160497870455,4,0,4,0,0,0,28,0,False
+QR-DQN | Enhanced 25D,1300011,True,False,success,8,1.0517329843877568,1,0,1,0,0,0,7,0,False
+QR-DQN | Enhanced 25D,1300012,True,False,success,21,1.1788180865043651,1,0,1,0,0,0,18,0,False
+QR-DQN | Enhanced 25D,1300013,True,False,success,19,1.4027984297449057,1,0,1,0,0,0,19,0,False
+QR-DQN | Enhanced 25D,1300014,True,False,success,28,0.9906962804167592,2,0,2,0,0,0,18,0,False
+QR-DQN | Enhanced 25D,1300015,True,False,success,19,1.1332942763130267,1,0,1,0,0,0,15,0,False
+QR-DQN | Enhanced 25D,1300016,True,False,success,22,1.1436355515659966,1,0,1,0,0,0,17,0,False
+QR-DQN | Enhanced 25D,1300017,True,False,success,10,1.059098927635415,1,0,1,0,0,0,8,0,False
+QR-DQN | Enhanced 25D,1300018,True,False,success,13,1.118448531900773,1,0,1,0,0,0,11,0,False
+QR-DQN | Enhanced 25D,1300019,True,False,success,6,1.0112108223122391,1,0,1,0,0,0,4,0,False
+QR-DQN | Enhanced 25D,1300020,True,False,success,18,1.026824404499497,1,0,1,0,0,0,13,0,False
+QR-DQN | Enhanced 25D,1300021,True,False,success,37,1.1942867587535186,5,0,5,1,0,0,23,0,True
+QR-DQN | Enhanced 25D,1300022,True,False,success,4,1.0258664921938785,1,0,1,0,0,0,3,0,False
+QR-DQN | Enhanced 25D,1300023,True,False,success,19,1.2164510598696234,1,0,1,0,0,0,16,0,False
+QR-DQN | Enhanced 25D,1300024,True,False,success,43,1.2917885765077337,5,0,5,0,0,0,32,0,False
+QR-DQN | Enhanced 25D,1300025,True,False,success,36,1.248595954202937,5,0,5,0,0,0,27,0,False
+QR-DQN | Enhanced 25D,1300026,True,False,success,21,1.219306890196814,1,0,1,0,0,0,17,0,False
+QR-DQN | Enhanced 25D,1300027,True,False,success,34,1.192769954036589,5,0,5,0,0,0,22,0,False
+QR-DQN | Enhanced 25D,1300028,True,False,success,13,1.1406962804167593,1,0,1,0,0,0,11,0,False
+QR-DQN | Enhanced 25D,1300029,True,False,success,21,1.3836644947626373,1,0,1,0,0,0,20,0,False
+QR-DQN | Enhanced 25D,1300030,True,False,success,49,1.4852028537226276,5,0,5,0,0,0,37,0,False
+QR-DQN | Enhanced 25D,1300031,True,False,success,16,1.1825635325877828,1,0,1,0,0,0,14,0,False
+QR-DQN | Enhanced 25D,1300032,True,False,success,19,1.1161352750592506,1,0,1,0,0,0,14,0,False
+QR-DQN | Enhanced 25D,1300033,True,False,success,11,1.219332460969392,1,0,1,0,0,0,11,0,False
+QR-DQN | Enhanced 25D,1300034,True,False,success,22,1.1636430275397742,1,0,1,0,0,0,16,0,False
+QR-DQN | Enhanced 25D,1300035,True,False,success,32,1.0613583818084875,5,0,5,1,0,0,18,0,False
+QR-DQN | Enhanced 25D,1300036,True,False,success,22,1.2583282196268686,1,0,1,0,0,0,19,0,False
+QR-DQN | Enhanced 25D,1300037,True,False,success,6,1.0002160404695852,1,0,1,0,0,0,4,0,False
+QR-DQN | Enhanced 25D,1300038,True,False,success,16,1.2022657070663314,1,0,1,0,0,0,14,0,False
+QR-DQN | Enhanced 25D,1300039,True,False,success,16,1.0884485319007733,1,0,1,0,0,0,11,0,False
+QR-DQN | Enhanced 25D,1300040,True,False,success,8,1.1175994765816353,1,0,1,0,0,0,7,0,False
+QR-DQN | Enhanced 25D,1300041,True,False,success,37,1.3103263419773796,4,0,4,0,0,0,27,0,False
+QR-DQN | Enhanced 25D,1300042,True,False,success,40,1.3601380667659466,4,0,4,0,0,1,30,0,False
+QR-DQN | Enhanced 25D,1300043,True,False,success,16,1.090369248928494,1,0,1,0,0,0,12,0,False
+QR-DQN | Enhanced 25D,1300044,True,False,success,36,1.3810311786840188,3,0,3,0,0,0,27,0,False
+QR-DQN | Enhanced 25D,1300045,True,False,success,94,0.3522810399357708,4,0,4,1,0,8,26,0,False
+QR-DQN | Enhanced 25D,1300046,True,False,success,33,1.5076056472183066,5,0,5,0,0,0,28,0,False
+QR-DQN | Enhanced 25D,1300047,False,True,timeout,600,-5.6579059451505564,4,4,0,56,0,102,20,11,False
+QR-DQN | Enhanced 25D,1300048,True,False,success,17,1.230235975844452,1,0,1,0,0,0,15,0,False
+QR-DQN | Enhanced 25D,1300049,True,False,success,14,1.0925830724247318,1,0,1,0,0,0,11,0,False
+QR-DQN | Enhanced 25D,1300050,True,False,success,37,0.873351927327693,4,0,4,1,0,3,17,0,False
+QR-DQN | Enhanced 25D,1300051,True,False,success,49,1.358370858409961,4,0,4,0,0,0,35,0,False
+QR-DQN | Enhanced 25D,1300052,True,False,success,23,1.2233203053234905,1,0,1,0,0,0,20,0,False
+QR-DQN | Enhanced 25D,1300053,True,False,success,24,1.2722089769824585,1,0,1,0,0,0,22,0,False
+QR-DQN | Enhanced 25D,1300054,True,False,success,23,1.178912615857975,1,0,1,0,0,0,18,0,False
+QR-DQN | Enhanced 25D,1300055,True,False,success,19,1.1750006805520812,1,0,1,0,0,0,16,0,False
+QR-DQN | Enhanced 25D,1300056,True,False,success,17,1.1811311013677694,1,0,1,0,0,0,16,0,False
+QR-DQN | Enhanced 25D,1300057,True,False,success,21,1.293181158762335,1,0,1,0,0,0,19,0,False
+QR-DQN | Enhanced 25D,1300058,True,False,success,8,1.0343487078880322,1,0,1,0,0,0,6,0,False
+QR-DQN | Enhanced 25D,1300059,True,False,success,34,1.189017409113854,3,0,3,0,0,0,25,0,False
+QR-DQN | Enhanced 25D,1300060,True,False,success,39,0.9273559139327104,5,0,5,4,0,0,16,0,False
+QR-DQN | Enhanced 25D,1300061,True,False,success,35,1.3357723137661974,4,0,4,0,0,0,27,0,False
+QR-DQN | Enhanced 25D,1300062,True,False,success,11,1.096824404499497,1,0,1,0,0,0,9,0,False
+QR-DQN | Enhanced 25D,1300063,True,False,success,21,1.113294276313027,1,0,1,0,0,0,15,0,False
+QR-DQN | Enhanced 25D,1300064,True,False,success,52,1.4160433434619113,4,0,4,0,0,2,38,0,False
+QR-DQN | Enhanced 25D,1300065,True,False,success,12,1.079939970319372,1,0,1,0,0,0,10,0,False
+QR-DQN | Enhanced 25D,1300066,True,False,success,15,1.0742836285582342,1,0,1,0,0,0,11,0,False
+QR-DQN | Enhanced 25D,1300067,True,False,success,38,1.2276170581359014,4,0,4,0,0,1,25,0,False
+QR-DQN | Enhanced 25D,1300068,True,False,success,1,0.99,1,0,1,0,0,0,1,0,False
+QR-DQN | Enhanced 25D,1300069,True,False,success,17,1.1263992148724529,1,0,1,0,0,0,14,0,False
+QR-DQN | Enhanced 25D,1300070,True,False,success,5,1.0487997382908176,1,0,1,0,0,0,4,0,False
+QR-DQN | Enhanced 25D,1300071,True,False,success,17,1.1517686696349343,1,0,1,0,0,0,14,0,False
+QR-DQN | Enhanced 25D,1300072,True,False,success,16,1.1752716388654894,1,0,1,0,0,0,13,0,False
+QR-DQN | Enhanced 25D,1300073,True,False,success,32,1.2794676686436524,4,0,4,0,0,0,26,0,False
+QR-DQN | Enhanced 25D,1300074,True,False,success,38,1.2951705613410809,4,0,4,0,0,0,27,0,False
+QR-DQN | Enhanced 25D,1300075,True,False,success,39,1.1993034587782536,4,0,4,0,0,0,27,0,False
+QR-DQN | Enhanced 25D,1300076,True,False,success,17,1.230235975844452,1,0,1,0,0,0,15,0,False
+QR-DQN | Enhanced 25D,1300077,True,False,success,22,1.1597191447377744,1,0,1,0,0,0,17,0,False
+QR-DQN | Enhanced 25D,1300078,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+QR-DQN | Enhanced 25D,1300079,True,False,success,19,1.0806962804167592,1,0,1,0,0,0,13,0,False
+QR-DQN | Enhanced 25D,1300080,True,False,success,14,1.047989684880518,1,0,1,0,0,0,9,0,False
+QR-DQN | Enhanced 25D,1300081,True,False,success,20,1.1951989531632703,1,0,1,0,0,0,17,0,False
+QR-DQN | Enhanced 25D,1300082,True,False,success,17,1.1006962804167593,1,0,1,0,0,0,13,0,False
+QR-DQN | Enhanced 25D,1300083,True,False,success,8,1.0058092613730494,1,0,1,0,0,0,5,0,False
+QR-DQN | Enhanced 25D,1300084,True,False,success,12,1.112583072424732,1,0,1,0,0,0,11,0,False
+QR-DQN | Enhanced 25D,1300085,True,False,success,22,1.0763992148724528,1,0,1,1,0,0,16,0,False
+QR-DQN | Enhanced 25D,1300086,True,False,success,43,1.278408782586298,5,0,5,0,0,0,29,0,False
+QR-DQN | Enhanced 25D,1300087,True,False,success,17,1.1608263465116275,1,0,1,0,0,0,14,0,False
+QR-DQN | Enhanced 25D,1300088,True,False,success,6,1.104666230484696,1,0,1,0,0,0,6,0,False
+QR-DQN | Enhanced 25D,1300089,True,False,success,55,1.3600474302369543,5,0,5,0,0,2,39,0,False
+QR-DQN | Enhanced 25D,1300090,True,False,success,8,1.0267906837528475,1,0,1,0,0,0,6,0,False
+QR-DQN | Enhanced 25D,1300091,True,False,success,22,1.1764637482356546,1,0,1,0,0,0,18,0,False
+QR-DQN | Enhanced 25D,1300092,True,False,success,20,1.0706962804167592,1,0,1,0,0,0,15,0,False
+QR-DQN | Enhanced 25D,1300093,True,False,success,10,1.087989684880518,1,0,1,0,0,0,9,0,False
+QR-DQN | Enhanced 25D,1300094,True,False,success,24,1.1436430275397742,1,0,1,0,0,0,18,0,False
+QR-DQN | Enhanced 25D,1300095,True,False,success,8,1.0058092613730494,1,0,1,0,0,0,5,0,False
+QR-DQN | Enhanced 25D,1300096,True,False,success,42,1.4059698772716152,4,0,4,0,0,0,34,0,False
+QR-DQN | Enhanced 25D,1300097,True,False,success,21,1.2285990785518808,1,0,1,0,0,0,19,0,False
+QR-DQN | Enhanced 25D,1300098,True,False,success,38,1.0983841252082454,5,0,5,0,0,0,24,0,False
+QR-DQN | Enhanced 25D,1300099,True,False,success,394,-2.2317726636934667,5,0,5,53,0,66,32,0,False
+PPO | Original,1300000,True,False,success,9,1.0544177117689977,1,0,1,0,0,0,7,0,False
+PPO | Original,1300001,True,False,success,23,0.969939970319372,1,0,1,0,0,0,13,0,False
+PPO | Original,1300002,True,False,success,9,1.0417329843877567,1,0,1,0,0,0,7,0,False
+PPO | Original,1300003,True,False,success,37,1.122742039311751,4,0,4,0,0,0,27,0,False
+PPO | Original,1300004,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+PPO | Original,1300005,True,False,success,9,1.109939970319372,1,0,1,0,0,0,8,0,False
+PPO | Original,1300006,True,False,success,14,1.1306962804167593,1,0,1,0,0,0,13,0,False
+PPO | Original,1300007,True,False,success,8,1.0517329843877568,1,0,1,0,0,0,7,0,False
+PPO | Original,1300008,True,False,success,47,1.2239976392017982,4,0,4,0,0,0,33,0,False
+PPO | Original,1300009,True,False,success,4,1.0007077308955463,1,0,1,0,0,0,3,0,False
+PPO | Original,1300010,True,False,success,34,1.3837160497870455,4,0,4,0,0,0,28,0,False
+PPO | Original,1300011,True,False,success,8,1.0517329843877568,1,0,1,0,0,0,7,0,False
+PPO | Original,1300012,True,False,success,21,1.1788180865043651,1,0,1,0,0,0,18,0,False
+PPO | Original,1300013,True,False,success,19,1.4027984297449057,1,0,1,0,0,0,19,0,False
+PPO | Original,1300014,False,True,timeout,600,-5.742945116769485,2,2,0,0,0,0,14,2,False
+PPO | Original,1300015,True,False,success,19,1.1332942763130267,1,0,1,0,0,0,15,0,False
+PPO | Original,1300016,True,False,success,20,1.1636355515659966,1,0,1,0,0,0,17,0,False
+PPO | Original,1300017,True,False,success,9,1.069098927635415,1,0,1,0,0,0,8,0,False
+PPO | Original,1300018,True,False,success,13,1.118448531900773,1,0,1,0,0,0,11,0,False
+PPO | Original,1300019,True,False,success,5,1.0212108223122391,1,0,1,0,0,0,4,0,False
+PPO | Original,1300020,True,False,success,15,1.056824404499497,1,0,1,0,0,0,11,0,False
+PPO | Original,1300021,True,False,success,34,1.2242867587535189,5,0,5,0,0,0,23,0,True
+PPO | Original,1300022,True,False,success,4,1.0258664921938785,1,0,1,0,0,0,3,0,False
+PPO | Original,1300023,True,False,success,19,1.2164510598696234,1,0,1,0,0,0,16,0,False
+PPO | Original,1300024,True,False,success,40,1.282121037091101,5,0,5,0,0,0,29,0,False
+PPO | Original,1300025,True,False,success,36,1.248595954202937,5,0,5,0,0,0,27,0,False
+PPO | Original,1300026,True,False,success,31,1.1329482873831371,4,0,4,0,0,0,22,0,True
+PPO | Original,1300027,True,False,success,25,1.269128556850266,1,0,1,0,0,0,21,0,False
+PPO | Original,1300028,True,False,success,17,1.1006962804167593,1,0,1,0,0,0,13,0,False
+PPO | Original,1300029,True,False,success,23,1.3636644947626375,1,0,1,0,0,0,20,0,False
+PPO | Original,1300030,True,False,success,47,1.4260514641505833,5,0,5,0,0,0,35,0,False
+PPO | Original,1300031,True,False,success,15,1.1925635325877826,1,0,1,0,0,0,14,0,False
+PPO | Original,1300032,True,False,success,17,1.1361352750592506,1,0,1,0,0,0,14,0,False
+PPO | Original,1300033,True,False,success,11,1.219332460969392,1,0,1,0,0,0,11,0,False
+PPO | Original,1300034,True,False,success,22,1.163643027539774,1,0,1,0,0,0,16,0,False
+PPO | Original,1300035,True,False,success,23,1.1377169846221646,1,0,1,0,0,0,18,0,False
+PPO | Original,1300036,True,False,success,23,1.2483282196268686,1,0,1,0,0,0,19,0,False
+PPO | Original,1300037,True,False,success,5,1.0102160404695852,1,0,1,0,0,0,4,0,False
+PPO | Original,1300038,True,False,success,25,1.112265707066331,1,0,1,0,0,0,20,0,False
+PPO | Original,1300039,True,False,success,14,1.1084485319007733,1,0,1,0,0,0,11,0,False
+PPO | Original,1300040,True,False,success,8,1.1175994765816353,1,0,1,0,0,0,7,0,False
+PPO | Original,1300041,True,False,success,35,1.3266715853282007,4,0,4,0,0,0,27,0,False
+PPO | Original,1300042,True,False,success,39,1.3588068009833647,4,0,4,0,0,0,29,0,False
+PPO | Original,1300043,True,False,success,16,1.090369248928494,1,0,1,0,0,0,12,0,False
+PPO | Original,1300044,True,False,success,32,1.4210311786840188,3,0,3,0,0,0,26,0,False
+PPO | Original,1300045,True,False,success,23,1.0663992148724528,1,0,1,0,0,0,18,0,False
+PPO | Original,1300046,True,False,success,34,1.4976056472183066,5,0,5,0,0,0,28,0,False
+PPO | Original,1300047,False,True,timeout,600,-5.657905945150518,4,4,0,0,0,0,18,2,False
+PPO | Original,1300048,True,False,success,16,1.240235975844452,1,0,1,0,0,0,15,0,False
+PPO | Original,1300049,True,False,success,14,1.0925830724247318,1,0,1,0,0,0,11,0,False
+PPO | Original,1300050,True,False,success,16,1.044551768843038,1,0,1,0,0,0,14,0,False
+PPO | Original,1300051,False,True,timeout,600,-5.8023889057053655,4,4,0,0,0,0,8,2,False
+PPO | Original,1300052,True,False,success,25,1.2033203053234904,1,0,1,0,0,0,20,0,False
+PPO | Original,1300053,True,False,success,32,1.2058503741687816,4,0,4,0,0,0,23,0,False
+PPO | Original,1300054,True,False,success,23,1.178912615857975,1,0,1,0,0,0,18,0,False
+PPO | Original,1300055,True,False,success,20,1.1650006805520814,1,0,1,0,0,0,16,0,False
+PPO | Original,1300056,True,False,success,18,1.1711311013677694,1,0,1,0,0,0,16,0,False
+PPO | Original,1300057,True,False,success,22,1.283181158762335,1,0,1,0,0,0,19,0,False
+PPO | Original,1300058,True,False,success,7,1.0443487078880322,1,0,1,0,0,0,6,0,False
+PPO | Original,1300059,True,False,success,32,1.2065872544336074,3,0,3,0,0,0,25,0,False
+PPO | Original,1300060,True,False,success,17,1.1329212828915538,1,0,1,0,0,0,14,0,False
+PPO | Original,1300061,True,False,success,35,1.3357723137661974,4,0,4,0,0,0,27,0,False
+PPO | Original,1300062,True,False,success,11,1.096824404499497,1,0,1,0,0,0,9,0,False
+PPO | Original,1300063,True,False,success,19,1.1332942763130267,1,0,1,0,0,0,15,0,False
+PPO | Original,1300064,True,False,success,44,1.4964805315227658,4,0,4,0,0,0,34,0,False
+PPO | Original,1300065,True,False,success,12,1.079939970319372,1,0,1,0,0,0,10,0,False
+PPO | Original,1300066,True,False,success,24,0.9842836285582344,1,0,1,0,0,0,17,0,False
+PPO | Original,1300067,False,True,timeout,600,-11.104037946891482,4,2,2,0,569,0,24,1,False
+PPO | Original,1300068,True,False,success,1,0.99,1,0,1,0,0,0,1,0,False
+PPO | Original,1300069,True,False,success,16,1.1363992148724529,1,0,1,0,0,0,14,0,False
+PPO | Original,1300070,True,False,success,5,1.0487997382908176,1,0,1,0,0,0,4,0,False
+PPO | Original,1300071,True,False,success,17,1.1517686696349343,1,0,1,0,0,0,14,0,False
+PPO | Original,1300072,True,False,success,15,1.1852716388654894,1,0,1,0,0,0,13,0,False
+PPO | Original,1300073,True,False,success,33,1.275334581031368,4,0,4,0,0,0,26,0,False
+PPO | Original,1300074,True,False,success,41,1.3103540752141287,4,0,4,0,0,0,27,0,False
+PPO | Original,1300075,True,False,success,39,1.2209373397048937,4,0,4,0,0,0,26,0,False
+PPO | Original,1300076,True,False,success,21,1.1902359758444518,1,0,1,0,0,0,17,0,False
+PPO | Original,1300077,True,False,success,22,1.1597191447377744,1,0,1,0,0,0,17,0,False
+PPO | Original,1300078,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+PPO | Original,1300079,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,13,0,False
+PPO | Original,1300080,True,False,success,10,1.087989684880518,1,0,1,0,0,0,9,0,False
+PPO | Original,1300081,True,False,success,19,1.2051989531632703,1,0,1,0,0,0,17,0,False
+PPO | Original,1300082,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,13,0,False
+PPO | Original,1300083,True,False,success,7,1.0158092613730494,1,0,1,0,0,0,5,0,False
+PPO | Original,1300084,True,False,success,12,1.112583072424732,1,0,1,0,0,0,11,0,False
+PPO | Original,1300085,True,False,success,17,1.1263992148724529,1,0,1,0,0,0,14,0,False
+PPO | Original,1300086,True,False,success,41,1.3026211358884738,5,0,5,0,0,0,29,0,False
+PPO | Original,1300087,True,False,success,17,1.1608263465116275,1,0,1,0,0,0,14,0,False
+PPO | Original,1300088,True,False,success,6,1.104666230484696,1,0,1,0,0,0,6,0,False
+PPO | Original,1300089,True,False,success,46,1.460511466334412,5,0,5,0,0,0,37,0,False
+PPO | Original,1300090,True,False,success,8,1.0267906837528475,1,0,1,0,0,0,6,0,False
+PPO | Original,1300091,True,False,success,24,1.1564637482356546,1,0,1,0,0,0,18,0,False
+PPO | Original,1300092,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,13,0,False
+PPO | Original,1300093,True,False,success,10,1.087989684880518,1,0,1,0,0,0,9,0,False
+PPO | Original,1300094,True,False,success,20,1.183643027539774,1,0,1,0,0,0,16,0,False
+PPO | Original,1300095,True,False,success,6,1.0258092613730494,1,0,1,0,0,0,5,0,False
+PPO | Original,1300096,True,False,success,52,1.345561215978068,4,0,4,0,0,0,39,0,False
+PPO | Original,1300097,True,False,success,25,1.1885990785518807,1,0,1,0,0,0,19,0,False
+PPO | Original,1300098,True,False,success,37,1.1670936427604313,5,0,5,0,0,0,25,0,True
+PPO | Original,1300099,False,True,timeout,600,-5.544881567484603,5,5,0,0,0,0,20,6,False
+PPO | Trained 7D,1300000,True,False,success,8,1.0644177117689977,1,0,1,0,0,0,7,0,False
+PPO | Trained 7D,1300001,True,False,success,15,1.049939970319372,1,0,1,0,0,0,10,0,False
+PPO | Trained 7D,1300002,True,False,success,9,1.0417329843877567,1,0,1,0,0,0,7,0,False
+PPO | Trained 7D,1300003,True,False,success,25,1.243998691454088,1,0,1,0,0,0,20,0,False
+PPO | Trained 7D,1300004,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+PPO | Trained 7D,1300005,True,False,success,9,1.109939970319372,1,0,1,0,0,0,8,0,False
+PPO | Trained 7D,1300006,True,False,success,14,1.1306962804167593,1,0,1,0,0,0,13,0,False
+PPO | Trained 7D,1300007,True,False,success,8,1.0517329843877568,1,0,1,0,0,0,7,0,False
+PPO | Trained 7D,1300008,True,False,success,48,1.215656101379602,4,0,4,0,0,0,34,0,False
+PPO | Trained 7D,1300009,True,False,success,4,1.0007077308955463,1,0,1,0,0,0,3,0,False
+PPO | Trained 7D,1300010,True,False,success,34,1.3837160497870455,4,0,4,0,0,0,28,0,False
+PPO | Trained 7D,1300011,True,False,success,8,1.0517329843877568,1,0,1,0,0,0,7,0,False
+PPO | Trained 7D,1300012,True,False,success,22,1.1688180865043654,1,0,1,0,0,0,20,0,False
+PPO | Trained 7D,1300013,True,False,success,19,1.4027984297449057,1,0,1,0,0,0,19,0,False
+PPO | Trained 7D,1300014,True,False,success,28,0.9906962804167592,2,0,2,0,0,0,18,0,False
+PPO | Trained 7D,1300015,True,False,success,21,1.113294276313027,1,0,1,0,0,0,17,0,False
+PPO | Trained 7D,1300016,True,False,success,20,1.1636355515659966,1,0,1,0,0,0,17,0,False
+PPO | Trained 7D,1300017,True,False,success,9,1.069098927635415,1,0,1,0,0,0,8,0,False
+PPO | Trained 7D,1300018,True,False,success,13,1.118448531900773,1,0,1,0,0,0,11,0,False
+PPO | Trained 7D,1300019,True,False,success,5,1.0212108223122391,1,0,1,0,0,0,4,0,False
+PPO | Trained 7D,1300020,True,False,success,14,1.066824404499497,1,0,1,0,0,0,11,0,False
+PPO | Trained 7D,1300021,True,False,success,32,1.244286758753519,5,0,5,0,0,0,23,0,True
+PPO | Trained 7D,1300022,True,False,success,4,1.0258664921938785,1,0,1,0,0,0,3,0,False
+PPO | Trained 7D,1300023,True,False,success,25,1.1564510598696234,1,0,1,0,0,0,18,0,False
+PPO | Trained 7D,1300024,True,False,success,38,1.295213933224471,5,0,5,0,0,0,29,0,False
+PPO | Trained 7D,1300025,True,False,success,36,1.248595954202937,5,0,5,0,0,0,27,0,False
+PPO | Trained 7D,1300026,True,False,success,22,1.209306890196814,1,0,1,0,0,0,19,0,False
+PPO | Trained 7D,1300027,True,False,success,31,1.222769954036589,5,0,5,0,0,0,22,0,True
+PPO | Trained 7D,1300028,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,13,0,False
+PPO | Trained 7D,1300029,True,False,success,23,1.3636644947626375,1,0,1,0,0,0,20,0,False
+PPO | Trained 7D,1300030,True,False,success,49,1.4467591950461298,5,0,5,0,0,0,37,0,False
+PPO | Trained 7D,1300031,True,False,success,15,1.1925635325877826,1,0,1,0,0,0,14,0,False
+PPO | Trained 7D,1300032,True,False,success,17,1.1361352750592506,1,0,1,0,0,0,14,0,False
+PPO | Trained 7D,1300033,True,False,success,11,1.219332460969392,1,0,1,0,0,0,11,0,False
+PPO | Trained 7D,1300034,True,False,success,25,1.1336430275397742,1,0,1,0,0,0,18,0,False
+PPO | Trained 7D,1300035,True,False,success,20,1.1677169846221649,1,0,1,0,0,0,18,0,False
+PPO | Trained 7D,1300036,True,False,success,23,1.2483282196268686,1,0,1,0,0,0,19,0,False
+PPO | Trained 7D,1300037,True,False,success,5,1.0102160404695852,1,0,1,0,0,0,4,0,False
+PPO | Trained 7D,1300038,True,False,success,35,1.0666148351482008,5,0,5,0,0,0,25,0,False
+PPO | Trained 7D,1300039,True,False,success,14,1.1084485319007733,1,0,1,0,0,0,11,0,False
+PPO | Trained 7D,1300040,True,False,success,8,1.1175994765816353,1,0,1,0,0,0,7,0,False
+PPO | Trained 7D,1300041,True,False,success,35,1.3266715853282007,4,0,4,0,0,0,27,0,False
+PPO | Trained 7D,1300042,True,False,success,39,1.380398778735619,4,0,4,0,0,0,31,0,False
+PPO | Trained 7D,1300043,True,False,success,15,1.100369248928494,1,0,1,0,0,0,12,0,False
+PPO | Trained 7D,1300044,True,False,success,31,1.4310311786840189,3,0,3,0,0,0,26,0,False
+PPO | Trained 7D,1300045,True,False,success,23,1.0663992148724528,1,0,1,0,0,0,18,0,False
+PPO | Trained 7D,1300046,False,True,timeout,600,-5.176035749967951,5,4,1,572,0,0,27,1,False
+PPO | Trained 7D,1300047,True,False,success,39,1.021831764355885,4,0,4,0,0,0,26,0,False
+PPO | Trained 7D,1300048,True,False,success,16,1.240235975844452,1,0,1,0,0,0,15,0,False
+PPO | Trained 7D,1300049,True,False,success,16,1.0725830724247318,1,0,1,0,0,0,13,0,False
+PPO | Trained 7D,1300050,True,False,success,16,1.044551768843038,1,0,1,0,0,0,14,0,False
+PPO | Trained 7D,1300051,True,False,success,43,1.419052310648281,4,0,4,0,0,0,34,0,False
+PPO | Trained 7D,1300052,True,False,success,33,1.17766943340536,4,0,4,0,0,0,23,0,True
+PPO | Trained 7D,1300053,True,False,success,24,1.2722089769824585,1,0,1,0,0,0,22,0,False
+PPO | Trained 7D,1300054,True,False,success,22,1.188912615857975,1,0,1,0,0,0,18,0,False
+PPO | Trained 7D,1300055,True,False,success,19,1.1750006805520812,1,0,1,0,0,0,16,0,False
+PPO | Trained 7D,1300056,True,False,success,17,1.1811311013677694,1,0,1,0,0,0,16,0,False
+PPO | Trained 7D,1300057,True,False,success,21,1.293181158762335,1,0,1,0,0,0,19,0,False
+PPO | Trained 7D,1300058,True,False,success,12,0.9943487078880322,1,0,1,0,0,0,10,0,False
+PPO | Trained 7D,1300059,False,True,timeout,600,-5.525854301237297,3,2,1,576,0,0,21,1,False
+PPO | Trained 7D,1300060,True,False,success,21,1.0929212828915538,1,0,1,0,0,0,15,0,False
+PPO | Trained 7D,1300061,True,False,success,51,1.2009310750645297,4,0,4,0,0,0,39,0,False
+PPO | Trained 7D,1300062,True,False,success,11,1.096824404499497,1,0,1,0,0,0,9,0,False
+PPO | Trained 7D,1300063,True,False,success,21,1.113294276313027,1,0,1,0,0,0,17,0,False
+PPO | Trained 7D,1300064,True,False,success,46,1.5010797297613294,4,0,4,0,0,0,36,0,False
+PPO | Trained 7D,1300065,True,False,success,11,1.089939970319372,1,0,1,0,0,0,10,0,False
+PPO | Trained 7D,1300066,True,False,success,23,0.9942836285582344,1,0,1,0,0,0,19,0,False
+PPO | Trained 7D,1300067,True,False,success,34,1.2596034502946931,4,0,4,0,0,0,25,0,False
+PPO | Trained 7D,1300068,True,False,success,1,0.99,1,0,1,0,0,0,1,0,False
+PPO | Trained 7D,1300069,True,False,success,16,1.1363992148724529,1,0,1,0,0,0,14,0,False
+PPO | Trained 7D,1300070,True,False,success,5,1.0487997382908176,1,0,1,0,0,0,4,0,False
+PPO | Trained 7D,1300071,True,False,success,18,1.1417686696349345,1,0,1,0,0,0,14,0,False
+PPO | Trained 7D,1300072,True,False,success,15,1.1852716388654894,1,0,1,0,0,0,13,0,False
+PPO | Trained 7D,1300073,True,False,success,33,1.275334581031368,4,0,4,0,0,0,26,0,False
+PPO | Trained 7D,1300074,True,False,success,40,1.3203540752141287,4,0,4,0,0,0,28,0,False
+PPO | Trained 7D,1300075,True,False,success,33,1.2326715846741625,4,0,4,0,0,0,25,0,False
+PPO | Trained 7D,1300076,True,False,success,21,1.1902359758444518,1,0,1,0,0,0,17,0,False
+PPO | Trained 7D,1300077,True,False,success,21,1.1697191447377744,1,0,1,0,0,0,17,0,False
+PPO | Trained 7D,1300078,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+PPO | Trained 7D,1300079,True,False,success,15,1.1206962804167593,1,0,1,0,0,0,13,0,False
+PPO | Trained 7D,1300080,True,False,success,10,1.087989684880518,1,0,1,0,0,0,9,0,False
+PPO | Trained 7D,1300081,True,False,success,19,1.2051989531632703,1,0,1,0,0,0,17,0,False
+PPO | Trained 7D,1300082,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,13,0,False
+PPO | Trained 7D,1300083,True,False,success,6,1.0258092613730494,1,0,1,0,0,0,5,0,False
+PPO | Trained 7D,1300084,True,False,success,12,1.112583072424732,1,0,1,0,0,0,11,0,False
+PPO | Trained 7D,1300085,True,False,success,17,1.1263992148724529,1,0,1,0,0,0,14,0,False
+PPO | Trained 7D,1300086,True,False,success,44,1.2689355799286623,5,0,5,0,0,0,31,0,False
+PPO | Trained 7D,1300087,True,False,success,17,1.1608263465116275,1,0,1,0,0,0,14,0,False
+PPO | Trained 7D,1300088,True,False,success,6,1.104666230484696,1,0,1,0,0,0,6,0,False
+PPO | Trained 7D,1300089,True,False,success,43,1.4607985172815194,5,0,5,0,0,0,35,0,False
+PPO | Trained 7D,1300090,True,False,success,8,1.0267906837528475,1,0,1,0,0,0,6,0,False
+PPO | Trained 7D,1300091,True,False,success,22,1.1764637482356546,1,0,1,0,0,0,18,0,False
+PPO | Trained 7D,1300092,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,13,0,False
+PPO | Trained 7D,1300093,True,False,success,10,1.087989684880518,1,0,1,0,0,0,9,0,False
+PPO | Trained 7D,1300094,True,False,success,19,1.1936430275397742,1,0,1,0,0,0,16,0,False
+PPO | Trained 7D,1300095,True,False,success,6,1.0258092613730494,1,0,1,0,0,0,5,0,False
+PPO | Trained 7D,1300096,False,True,timeout,600,-5.33495347389961,4,4,0,0,0,0,27,2,False
+PPO | Trained 7D,1300097,True,False,success,22,1.2185990785518808,1,0,1,0,0,0,19,0,False
+PPO | Trained 7D,1300098,True,False,success,24,1.2020367837830153,1,0,1,0,0,0,20,0,False
+PPO | Trained 7D,1300099,True,False,success,45,1.2601101551736342,5,0,5,0,0,0,33,0,False
+PPO | Enhanced 25D,1300000,True,False,success,8,1.0644177117689977,1,0,1,0,0,0,7,0,False
+PPO | Enhanced 25D,1300001,True,False,success,15,1.049939970319372,1,0,1,0,0,0,10,0,False
+PPO | Enhanced 25D,1300002,True,False,success,9,1.0417329843877567,1,0,1,0,0,0,7,0,False
+PPO | Enhanced 25D,1300003,True,False,success,48,1.0232862689155735,4,0,4,0,0,0,32,0,False
+PPO | Enhanced 25D,1300004,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+PPO | Enhanced 25D,1300005,True,False,success,8,1.119939970319372,1,0,1,0,0,0,8,0,False
+PPO | Enhanced 25D,1300006,True,False,success,14,1.1306962804167593,1,0,1,0,0,0,13,0,False
+PPO | Enhanced 25D,1300007,True,False,success,10,1.0317329843877567,1,0,1,0,0,0,7,0,False
+PPO | Enhanced 25D,1300008,False,True,timeout,600,-5.5211288912147545,4,4,0,420,0,0,22,2,False
+PPO | Enhanced 25D,1300009,True,False,success,4,1.0007077308955463,1,0,1,0,0,0,3,0,False
+PPO | Enhanced 25D,1300010,True,False,success,36,1.3710560749805203,4,0,4,0,0,0,28,0,False
+PPO | Enhanced 25D,1300011,True,False,success,9,1.0417329843877567,1,0,1,0,0,0,7,0,False
+PPO | Enhanced 25D,1300012,True,False,success,21,1.1788180865043651,1,0,1,0,0,0,18,0,False
+PPO | Enhanced 25D,1300013,True,False,success,19,1.4027984297449057,1,0,1,0,0,0,19,0,False
+PPO | Enhanced 25D,1300014,False,True,timeout,600,-5.752945116769485,2,2,0,582,1,0,14,1,False
+PPO | Enhanced 25D,1300015,True,False,success,19,1.1332942763130267,1,0,1,0,0,0,15,0,False
+PPO | Enhanced 25D,1300016,True,False,success,20,1.1636355515659966,1,0,1,0,0,0,17,0,False
+PPO | Enhanced 25D,1300017,True,False,success,10,1.059098927635415,1,0,1,0,0,0,8,0,False
+PPO | Enhanced 25D,1300018,True,False,success,13,1.118448531900773,1,0,1,0,0,0,11,0,False
+PPO | Enhanced 25D,1300019,True,False,success,5,1.0212108223122391,1,0,1,0,0,0,4,0,False
+PPO | Enhanced 25D,1300020,False,True,timeout,600,-5.993115565819791,5,5,0,599,0,0,2,1,False
+PPO | Enhanced 25D,1300021,True,False,success,34,1.2142867587535189,5,0,5,0,1,0,23,0,True
+PPO | Enhanced 25D,1300022,True,False,success,4,1.0258664921938785,1,0,1,0,0,0,3,0,False
+PPO | Enhanced 25D,1300023,False,True,timeout,600,-5.6071903373166245,3,3,0,581,0,0,17,1,False
+PPO | Enhanced 25D,1300024,True,False,success,40,1.3159216641200175,5,0,5,0,0,0,31,0,False
+PPO | Enhanced 25D,1300025,True,False,success,36,1.248595954202937,5,0,5,0,0,0,27,0,False
+PPO | Enhanced 25D,1300026,True,False,success,22,1.209306890196814,1,0,1,0,0,0,19,0,False
+PPO | Enhanced 25D,1300027,True,False,success,25,1.269128556850266,1,0,1,0,0,0,21,0,False
+PPO | Enhanced 25D,1300028,True,False,success,13,1.1406962804167593,1,0,1,0,0,0,11,0,False
+PPO | Enhanced 25D,1300029,True,False,success,21,1.3836644947626373,1,0,1,0,0,0,20,0,False
+PPO | Enhanced 25D,1300030,True,False,success,43,1.4830792408421511,5,0,5,0,0,0,33,0,False
+PPO | Enhanced 25D,1300031,True,False,success,15,1.1925635325877826,1,0,1,0,0,0,14,0,False
+PPO | Enhanced 25D,1300032,True,False,success,17,1.1361352750592506,1,0,1,0,0,0,14,0,False
+PPO | Enhanced 25D,1300033,True,False,success,11,1.219332460969392,1,0,1,0,0,0,11,0,False
+PPO | Enhanced 25D,1300034,True,False,success,22,1.163643027539774,1,0,1,0,0,0,16,0,False
+PPO | Enhanced 25D,1300035,True,False,success,22,1.1477169846221646,1,0,1,0,0,0,18,0,False
+PPO | Enhanced 25D,1300036,True,False,success,23,1.2483282196268686,1,0,1,0,0,0,19,0,False
+PPO | Enhanced 25D,1300037,True,False,success,5,1.0102160404695852,1,0,1,0,0,0,4,0,False
+PPO | Enhanced 25D,1300038,True,False,success,25,1.112265707066331,1,0,1,0,0,0,20,0,False
+PPO | Enhanced 25D,1300039,True,False,success,14,1.1084485319007733,1,0,1,0,0,0,11,0,False
+PPO | Enhanced 25D,1300040,True,False,success,8,1.1175994765816353,1,0,1,0,0,0,7,0,False
+PPO | Enhanced 25D,1300041,True,False,success,35,1.3266715853282007,4,0,4,0,0,0,27,0,False
+PPO | Enhanced 25D,1300042,True,False,success,37,1.3901380667659464,4,0,4,0,0,0,29,0,False
+PPO | Enhanced 25D,1300043,True,False,success,15,1.100369248928494,1,0,1,0,0,0,12,0,False
+PPO | Enhanced 25D,1300044,True,False,success,31,1.4310311786840189,3,0,3,0,0,0,26,0,False
+PPO | Enhanced 25D,1300045,False,True,timeout,600,-5.802400523418285,4,4,0,109,0,0,7,2,False
+PPO | Enhanced 25D,1300046,True,False,success,33,1.5076056472183066,5,0,5,0,0,0,28,0,False
+PPO | Enhanced 25D,1300047,False,True,timeout,600,-5.654469187443049,4,4,0,576,0,0,18,1,False
+PPO | Enhanced 25D,1300048,True,False,success,16,1.240235975844452,1,0,1,0,0,0,15,0,False
+PPO | Enhanced 25D,1300049,True,False,success,14,1.0925830724247318,1,0,1,0,0,0,11,0,False
+PPO | Enhanced 25D,1300050,True,False,success,34,0.8806233207096076,4,0,4,0,0,0,21,0,False
+PPO | Enhanced 25D,1300051,True,False,success,47,1.3608907107457746,4,0,4,0,0,0,36,0,False
+PPO | Enhanced 25D,1300052,True,False,success,23,1.2233203053234905,1,0,1,0,0,0,20,0,False
+PPO | Enhanced 25D,1300053,True,False,success,24,1.2722089769824585,1,0,1,0,0,0,22,0,False
+PPO | Enhanced 25D,1300054,True,False,success,23,1.178912615857975,1,0,1,0,0,0,18,0,False
+PPO | Enhanced 25D,1300055,True,False,success,19,1.1750006805520812,1,0,1,0,0,0,16,0,False
+PPO | Enhanced 25D,1300056,True,False,success,18,1.1711311013677694,1,0,1,0,0,0,16,0,False
+PPO | Enhanced 25D,1300057,True,False,success,21,1.293181158762335,1,0,1,0,0,0,19,0,False
+PPO | Enhanced 25D,1300058,True,False,success,7,1.0443487078880322,1,0,1,0,0,0,6,0,False
+PPO | Enhanced 25D,1300059,True,False,success,32,1.2065872544336074,3,0,3,0,0,0,25,0,False
+PPO | Enhanced 25D,1300060,True,False,success,17,1.1329212828915538,1,0,1,0,0,0,14,0,False
+PPO | Enhanced 25D,1300061,True,False,success,36,1.3257723137661976,4,0,4,1,0,0,27,0,False
+PPO | Enhanced 25D,1300062,True,False,success,11,1.096824404499497,1,0,1,0,0,0,9,0,False
+PPO | Enhanced 25D,1300063,True,False,success,46,0.9032534979995251,5,0,5,10,0,0,19,0,False
+PPO | Enhanced 25D,1300064,True,False,success,43,1.5059209684629975,4,0,4,0,0,0,34,0,False
+PPO | Enhanced 25D,1300065,True,False,success,14,1.059939970319372,1,0,1,0,0,0,10,0,False
+PPO | Enhanced 25D,1300066,True,False,success,13,1.0942836285582342,1,0,1,0,0,0,11,0,False
+PPO | Enhanced 25D,1300067,True,False,success,34,1.2596034502946931,4,0,4,0,0,0,25,0,False
+PPO | Enhanced 25D,1300068,True,False,success,1,0.99,1,0,1,0,0,0,1,0,False
+PPO | Enhanced 25D,1300069,True,False,success,16,1.1363992148724529,1,0,1,0,0,0,14,0,False
+PPO | Enhanced 25D,1300070,True,False,success,7,1.0287997382908176,1,0,1,0,0,0,6,0,False
+PPO | Enhanced 25D,1300071,True,False,success,17,1.1517686696349343,1,0,1,0,0,0,14,0,False
+PPO | Enhanced 25D,1300072,True,False,success,15,1.1852716388654894,1,0,1,0,0,0,13,0,False
+PPO | Enhanced 25D,1300073,True,False,success,33,1.275334581031368,4,0,4,0,0,0,26,0,False
+PPO | Enhanced 25D,1300074,True,False,success,54,1.1036114735674627,4,0,4,0,0,0,38,0,False
+PPO | Enhanced 25D,1300075,True,False,success,33,1.209942978056077,4,0,4,0,0,0,25,0,False
+PPO | Enhanced 25D,1300076,True,False,success,17,1.230235975844452,1,0,1,0,0,0,15,0,False
+PPO | Enhanced 25D,1300077,True,False,success,21,1.1697191447377744,1,0,1,0,0,0,17,0,False
+PPO | Enhanced 25D,1300078,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+PPO | Enhanced 25D,1300079,True,False,success,15,1.1206962804167593,1,0,1,0,0,0,13,0,False
+PPO | Enhanced 25D,1300080,True,False,success,11,1.077989684880518,1,0,1,0,0,0,9,0,False
+PPO | Enhanced 25D,1300081,True,False,success,19,1.2051989531632703,1,0,1,0,0,0,17,0,False
+PPO | Enhanced 25D,1300082,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,13,0,False
+PPO | Enhanced 25D,1300083,True,False,success,6,1.0258092613730494,1,0,1,0,0,0,5,0,False
+PPO | Enhanced 25D,1300084,True,False,success,12,1.112583072424732,1,0,1,0,0,0,11,0,False
+PPO | Enhanced 25D,1300085,True,False,success,17,1.1263992148724529,1,0,1,0,0,0,14,0,False
+PPO | Enhanced 25D,1300086,True,False,success,45,1.256213430997804,5,0,5,0,0,0,35,0,False
+PPO | Enhanced 25D,1300087,True,False,success,17,1.1608263465116275,1,0,1,0,0,0,14,0,False
+PPO | Enhanced 25D,1300088,True,False,success,6,1.104666230484696,1,0,1,0,0,0,6,0,False
+PPO | Enhanced 25D,1300089,True,False,success,50,1.4267857519416012,5,0,5,0,0,0,37,0,False
+PPO | Enhanced 25D,1300090,True,False,success,8,1.0267906837528475,1,0,1,0,0,0,6,0,False
+PPO | Enhanced 25D,1300091,True,False,success,22,1.1764637482356546,1,0,1,0,0,0,18,0,False
+PPO | Enhanced 25D,1300092,True,False,success,16,1.1106962804167593,1,0,1,0,0,0,13,0,False
+PPO | Enhanced 25D,1300093,True,False,success,10,1.087989684880518,1,0,1,0,0,0,9,0,False
+PPO | Enhanced 25D,1300094,True,False,success,19,1.1936430275397742,1,0,1,0,0,0,16,0,False
+PPO | Enhanced 25D,1300095,True,False,success,6,1.0258092613730494,1,0,1,0,0,0,5,0,False
+PPO | Enhanced 25D,1300096,True,False,success,41,1.3986056833324343,4,0,4,0,0,0,34,0,False
+PPO | Enhanced 25D,1300097,True,False,success,23,1.2085990785518808,1,0,1,0,0,0,19,0,False
+PPO | Enhanced 25D,1300098,True,False,success,32,1.135678180969338,5,0,5,0,0,0,21,0,True
+PPO | Enhanced 25D,1300099,True,False,success,213,-0.4207043956682446,5,0,5,28,0,0,46,0,False
+Guard-only,1300000,True,False,success,8,1.0644177117689975,1,0,1,0,0,0,7,0,False
+Guard-only,1300001,True,False,success,15,1.049939970319372,1,0,1,0,0,0,10,0,False
+Guard-only,1300002,True,False,success,9,1.0417329843877567,1,0,1,0,0,0,7,0,False
+Guard-only,1300003,True,False,success,25,1.2439986914540881,1,0,1,0,0,0,20,0,False
+Guard-only,1300004,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+Guard-only,1300005,True,False,success,8,1.119939970319372,1,0,1,0,0,0,8,0,False
+Guard-only,1300006,True,False,success,24,1.0306962804167592,1,0,1,0,0,2,15,0,False
+Guard-only,1300007,True,False,success,10,1.0317329843877567,1,0,1,0,0,0,7,0,False
+Guard-only,1300008,True,False,success,100,0.6919427176639084,4,0,4,0,0,2,61,0,False
+Guard-only,1300009,True,False,success,4,1.0007077308955465,1,0,1,0,0,0,3,0,False
+Guard-only,1300010,True,False,success,36,1.3710560749805207,4,0,4,0,0,0,28,0,False
+Guard-only,1300011,True,False,success,9,1.0417329843877567,1,0,1,0,0,0,7,0,False
+Guard-only,1300012,True,False,success,25,1.1388180865043653,1,0,1,0,0,0,18,0,False
+Guard-only,1300013,True,False,success,19,1.4027984297449057,1,0,1,0,0,0,19,0,False
+Guard-only,1300014,True,False,success,38,0.896563192804475,2,0,2,0,0,1,24,0,False
+Guard-only,1300015,True,False,success,21,1.1132942763130267,1,0,1,0,0,0,15,0,False
+Guard-only,1300016,True,False,success,25,1.1136355515659966,1,0,1,0,0,0,17,0,False
+Guard-only,1300017,True,False,success,10,1.059098927635415,1,0,1,0,0,0,8,0,False
+Guard-only,1300018,True,False,success,13,1.1184485319007733,1,0,1,0,0,0,11,0,False
+Guard-only,1300019,True,False,success,5,1.0212108223122391,1,0,1,0,0,0,4,0,False
+Guard-only,1300020,True,False,success,14,1.066824404499497,1,0,1,0,0,0,11,0,False
+Guard-only,1300021,True,False,success,40,1.1976544644555902,5,0,5,0,0,0,27,0,False
+Guard-only,1300022,True,False,success,4,1.0258664921938785,1,0,1,0,0,0,3,0,False
+Guard-only,1300023,True,False,success,21,1.1964510598696234,1,0,1,0,0,0,16,0,False
+Guard-only,1300024,True,False,success,46,1.2578517619956753,5,0,5,0,0,0,31,0,False
+Guard-only,1300025,True,False,success,38,1.228099125803794,5,0,5,0,0,0,25,0,False
+Guard-only,1300026,True,False,success,23,1.199306890196814,1,0,1,0,0,0,17,0,False
+Guard-only,1300027,True,False,success,35,1.1961948905594895,5,0,5,0,0,0,24,0,False
+Guard-only,1300028,True,False,success,13,1.1406962804167593,1,0,1,0,0,0,11,0,False
+Guard-only,1300029,True,False,success,23,1.3636644947626375,1,0,1,0,0,0,20,0,False
+Guard-only,1300030,True,False,success,43,1.4830792408421511,5,0,5,0,0,0,33,0,False
+Guard-only,1300031,True,False,success,19,1.1525635325877825,1,0,1,0,0,1,15,0,False
+Guard-only,1300032,True,False,success,20,1.1061352750592506,1,0,1,0,0,0,14,0,False
+Guard-only,1300033,True,False,success,11,1.219332460969392,1,0,1,0,0,0,11,0,False
+Guard-only,1300034,True,False,success,23,1.1536430275397742,1,0,1,0,0,0,16,0,False
+Guard-only,1300035,True,False,success,21,1.1577169846221647,1,0,1,0,0,0,16,0,False
+Guard-only,1300036,True,False,success,23,1.2483282196268686,1,0,1,0,0,0,19,0,False
+Guard-only,1300037,True,False,success,5,1.0102160404695852,1,0,1,0,0,0,4,0,False
+Guard-only,1300038,True,False,success,16,1.2022657070663314,1,0,1,0,0,0,14,0,False
+Guard-only,1300039,True,False,success,31,0.9520899290870963,5,0,5,0,0,1,15,0,True
+Guard-only,1300040,True,False,success,8,1.1175994765816353,1,0,1,0,0,0,7,0,False
+Guard-only,1300041,True,False,success,41,1.2446499721989033,4,0,4,0,0,0,27,0,False
+Guard-only,1300042,True,False,success,47,1.3200756634937638,4,0,4,0,0,0,33,0,False
+Guard-only,1300043,True,False,success,16,1.090369248928494,1,0,1,0,0,0,12,0,False
+Guard-only,1300044,True,False,success,33,1.4110311786840188,3,0,3,0,0,0,26,0,False
+Guard-only,1300045,True,False,success,37,0.947380637252251,4,0,4,0,0,1,22,0,False
+Guard-only,1300046,True,False,success,35,1.4876056472183066,5,0,5,0,0,0,28,0,False
+Guard-only,1300047,True,False,success,67,0.7298799406387437,4,0,4,0,0,1,42,0,False
+Guard-only,1300048,True,False,success,16,1.2402359758444519,1,0,1,0,0,0,15,0,False
+Guard-only,1300049,True,False,success,16,1.0725830724247318,1,0,1,0,0,0,11,0,False
+Guard-only,1300050,True,False,success,18,1.0245517688430381,1,0,1,0,0,0,14,0,False
+Guard-only,1300051,True,False,success,49,1.3583035943829451,4,0,4,0,0,0,36,0,False
+Guard-only,1300052,True,False,success,35,1.15766943340536,4,0,4,0,0,0,23,0,False
+Guard-only,1300053,True,False,success,55,0.979892863020618,4,0,4,0,0,1,32,0,False
+Guard-only,1300054,True,False,success,22,1.188912615857975,1,0,1,0,0,0,18,0,False
+Guard-only,1300055,True,False,success,22,1.1450006805520814,1,0,1,0,0,0,16,0,False
+Guard-only,1300056,True,False,success,23,1.1211311013677694,1,0,1,0,0,0,18,0,False
+Guard-only,1300057,True,False,success,23,1.273181158762335,1,0,1,0,0,0,19,0,False
+Guard-only,1300058,True,False,success,8,1.0343487078880322,1,0,1,0,0,0,6,0,False
+Guard-only,1300059,True,False,success,32,1.2007203420458916,3,0,3,0,0,0,23,0,False
+Guard-only,1300060,True,False,success,21,1.0929212828915535,1,0,1,0,0,1,15,0,False
+Guard-only,1300061,True,False,success,39,1.2867411768252535,4,0,4,0,0,0,27,0,False
+Guard-only,1300062,True,False,success,12,1.086824404499497,1,0,1,0,0,0,9,0,False
+Guard-only,1300063,True,False,success,20,1.1232942763130267,1,0,1,0,0,0,15,0,False
+Guard-only,1300064,True,False,success,45,1.485877337327902,4,0,4,0,0,0,34,0,False
+Guard-only,1300065,True,False,success,14,1.059939970319372,1,0,1,0,0,0,10,0,False
+Guard-only,1300066,True,False,success,16,1.0642836285582344,1,0,1,0,0,0,11,0,False
+Guard-only,1300067,True,False,success,36,1.2476170581359014,4,0,4,0,0,0,25,0,False
+Guard-only,1300068,True,False,success,1,0.99,1,0,1,0,0,0,1,0,False
+Guard-only,1300069,True,False,success,20,1.0963992148724528,1,0,1,0,0,0,14,0,False
+Guard-only,1300070,True,False,success,5,1.0487997382908176,1,0,1,0,0,0,4,0,False
+Guard-only,1300071,True,False,success,18,1.1417686696349345,1,0,1,0,0,0,14,0,False
+Guard-only,1300072,True,False,success,15,1.1852716388654894,1,0,1,0,0,0,13,0,False
+Guard-only,1300073,True,False,success,37,1.2221276434501773,4,0,4,0,0,0,26,0,False
+Guard-only,1300074,True,False,success,36,1.2938077040693245,4,0,4,0,0,0,26,0,False
+Guard-only,1300075,True,False,success,40,1.168105575735033,4,0,4,0,0,0,25,0,False
+Guard-only,1300076,True,False,success,17,1.2302359758444519,1,0,1,0,0,0,15,0,False
+Guard-only,1300077,True,False,success,23,1.1497191447377744,1,0,1,0,0,0,17,0,False
+Guard-only,1300078,True,False,success,9,1.1734659687755138,1,0,1,0,0,0,9,0,False
+Guard-only,1300079,True,False,success,19,1.0806962804167592,1,0,1,0,0,0,13,0,False
+Guard-only,1300080,True,False,success,11,1.077989684880518,1,0,1,0,0,0,9,0,False
+Guard-only,1300081,True,False,success,40,1.0310494661893577,5,0,5,0,0,4,23,0,False
+Guard-only,1300082,True,False,success,21,1.0606962804167592,1,0,1,0,0,0,13,0,False
+Guard-only,1300083,True,False,success,6,1.0258092613730494,1,0,1,0,0,0,5,0,False
+Guard-only,1300084,True,False,success,18,1.0525830724247318,1,0,1,0,0,0,13,0,False
+Guard-only,1300085,True,False,success,21,1.0863992148724528,1,0,1,0,0,0,14,0,False
+Guard-only,1300086,True,False,success,40,1.3086124813466973,5,0,5,0,0,0,27,0,False
+Guard-only,1300087,True,False,success,63,0.7252794471254187,4,0,4,0,0,2,31,0,False
+Guard-only,1300088,True,False,success,6,1.1046662304846961,1,0,1,0,0,0,6,0,False
+Guard-only,1300089,True,False,success,52,1.406728346704391,5,0,5,0,0,0,37,0,False
+Guard-only,1300090,True,False,success,8,1.0267906837528475,1,0,1,0,0,0,6,0,False
+Guard-only,1300091,True,False,success,32,1.0901051454219777,5,0,5,0,0,0,19,0,True
+Guard-only,1300092,True,False,success,18,1.0906962804167593,1,0,1,0,0,0,13,0,False
+Guard-only,1300093,True,False,success,11,1.077989684880518,1,0,1,0,0,0,9,0,False
+Guard-only,1300094,True,False,success,25,1.1336430275397742,1,0,1,0,0,0,18,0,False
+Guard-only,1300095,True,False,success,7,1.0158092613730494,1,0,1,0,0,0,5,0,False
+Guard-only,1300096,True,False,success,44,1.395555746135061,4,0,4,0,0,0,34,0,False
+Guard-only,1300097,True,False,success,32,1.1322404757382039,5,0,5,0,0,0,20,0,True
+Guard-only,1300098,True,False,success,36,1.1229609753419842,5,0,5,0,0,0,23,0,False
+Guard-only,1300099,True,False,success,68,1.0173812350262401,5,0,5,0,0,1,42,0,False

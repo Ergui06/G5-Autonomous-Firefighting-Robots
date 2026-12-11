@@ -1,0 +1,99 @@
+{
+  "plan_signature": "9f30cdfb8d31d70df6fb82ac5ddb3d87a302b7bbf2b9f2eef389d698ea6c4299",
+  "summary": [
+    {
+      "algorithm": "DQN",
+      "actions": 5,
+      "success": 95.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 5.0,
+      "cases": 100,
+      "mean_return": 1.1190057594888476,
+      "successful_actions": 3.8210526315789473
+    },
+    {
+      "algorithm": "DQN",
+      "actions": 6,
+      "success": 96.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 4.0,
+      "cases": 100,
+      "mean_return": 1.1618627888181863,
+      "successful_actions": 3.875
+    },
+    {
+      "algorithm": "QR-DQN",
+      "actions": 5,
+      "success": 96.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 4.0,
+      "cases": 100,
+      "mean_return": 1.1508281624796308,
+      "successful_actions": 3.9166666666666665
+    },
+    {
+      "algorithm": "QR-DQN",
+      "actions": 6,
+      "success": 90.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 6.0,
+      "timeout": 4.0,
+      "cases": 100,
+      "mean_return": 1.0355529587619356,
+      "successful_actions": 3.8333333333333335
+    },
+    {
+      "algorithm": "PPO",
+      "actions": 5,
+      "success": 99.0,
+      "collision": 1.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 0.0,
+      "cases": 100,
+      "mean_return": 1.2232207257149021,
+      "successful_actions": 4.333333333333333
+    },
+    {
+      "algorithm": "PPO",
+      "actions": 6,
+      "success": 97.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 3.0,
+      "cases": 100,
+      "mean_return": 1.1794150315644811,
+      "successful_actions": 4.288659793814433
+    }
+  ],
+  "paired": {
+    "DQN": {
+      "common_success_cases": 93,
+      "mean_actions_five": 3.752688172043011,
+      "mean_actions_six": 3.78494623655914,
+      "backward_attempts": 90,
+      "backward_moves": 90,
+      "episodes_using_backward": 46
+    },
+    "QR-DQN": {
+      "common_success_cases": 87,
+      "mean_actions_five": 3.8045977011494254,
+      "mean_actions_six": 3.735632183908046,
+      "backward_attempts": 106,
+      "backward_moves": 100,
+      "episodes_using_backward": 28
+    },
+    "PPO": {
+      "common_success_cases": 97,
+      "mean_actions_five": 4.319587628865979,
+      "mean_actions_six": 4.288659793814433,
+      "backward_attempts": 280,
+      "backward_moves": 280,
+      "episodes_using_backward": 57
+    }
+  },
+  "scope": "DQN/QR-DQN are fresh six-action runs; PPO six-action reused. One training seed per algorithm, no safety guard. Original test cases are development comparison cases now.",
+  "adoption": "Not decided. Keep the original five-action results and proposal."
+}

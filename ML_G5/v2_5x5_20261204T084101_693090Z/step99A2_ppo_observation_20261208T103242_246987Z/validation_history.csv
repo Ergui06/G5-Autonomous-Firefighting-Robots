@@ -1,0 +1,15 @@
+Group,Phase,Training steps,Validation success (%),Mean return,Mean actions,Mean blocked moves,Mean ineffective extinguish,Failed rooms with cycle
+PPO_Control_7D,initial_transfer,0,96.0,0.8779337902211107,43.5,0.0,0.0,2
+PPO_Control_7D,checkpoint,10000,92.0,0.5029622736074512,65.52,34.42,11.36,4
+PPO_Control_7D,checkpoint,20000,94.0,0.5215007894199362,54.22,0.0,22.92,3
+PPO_Control_7D,checkpoint,30000,96.0,0.8816999862628623,43.26,11.88,0.0,2
+PPO_Control_7D,checkpoint,40000,86.0,0.08584769700449751,100.88,69.9,11.64,7
+PPO_Control_7D,checkpoint,50000,86.0,-0.008286577688002623,99.26,46.06,22.66,7
+PPO_Control_7D,final,60000,62.0,-1.4201092879437536,238.88,219.7,0.0,19
+PPO_Enhanced_25D,initial_transfer,0,96.0,0.8779337902211107,43.5,0.0,0.0,2
+PPO_Enhanced_25D,checkpoint,10000,94.0,0.5211238274480695,54.12,0.0,23.22,3
+PPO_Enhanced_25D,checkpoint,20000,96.0,0.881803320386609,43.02,23.32,0.0,2
+PPO_Enhanced_25D,checkpoint,30000,94.0,0.48871006264721173,55.44,10.06,25.0,3
+PPO_Enhanced_25D,checkpoint,40000,98.0,0.9604608887654763,31.74,5.82,5.86,1
+PPO_Enhanced_25D,checkpoint,50000,98.0,1.0093447578058252,30.84,7.24,1.5,1
+PPO_Enhanced_25D,final,60000,94.0,0.6299576129424298,54.4,17.7,5.84,3

@@ -1,0 +1,23 @@
+G5: Autonomous Firefighting Robots Using Reinforcement Learning
+
+Prepared and copied
+- 01_source_code/G5_PPO_10x30_Reproduction.ipynb
+- 03_demo_and_evidence/01_classroom_demo.html
+- 03_demo_and_evidence: evaluation figures, tables and verification record
+
+Team to add or review
+[ ] Add the original project notebook containing the environment, training and
+    evaluation source code to 01_source_code. Check that links or dependencies
+    referenced by the notebook are available to the marker.
+[ ] Add the final team-written report to 02_report_and_forms. Check the cover
+    page, contribution breakdown, project plan, figure references and formatting.
+[ ] Add one completed assessment rubric as a separate file.
+[ ] Add the completed AI Usage Disclosure Form.
+[ ] Open the classroom HTML and test both replay cases.
+[ ] Follow the tutor's instructions for the Google Classroom submission.
+
+Verification reference
+- Step 75: PPO extinguished the fire in 96 of the 100 reserved 10 x 30 rooms.
+- Step 82: the standalone PPO notebook reproduced all 100 per-room outcomes.
+- Step 80: on a separate matched batch, PPO succeeded in 97 rooms and the
+  fixed three-model vote succeeded in 68 rooms.

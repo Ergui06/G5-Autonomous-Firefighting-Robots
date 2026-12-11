@@ -1,0 +1,4 @@
+Group,Seed,Success,Timeout,Actions,Immediate_Reversals,Loop_Events,Blocked_Moves,Stop_Actions,Total_Ignited,Fires_Remaining,Original_Return
+Frozen Baseline,1300001,True,False,80,16,6,0,0,12,0,0.512741761614976
+Fine-tuning Control,1300001,True,False,69,3,0,1,0,12,0,0.5992741120641131
+Loop-aware Reward,1300001,True,False,63,2,0,1,0,12,0,0.6360213848983856

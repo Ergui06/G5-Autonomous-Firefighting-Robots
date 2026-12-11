@@ -1,0 +1,9 @@
+{
+  "replay_signature": "bcaf2356c98debab35d601233fe9a1bb8fa442feb2d81ba1b9a45a55be4fdbbd",
+  "file": "diagnostic_replay.gif",
+  "fps": 4,
+  "sha256": "b310aea16b2762bba98c2a96ab9fcfba877fa5663ec5bb548325835d74426922",
+  "bytes": 1476019,
+  "html_sha256": "9a7b7a207bedefc4dd88cc41f1569e70dfe308fcda048aef235247b4c391ae6b",
+  "scope": "Recorded grid actions, no fire spread or physical-time simulation."
+}

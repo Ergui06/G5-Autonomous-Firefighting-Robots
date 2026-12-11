@@ -1,0 +1,60 @@
+{
+  "environment": {
+    "rows": 10,
+    "columns": 30,
+    "normal_cabinets": 36,
+    "normal_spread_step": 25,
+    "maximum_actions": 600,
+    "maximum_ignited_cells": 5,
+    "extinguishing_condition": "Manhattan distance equals one",
+    "blocked_movement": "Consumes one action without termination",
+    "fire_under_robot": "Does not terminate the episode"
+  },
+  "reward": {
+    "success_reward": 1.0,
+    "time_cost": 0.01,
+    "ineffective_extinguish_cost": 0.01,
+    "partial_extinguish_bonus": 0.0,
+    "partial_reward_experiment": "0.2 was a heuristic shaping value, not an optimized reward parameter."
+  },
+  "observations": {
+    "original": 7,
+    "fire_and_time": 14,
+    "fire_time_memory": 25,
+    "thermal_sensing": "Simulated local binary fire information",
+    "time_awareness": "Assumes known scheduled spreading action in the normal environment.",
+    "memory": "Clipped occupancy counts of current and four adjacent cells plus previous-action one-hot vector.",
+    "occupancy_count_cap": 10,
+    "occupancy_count_update": "Counts every action including turns, stops and blocked movement."
+  },
+  "experimental_fairness": {
+    "DQN": "Controlled single-factor tuning",
+    "QR-DQN": "Transferred DQN-derived hyperparameters",
+    "PPO": "Original PPO hyperparameters",
+    "original_vs_enhanced": "Combined effects of additional training, configuration changes where applicable, and observation enhancement.",
+    "trained_7D_vs_enhanced_25D": "Matched configurations and training budgets; observation-group comparison.",
+    "guard": "Rule-based reference with additional local sensing and pose/cell history."
+  },
+  "validation": {
+    "rooms": 50,
+    "repeated_use": true,
+    "selection_bias": "Selected validation performance may be optimistically biased.",
+    "final_checkpoint_analysis": "Report selected and final checkpoints without changing frozen model selection."
+  },
+  "multi_seed": {
+    "seeds": [
+      42,
+      123,
+      456
+    ],
+    "shared_initial_weights": true,
+    "scope": "Warm-start fine-tuning robustness, not independent end-to-end training.",
+    "PPO_seed456": "Selected checkpoint was step zero."
+  },
+  "test_discipline": {
+    "known_excluded_geometries": 500,
+    "historical_heldout_rooms": 100,
+    "historical_training_overlap": "Cannot completely reconstruct all random layouts used in earlier training.",
+    "future_model_selection": "No model or hyperparameter selection using Step 101 test outcomes."
+  }
+}

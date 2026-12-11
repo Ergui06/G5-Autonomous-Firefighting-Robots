@@ -1,0 +1,15 @@
+{
+  "restored_through_step": 48,
+  "verified_at_utc": "2026-12-09T13:25:10.895385+00:00",
+  "models": [
+    "Original DQN",
+    "Original QR-DQN",
+    "Original PPO",
+    "DQN exploration 0.5",
+    "QR-DQN exploration 0.5"
+  ],
+  "validation_file": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step47_new_layouts_20261204T163734_979078Z/results.json",
+  "replay_folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step48_diagnostic_replay_20261204T164951_896591Z",
+  "training_performed": false,
+  "purpose": "Evaluation, demonstrations and new experiments; not exact training resume."
+}

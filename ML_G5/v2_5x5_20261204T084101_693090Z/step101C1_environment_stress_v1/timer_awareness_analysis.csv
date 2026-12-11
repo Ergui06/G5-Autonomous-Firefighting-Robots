@@ -1,0 +1,7 @@
+Controller,Actual spread,Rooms,Accurate timer success (%),Outdated timer success (%),Outdated minus accurate (pp),Accurate only success,Outdated only success,Accurate mean actions,Outdated mean actions
+DQN | Enhanced 25D,15,100,100.0,100.0,0.0,0,0,33.38,29.75
+QR-DQN | Enhanced 25D,15,100,95.0,96.0,1.0000000000000009,0,1,57.52,52.66
+PPO | Enhanced 25D,15,100,97.0,97.0,0.0,0,0,44.48,44.51
+DQN | Enhanced 25D,35,100,100.0,100.0,0.0,0,0,26.72,26.13
+QR-DQN | Enhanced 25D,35,100,98.0,98.0,0.0,0,0,40.82,37.69
+PPO | Enhanced 25D,35,100,97.0,97.0,0.0,0,0,38.25,38.33

@@ -1,0 +1,16 @@
+{
+  "id": "ppo_range_guard_v1",
+  "type": "Project-defined inference-time action guard",
+  "reference": "Alshiekh et al., Safe Reinforcement Learning via Shielding, https://arxiv.org/abs/1708.08611",
+  "reference_scope": "Inspired by correcting unsafe actions; not a reproduction of the paper's formal shield.",
+  "inputs": "Same seven observations and known grid size; no full map",
+  "rules": [
+    "Intervene only on unsafe forward proposals",
+    "If adjacent to active fire, replace the unsafe proposal with extinguish",
+    "Otherwise turn toward the side with greater range; ties use relative goal angle"
+  ],
+  "numerical_tolerance": 1e-05,
+  "weights_changed": false,
+  "training_performed": false,
+  "limits": "Ideal discrete-grid sensors. Does not guarantee task completion or real-world safety. Unsafe proposals remain visible as interventions."
+}

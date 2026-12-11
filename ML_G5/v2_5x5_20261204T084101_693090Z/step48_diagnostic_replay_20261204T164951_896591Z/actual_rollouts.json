@@ -1,0 +1,2869 @@
+{
+  "layout": {
+    "layout_id": "indoor5_c",
+    "size": 5,
+    "start": [
+      4,
+      0
+    ],
+    "obstacles": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "max_actions": 100
+  },
+  "fire_position": [
+    0,
+    0
+  ],
+  "selection": "First sorted fire goal where any model failed in Step 47 New C.",
+  "scope": "Diagnostic replay, not random sampling or aggregate performance.",
+  "training_performed": false,
+  "rollouts": {
+    "DQN exploration 0.5": [
+      {
+        "position": [
+          4,
+          0
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "action": "start",
+        "steps": 0,
+        "return": 0.0,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          1.0,
+          0.1111111119389534,
+          0.1111111119389534,
+          1.0,
+          0.7071067690849304,
+          0.5,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          4,
+          0
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "turn_left",
+        "steps": 1,
+        "return": -0.01,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          1.0,
+          1.0,
+          0.1111111119389534,
+          0.1111111119389534,
+          0.7071067690849304,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "forward",
+        "steps": 2,
+        "return": 0.15677669529663685,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.7777777910232544,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.1111111119389534,
+          0.5303301215171814,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "forward",
+        "steps": 3,
+        "return": 0.3235533905932737,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.5555555820465088,
+          0.3333333432674408,
+          0.5555555820465088,
+          0.1111111119389534,
+          0.3535533845424652,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          1,
+          0
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "forward",
+        "steps": 4,
+        "return": 0.49033008588991056,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.3333333432674408,
+          0.1111111119389534,
+          0.7777777910232544,
+          0.1111111119389534,
+          0.1767766922712326,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          1,
+          0
+        ],
+        "heading": 3,
+        "fire_active": false,
+        "action": "extinguish",
+        "steps": 5,
+        "return": 1.4803300858899107,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": true,
+        "observation": [
+          0.3333333432674408,
+          0.1111111119389534,
+          0.7777777910232544,
+          0.1111111119389534,
+          0.1767766922712326,
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "QR-DQN exploration 0.5": [
+      {
+        "position": [
+          4,
+          0
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "action": "start",
+        "steps": 0,
+        "return": 0.0,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          1.0,
+          0.1111111119389534,
+          0.1111111119389534,
+          1.0,
+          0.7071067690849304,
+          0.5,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          4,
+          1
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "action": "forward",
+        "steps": 1,
+        "return": -0.03176220566911504,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.7777777910232544,
+          0.1111111119389534,
+          0.3333333432674408,
+          0.5555555820465088,
+          0.7288689613342285,
+          0.5779791474342346,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          4,
+          2
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "action": "forward",
+        "steps": 2,
+        "return": -0.10346263385554734,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.5555555820465088,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.7905694246292114,
+          0.6475836038589478,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          4,
+          2
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "turn_left",
+        "steps": 3,
+        "return": -0.11346263385554733,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.3333333432674408,
+          0.5555555820465088,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.7905694246292114,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          4,
+          2
+        ],
+        "heading": 2,
+        "fire_active": true,
+        "action": "turn_left",
+        "steps": 4,
+        "return": -0.12346263385554733,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.5555555820465088,
+          0.3333333432674408,
+          0.5555555820465088,
+          0.1111111119389534,
+          0.7905694246292114,
+          -0.35241636633872986,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          4,
+          1
+        ],
+        "heading": 2,
+        "fire_active": true,
+        "action": "forward",
+        "steps": 5,
+        "return": -0.07176220566911504,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.3333333432674408,
+          0.5555555820465088,
+          0.7777777910232544,
+          0.1111111119389534,
+          0.7288689613342285,
+          -0.4220208525657654,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          4,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "turn_right",
+        "steps": 6,
+        "return": -0.08176220566911503,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.5555555820465088,
+          0.7777777910232544,
+          0.1111111119389534,
+          0.3333333432674408,
+          0.7288689613342285,
+          0.07797913253307343,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          3,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "forward",
+        "steps": 7,
+        "return": 0.07808978681160005,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.3333333432674408,
+          0.55901700258255,
+          0.10241638123989105,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "forward",
+        "steps": 8,
+        "return": 0.23182207366550006,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 9,
+        "return": 0.22182207366550005,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 10,
+        "return": 0.21182207366550004,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 11,
+        "return": 0.20182207366550003,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 12,
+        "return": 0.19182207366550003,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 13,
+        "return": 0.18182207366550002,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 14,
+        "return": 0.1718220736655,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 15,
+        "return": 0.1618220736655,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 16,
+        "return": 0.1518220736655,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 17,
+        "return": 0.14182207366549998,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 18,
+        "return": 0.13182207366549997,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 19,
+        "return": 0.12182207366549998,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 20,
+        "return": 0.11182207366549998,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 21,
+        "return": 0.10182207366549999,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 22,
+        "return": 0.09182207366549999,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 23,
+        "return": 0.0818220736655,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 24,
+        "return": 0.0718220736655,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 25,
+        "return": 0.0618220736655,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 26,
+        "return": 0.0518220736655,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 27,
+        "return": 0.0418220736655,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 28,
+        "return": 0.031822073665499995,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 29,
+        "return": 0.021822073665499993,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 30,
+        "return": 0.011822073665499993,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 31,
+        "return": 0.0018220736654999924,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 32,
+        "return": -0.008177926334500008,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 33,
+        "return": -0.018177926334500008,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 34,
+        "return": -0.02817792633450001,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 35,
+        "return": -0.03817792633450001,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 36,
+        "return": -0.048177926334500014,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 37,
+        "return": -0.058177926334500016,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 38,
+        "return": -0.06817792633450001,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 39,
+        "return": -0.0781779263345,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 40,
+        "return": -0.0881779263345,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 41,
+        "return": -0.0981779263345,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 42,
+        "return": -0.10817792633449999,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 43,
+        "return": -0.11817792633449999,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 44,
+        "return": -0.12817792633449998,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 45,
+        "return": -0.1381779263345,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 46,
+        "return": -0.1481779263345,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 47,
+        "return": -0.1581779263345,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 48,
+        "return": -0.16817792633450002,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 49,
+        "return": -0.17817792633450003,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 50,
+        "return": -0.18817792633450003,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 51,
+        "return": -0.19817792633450004,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 52,
+        "return": -0.20817792633450005,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 53,
+        "return": -0.21817792633450006,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 54,
+        "return": -0.22817792633450007,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 55,
+        "return": -0.23817792633450008,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 56,
+        "return": -0.2481779263345001,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 57,
+        "return": -0.2581779263345001,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 58,
+        "return": -0.2681779263345001,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 59,
+        "return": -0.2781779263345001,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 60,
+        "return": -0.2881779263345001,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 61,
+        "return": -0.29817792633450013,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 62,
+        "return": -0.30817792633450014,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 63,
+        "return": -0.31817792633450015,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 64,
+        "return": -0.32817792633450016,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 65,
+        "return": -0.33817792633450017,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 66,
+        "return": -0.3481779263345002,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 67,
+        "return": -0.3581779263345002,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 68,
+        "return": -0.3681779263345002,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 69,
+        "return": -0.3781779263345002,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 70,
+        "return": -0.3881779263345002,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 71,
+        "return": -0.3981779263345002,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 72,
+        "return": -0.40817792633450023,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 73,
+        "return": -0.41817792633450024,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 74,
+        "return": -0.42817792633450025,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 75,
+        "return": -0.43817792633450026,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 76,
+        "return": -0.44817792633450027,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 77,
+        "return": -0.4581779263345003,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 78,
+        "return": -0.4681779263345003,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 79,
+        "return": -0.4781779263345003,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 80,
+        "return": -0.4881779263345003,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 81,
+        "return": -0.4981779263345003,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 82,
+        "return": -0.5081779263345003,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 83,
+        "return": -0.5181779263345003,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 84,
+        "return": -0.5281779263345003,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 85,
+        "return": -0.5381779263345003,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 86,
+        "return": -0.5481779263345004,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 87,
+        "return": -0.5581779263345004,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 88,
+        "return": -0.5681779263345004,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 89,
+        "return": -0.5781779263345004,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 90,
+        "return": -0.5881779263345004,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 91,
+        "return": -0.5981779263345004,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 92,
+        "return": -0.6081779263345004,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 93,
+        "return": -0.6181779263345004,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 94,
+        "return": -0.6281779263345004,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 95,
+        "return": -0.6381779263345004,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 96,
+        "return": -0.6481779263345004,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 97,
+        "return": -0.6581779263345005,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 98,
+        "return": -0.6681779263345005,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 99,
+        "return": -0.6781779263345005,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          1
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "stop",
+        "steps": 100,
+        "return": -0.6881779263345005,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "finished": true,
+        "observation": [
+          0.1111111119389534,
+          0.1111111119389534,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.3952847123146057,
+          0.14758361876010895,
+          1.0
+        ]
+      }
+    ],
+    "PPO": [
+      {
+        "position": [
+          4,
+          0
+        ],
+        "heading": 0,
+        "fire_active": true,
+        "action": "start",
+        "steps": 0,
+        "return": 0.0,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          1.0,
+          0.1111111119389534,
+          0.1111111119389534,
+          1.0,
+          0.7071067690849304,
+          0.5,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          4,
+          0
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "turn_left",
+        "steps": 1,
+        "return": -0.01,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          1.0,
+          1.0,
+          0.1111111119389534,
+          0.1111111119389534,
+          0.7071067690849304,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          3,
+          0
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "forward",
+        "steps": 2,
+        "return": 0.15677669529663685,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.7777777910232544,
+          0.5555555820465088,
+          0.3333333432674408,
+          0.1111111119389534,
+          0.5303301215171814,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          2,
+          0
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "forward",
+        "steps": 3,
+        "return": 0.3235533905932737,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.5555555820465088,
+          0.3333333432674408,
+          0.5555555820465088,
+          0.1111111119389534,
+          0.3535533845424652,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          1,
+          0
+        ],
+        "heading": 3,
+        "fire_active": true,
+        "action": "forward",
+        "steps": 4,
+        "return": 0.49033008588991056,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": false,
+        "observation": [
+          0.3333333432674408,
+          0.1111111119389534,
+          0.7777777910232544,
+          0.1111111119389534,
+          0.1767766922712326,
+          0.0,
+          1.0
+        ]
+      },
+      {
+        "position": [
+          1,
+          0
+        ],
+        "heading": 3,
+        "fire_active": false,
+        "action": "extinguish",
+        "steps": 5,
+        "return": 1.4803300858899107,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "finished": true,
+        "observation": [
+          0.3333333432674408,
+          0.1111111119389534,
+          0.7777777910232544,
+          0.1111111119389534,
+          0.1767766922712326,
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  }
+}

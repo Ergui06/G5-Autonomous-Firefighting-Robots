@@ -1,0 +1,5 @@
+Controller,Seed,Steps,Fires ignited,Fires extinguished,Fires remaining,Blocked moves (all),Invalid extinguish (all),Immediate reversals (all),Tail dominant action,Tail dominant action count,Tail invalid extinguish,Tail blocked moves,Tail rotation actions,Tail successful moves,Tail unique positions,Cycle period,Cycle repetitions,Cycle actions,Spread onto robot,Last successful extinguish step,Repeated ineffective extinguish,Repeated blocked movement,Repeated rotation,Repeated stop,Stationary final 100 actions,Exact short state-action cycle
+PPO,1000011,600,5,2,3,0,593,0,extinguish,100,100,0,0,0,1,1,100,extinguish,False,27.0,True,False,False,False,True,True
+PPO,1000036,600,4,0,4,0,0,0,stop,100,0,0,0,0,1,1,100,stop,False,,False,False,False,True,True,True
+PPO,1000082,600,4,0,4,568,0,0,forward,100,0,100,0,0,1,1,100,forward,False,,False,True,False,False,True,True
+PPO,1000094,600,4,0,4,0,0,0,forward,50,0,0,50,50,3,8,12,forward -> turn_right -> turn_right -> forward -> forward -> turn_left -> turn_left -> forward,False,,False,False,False,False,False,True

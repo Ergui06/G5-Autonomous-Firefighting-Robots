@@ -1,0 +1,12 @@
+{
+  "packages": {
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "torch": "2.14.1+cpu",
+    "numpy": "2.4.6"
+  },
+  "ppo_archive_sha256": "5c54fa2d9495c0bbdc47d97a5ea225a197e23721deb762c88a8b9a3d00a35399",
+  "rooms_matched": 100,
+  "ppo_successes": 96,
+  "isolated_python_output": "Verified 100/100 per-room outcomes.\nPPO 10 x 30 reserved test: 96/100 successful."
+}

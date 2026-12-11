@@ -1,0 +1,2019 @@
+{
+  "source_method": {
+    "source": {
+      "plan_signature": "251e940de4b38d1b15479cbf15ade3c579b16008ff38b569f151b950a6a9b21e",
+      "models": {
+        "DQN": {
+          "selected": {
+            "step": 260000,
+            "phase": "checkpoint",
+            "success_count": 26,
+            "mean_return": -2.1776800174103057
+          },
+          "weights_sha256": "4ddb114ae58c3eed99d90d2523e098845a84361051148c2d23c0c657f6e1157e"
+        },
+        "QR-DQN": {
+          "selected": {
+            "step": 240000,
+            "phase": "checkpoint",
+            "success_count": 30,
+            "mean_return": -1.9013494325793263
+          },
+          "weights_sha256": "91805ca754be81035a0b06fe89bc2da2a8b3ce231c593aa492818d24920be78b"
+        },
+        "PPO": {
+          "selected": {
+            "step": 220000,
+            "phase": "checkpoint",
+            "success_count": 50,
+            "mean_return": 1.191989075516358
+          },
+          "weights_sha256": "5c54fa2d9495c0bbdc47d97a5ea225a197e23721deb762c88a8b9a3d00a35399"
+        }
+      },
+      "learned_episodes_per_room": 1,
+      "random_episodes_per_room": 10,
+      "training_performed": false,
+      "checkpoint_reselection": false
+    },
+    "rule": "A two-or-three-model majority selects the action; three different votes use PPO.",
+    "first_seed": 900000,
+    "room_size": "10 x 30"
+  },
+  "comparison": {
+    "Fixed fire": {
+      "raw_ppo_successes": 97,
+      "guard_outcomes": {
+        "success": 100
+      },
+      "guard_only_successes": 3,
+      "raw_only_successes": 0,
+      "episodes": [
+        {
+          "seed": 900000,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900001,
+          "steps": 14,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900002,
+          "steps": 13,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900003,
+          "steps": 23,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900004,
+          "steps": 25,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900005,
+          "steps": 39,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900006,
+          "steps": 27,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900007,
+          "steps": 10,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900008,
+          "steps": 22,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900009,
+          "steps": 31,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900010,
+          "steps": 17,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900011,
+          "steps": 42,
+          "outcome": "success",
+          "changed_actions": 4,
+          "guard_reasons": {
+            "repeated_pose": 5,
+            "finish_turn_then_move": 1
+          }
+        },
+        {
+          "seed": 900012,
+          "steps": 15,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900013,
+          "steps": 42,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900014,
+          "steps": 10,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900015,
+          "steps": 20,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900016,
+          "steps": 19,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900017,
+          "steps": 24,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900018,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900019,
+          "steps": 19,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900020,
+          "steps": 19,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900021,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900022,
+          "steps": 13,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900023,
+          "steps": 21,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900024,
+          "steps": 16,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900025,
+          "steps": 4,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900026,
+          "steps": 29,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900027,
+          "steps": 24,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900028,
+          "steps": 18,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900029,
+          "steps": 2,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900030,
+          "steps": 5,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900031,
+          "steps": 15,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900032,
+          "steps": 18,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900033,
+          "steps": 12,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900034,
+          "steps": 14,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900035,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900036,
+          "steps": 34,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900037,
+          "steps": 16,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900038,
+          "steps": 15,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900039,
+          "steps": 12,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900040,
+          "steps": 14,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900041,
+          "steps": 24,
+          "outcome": "success",
+          "changed_actions": 1,
+          "guard_reasons": {
+            "repeated_pose": 1
+          }
+        },
+        {
+          "seed": 900042,
+          "steps": 21,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900043,
+          "steps": 19,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900044,
+          "steps": 21,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900045,
+          "steps": 22,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900046,
+          "steps": 13,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900047,
+          "steps": 13,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900048,
+          "steps": 12,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900049,
+          "steps": 12,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900050,
+          "steps": 7,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900051,
+          "steps": 14,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900052,
+          "steps": 16,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900053,
+          "steps": 6,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900054,
+          "steps": 3,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900055,
+          "steps": 11,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900056,
+          "steps": 1,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900057,
+          "steps": 18,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900058,
+          "steps": 23,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900059,
+          "steps": 38,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900060,
+          "steps": 14,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900061,
+          "steps": 26,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900062,
+          "steps": 18,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900063,
+          "steps": 6,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900064,
+          "steps": 19,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900065,
+          "steps": 30,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900066,
+          "steps": 3,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900067,
+          "steps": 8,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900068,
+          "steps": 2,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900069,
+          "steps": 18,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900070,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900071,
+          "steps": 7,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900072,
+          "steps": 7,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900073,
+          "steps": 16,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900074,
+          "steps": 13,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900075,
+          "steps": 8,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900076,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900077,
+          "steps": 33,
+          "outcome": "success",
+          "changed_actions": 2,
+          "guard_reasons": {
+            "repeated_pose": 2
+          }
+        },
+        {
+          "seed": 900078,
+          "steps": 35,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900079,
+          "steps": 22,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900080,
+          "steps": 18,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900081,
+          "steps": 21,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900082,
+          "steps": 11,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900083,
+          "steps": 44,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900084,
+          "steps": 7,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900085,
+          "steps": 24,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900086,
+          "steps": 22,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900087,
+          "steps": 11,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900088,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900089,
+          "steps": 38,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900090,
+          "steps": 8,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900091,
+          "steps": 21,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900092,
+          "steps": 4,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900093,
+          "steps": 27,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900094,
+          "steps": 21,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900095,
+          "steps": 35,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900096,
+          "steps": 31,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900097,
+          "steps": 30,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900098,
+          "steps": 12,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900099,
+          "steps": 14,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        }
+      ]
+    },
+    "Slow cross spread": {
+      "raw_ppo_successes": 98,
+      "guard_outcomes": {
+        "success": 100
+      },
+      "guard_only_successes": 2,
+      "raw_only_successes": 0,
+      "episodes": [
+        {
+          "seed": 900000,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900001,
+          "steps": 14,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900002,
+          "steps": 13,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900003,
+          "steps": 23,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900004,
+          "steps": 25,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900005,
+          "steps": 42,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900006,
+          "steps": 30,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900007,
+          "steps": 10,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900008,
+          "steps": 22,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900009,
+          "steps": 34,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900010,
+          "steps": 17,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900011,
+          "steps": 45,
+          "outcome": "success",
+          "changed_actions": 4,
+          "guard_reasons": {
+            "repeated_pose": 5,
+            "finish_turn_then_move": 1
+          }
+        },
+        {
+          "seed": 900012,
+          "steps": 15,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900013,
+          "steps": 45,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900014,
+          "steps": 10,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900015,
+          "steps": 20,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900016,
+          "steps": 19,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900017,
+          "steps": 24,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900018,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900019,
+          "steps": 19,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900020,
+          "steps": 19,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900021,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900022,
+          "steps": 13,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900023,
+          "steps": 21,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900024,
+          "steps": 16,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900025,
+          "steps": 4,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900026,
+          "steps": 30,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900027,
+          "steps": 24,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900028,
+          "steps": 18,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900029,
+          "steps": 2,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900030,
+          "steps": 5,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900031,
+          "steps": 15,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900032,
+          "steps": 18,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900033,
+          "steps": 12,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900034,
+          "steps": 14,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900035,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900036,
+          "steps": 37,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900037,
+          "steps": 16,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900038,
+          "steps": 15,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900039,
+          "steps": 12,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900040,
+          "steps": 14,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900041,
+          "steps": 24,
+          "outcome": "success",
+          "changed_actions": 1,
+          "guard_reasons": {
+            "repeated_pose": 1
+          }
+        },
+        {
+          "seed": 900042,
+          "steps": 21,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900043,
+          "steps": 19,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900044,
+          "steps": 21,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900045,
+          "steps": 22,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900046,
+          "steps": 13,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900047,
+          "steps": 13,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900048,
+          "steps": 12,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900049,
+          "steps": 12,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900050,
+          "steps": 7,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900051,
+          "steps": 14,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900052,
+          "steps": 16,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900053,
+          "steps": 6,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900054,
+          "steps": 3,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900055,
+          "steps": 11,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900056,
+          "steps": 1,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900057,
+          "steps": 18,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900058,
+          "steps": 23,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900059,
+          "steps": 41,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900060,
+          "steps": 14,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900061,
+          "steps": 30,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900062,
+          "steps": 18,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900063,
+          "steps": 6,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900064,
+          "steps": 19,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900065,
+          "steps": 33,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900066,
+          "steps": 3,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900067,
+          "steps": 8,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900068,
+          "steps": 2,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900069,
+          "steps": 18,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900070,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900071,
+          "steps": 7,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900072,
+          "steps": 7,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900073,
+          "steps": 16,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900074,
+          "steps": 13,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900075,
+          "steps": 8,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900076,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900077,
+          "steps": 37,
+          "outcome": "success",
+          "changed_actions": 2,
+          "guard_reasons": {
+            "repeated_pose": 2
+          }
+        },
+        {
+          "seed": 900078,
+          "steps": 38,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900079,
+          "steps": 22,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900080,
+          "steps": 18,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900081,
+          "steps": 21,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900082,
+          "steps": 11,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900083,
+          "steps": 47,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900084,
+          "steps": 7,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900085,
+          "steps": 24,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900086,
+          "steps": 22,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900087,
+          "steps": 11,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900088,
+          "steps": 9,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900089,
+          "steps": 41,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900090,
+          "steps": 8,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900091,
+          "steps": 21,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900092,
+          "steps": 4,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900093,
+          "steps": 31,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900094,
+          "steps": 21,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900095,
+          "steps": 38,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900096,
+          "steps": 34,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900097,
+          "steps": 33,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900098,
+          "steps": 12,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        },
+        {
+          "seed": 900099,
+          "steps": 14,
+          "outcome": "success",
+          "changed_actions": 0,
+          "guard_reasons": {}
+        }
+      ]
+    }
+  },
+  "demo_case": {
+    "seed": 900041,
+    "scenario": {
+      "rows": 10,
+      "cols": 30,
+      "entrance": [
+        7,
+        29
+      ],
+      "initial_heading": 2,
+      "cabinets": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          21
+        ],
+        [
+          1,
+          23
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          3,
+          17
+        ],
+        [
+          3,
+          21
+        ],
+        [
+          4,
+          21
+        ],
+        [
+          4,
+          23
+        ],
+        [
+          4,
+          24
+        ],
+        [
+          4,
+          26
+        ],
+        [
+          5,
+          16
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          5,
+          22
+        ],
+        [
+          5,
+          25
+        ],
+        [
+          6,
+          2
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          6,
+          7
+        ],
+        [
+          6,
+          9
+        ],
+        [
+          6,
+          17
+        ],
+        [
+          7,
+          4
+        ],
+        [
+          7,
+          7
+        ],
+        [
+          7,
+          11
+        ],
+        [
+          7,
+          12
+        ],
+        [
+          7,
+          18
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          5
+        ],
+        [
+          8,
+          20
+        ],
+        [
+          8,
+          21
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          7
+        ],
+        [
+          9,
+          12
+        ],
+        [
+          9,
+          21
+        ]
+      ],
+      "fire": [
+        1,
+        17
+      ]
+    }
+  },
+  "demo_guard_result": {
+    "seed": 900041,
+    "steps": 24,
+    "outcome": "success",
+    "changed_actions": 1,
+    "guard_reasons": {
+      "repeated_pose": 1
+    }
+  },
+  "demo_guard_trace": [
+    {
+      "robot": [
+        7,
+        29
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ]
+    },
+    {
+      "robot": [
+        7,
+        28
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        7,
+        28
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "turn_right",
+      "proposed": "turn_right",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        7,
+        28
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "turn_left",
+      "proposed": "turn_left",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        7,
+        27
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "turn_right",
+      "reason": "repeated_pose"
+    },
+    {
+      "robot": [
+        7,
+        27
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "turn_right",
+      "proposed": "turn_right",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        6,
+        27
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        6,
+        27
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "turn_left",
+      "proposed": "turn_left",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        6,
+        26
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        6,
+        25
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        6,
+        24
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        6,
+        23
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        6,
+        22
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        6,
+        21
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        6,
+        20
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        6,
+        20
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "turn_right",
+      "proposed": "turn_right",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        5,
+        20
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        4,
+        20
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        3,
+        20
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        2,
+        20
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        1,
+        20
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        1,
+        20
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "turn_left",
+      "proposed": "turn_left",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        1,
+        19
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        1,
+        18
+      ],
+      "fires": [
+        [
+          1,
+          17
+        ]
+      ],
+      "action": "forward",
+      "proposed": "forward",
+      "reason": "policy"
+    },
+    {
+      "robot": [
+        1,
+        18
+      ],
+      "fires": [],
+      "action": "extinguish",
+      "proposed": "extinguish",
+      "reason": "policy"
+    }
+  ]
+}

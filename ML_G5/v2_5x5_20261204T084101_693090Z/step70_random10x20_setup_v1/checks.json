@@ -1,0 +1,616 @@
+{
+  "environment": {
+    "rows": 10,
+    "cols": 20,
+    "cabinets": 24,
+    "max_actions": 400
+  },
+  "sb3_check_passed": true,
+  "planner_checks": [
+    {
+      "seed": 500000,
+      "planner_actions": 1
+    },
+    {
+      "seed": 500001,
+      "planner_actions": 13
+    },
+    {
+      "seed": 500002,
+      "planner_actions": 25
+    },
+    {
+      "seed": 500003,
+      "planner_actions": 23
+    },
+    {
+      "seed": 500004,
+      "planner_actions": 10
+    },
+    {
+      "seed": 500005,
+      "planner_actions": 22
+    },
+    {
+      "seed": 500006,
+      "planner_actions": 27
+    },
+    {
+      "seed": 500007,
+      "planner_actions": 6
+    },
+    {
+      "seed": 500008,
+      "planner_actions": 8
+    },
+    {
+      "seed": 500009,
+      "planner_actions": 19
+    },
+    {
+      "seed": 500010,
+      "planner_actions": 22
+    },
+    {
+      "seed": 500011,
+      "planner_actions": 6
+    },
+    {
+      "seed": 500012,
+      "planner_actions": 10
+    },
+    {
+      "seed": 500013,
+      "planner_actions": 15
+    },
+    {
+      "seed": 500014,
+      "planner_actions": 12
+    },
+    {
+      "seed": 500015,
+      "planner_actions": 12
+    },
+    {
+      "seed": 500016,
+      "planner_actions": 11
+    },
+    {
+      "seed": 500017,
+      "planner_actions": 2
+    },
+    {
+      "seed": 500018,
+      "planner_actions": 7
+    },
+    {
+      "seed": 500019,
+      "planner_actions": 9
+    },
+    {
+      "seed": 500020,
+      "planner_actions": 21
+    },
+    {
+      "seed": 500021,
+      "planner_actions": 7
+    },
+    {
+      "seed": 500022,
+      "planner_actions": 4
+    },
+    {
+      "seed": 500023,
+      "planner_actions": 15
+    },
+    {
+      "seed": 500024,
+      "planner_actions": 16
+    },
+    {
+      "seed": 500025,
+      "planner_actions": 15
+    },
+    {
+      "seed": 500026,
+      "planner_actions": 27
+    },
+    {
+      "seed": 500027,
+      "planner_actions": 21
+    },
+    {
+      "seed": 500028,
+      "planner_actions": 25
+    },
+    {
+      "seed": 500029,
+      "planner_actions": 30
+    },
+    {
+      "seed": 500030,
+      "planner_actions": 24
+    },
+    {
+      "seed": 500031,
+      "planner_actions": 5
+    },
+    {
+      "seed": 500032,
+      "planner_actions": 25
+    },
+    {
+      "seed": 500033,
+      "planner_actions": 14
+    },
+    {
+      "seed": 500034,
+      "planner_actions": 11
+    },
+    {
+      "seed": 500035,
+      "planner_actions": 2
+    },
+    {
+      "seed": 500036,
+      "planner_actions": 2
+    },
+    {
+      "seed": 500037,
+      "planner_actions": 9
+    },
+    {
+      "seed": 500038,
+      "planner_actions": 13
+    },
+    {
+      "seed": 500039,
+      "planner_actions": 11
+    },
+    {
+      "seed": 500040,
+      "planner_actions": 1
+    },
+    {
+      "seed": 500041,
+      "planner_actions": 17
+    },
+    {
+      "seed": 500042,
+      "planner_actions": 6
+    },
+    {
+      "seed": 500043,
+      "planner_actions": 18
+    },
+    {
+      "seed": 500044,
+      "planner_actions": 7
+    },
+    {
+      "seed": 500045,
+      "planner_actions": 9
+    },
+    {
+      "seed": 500046,
+      "planner_actions": 12
+    },
+    {
+      "seed": 500047,
+      "planner_actions": 11
+    },
+    {
+      "seed": 500048,
+      "planner_actions": 11
+    },
+    {
+      "seed": 500049,
+      "planner_actions": 10
+    },
+    {
+      "seed": 600000,
+      "planner_actions": 18
+    },
+    {
+      "seed": 600001,
+      "planner_actions": 7
+    },
+    {
+      "seed": 600002,
+      "planner_actions": 19
+    },
+    {
+      "seed": 600003,
+      "planner_actions": 10
+    },
+    {
+      "seed": 600004,
+      "planner_actions": 12
+    },
+    {
+      "seed": 600005,
+      "planner_actions": 1
+    },
+    {
+      "seed": 600006,
+      "planner_actions": 15
+    },
+    {
+      "seed": 600007,
+      "planner_actions": 14
+    },
+    {
+      "seed": 600008,
+      "planner_actions": 18
+    },
+    {
+      "seed": 600009,
+      "planner_actions": 19
+    },
+    {
+      "seed": 600010,
+      "planner_actions": 12
+    },
+    {
+      "seed": 600011,
+      "planner_actions": 11
+    },
+    {
+      "seed": 600012,
+      "planner_actions": 22
+    },
+    {
+      "seed": 600013,
+      "planner_actions": 14
+    },
+    {
+      "seed": 600014,
+      "planner_actions": 11
+    },
+    {
+      "seed": 600015,
+      "planner_actions": 20
+    },
+    {
+      "seed": 600016,
+      "planner_actions": 3
+    },
+    {
+      "seed": 600017,
+      "planner_actions": 5
+    },
+    {
+      "seed": 600018,
+      "planner_actions": 25
+    },
+    {
+      "seed": 600019,
+      "planner_actions": 12
+    },
+    {
+      "seed": 600020,
+      "planner_actions": 16
+    },
+    {
+      "seed": 600021,
+      "planner_actions": 20
+    },
+    {
+      "seed": 600022,
+      "planner_actions": 15
+    },
+    {
+      "seed": 600023,
+      "planner_actions": 13
+    },
+    {
+      "seed": 600024,
+      "planner_actions": 4
+    },
+    {
+      "seed": 600025,
+      "planner_actions": 27
+    },
+    {
+      "seed": 600026,
+      "planner_actions": 16
+    },
+    {
+      "seed": 600027,
+      "planner_actions": 17
+    },
+    {
+      "seed": 600028,
+      "planner_actions": 22
+    },
+    {
+      "seed": 600029,
+      "planner_actions": 24
+    },
+    {
+      "seed": 600030,
+      "planner_actions": 24
+    },
+    {
+      "seed": 600031,
+      "planner_actions": 16
+    },
+    {
+      "seed": 600032,
+      "planner_actions": 19
+    },
+    {
+      "seed": 600033,
+      "planner_actions": 6
+    },
+    {
+      "seed": 600034,
+      "planner_actions": 9
+    },
+    {
+      "seed": 600035,
+      "planner_actions": 8
+    },
+    {
+      "seed": 600036,
+      "planner_actions": 22
+    },
+    {
+      "seed": 600037,
+      "planner_actions": 23
+    },
+    {
+      "seed": 600038,
+      "planner_actions": 10
+    },
+    {
+      "seed": 600039,
+      "planner_actions": 11
+    },
+    {
+      "seed": 600040,
+      "planner_actions": 22
+    },
+    {
+      "seed": 600041,
+      "planner_actions": 13
+    },
+    {
+      "seed": 600042,
+      "planner_actions": 10
+    },
+    {
+      "seed": 600043,
+      "planner_actions": 12
+    },
+    {
+      "seed": 600044,
+      "planner_actions": 16
+    },
+    {
+      "seed": 600045,
+      "planner_actions": 20
+    },
+    {
+      "seed": 600046,
+      "planner_actions": 16
+    },
+    {
+      "seed": 600047,
+      "planner_actions": 6
+    },
+    {
+      "seed": 600048,
+      "planner_actions": 1
+    },
+    {
+      "seed": 600049,
+      "planner_actions": 17
+    },
+    {
+      "seed": 600050,
+      "planner_actions": 18
+    },
+    {
+      "seed": 600051,
+      "planner_actions": 7
+    },
+    {
+      "seed": 600052,
+      "planner_actions": 3
+    },
+    {
+      "seed": 600053,
+      "planner_actions": 14
+    },
+    {
+      "seed": 600054,
+      "planner_actions": 22
+    },
+    {
+      "seed": 600055,
+      "planner_actions": 10
+    },
+    {
+      "seed": 600056,
+      "planner_actions": 18
+    },
+    {
+      "seed": 600057,
+      "planner_actions": 7
+    },
+    {
+      "seed": 600058,
+      "planner_actions": 13
+    },
+    {
+      "seed": 600059,
+      "planner_actions": 9
+    },
+    {
+      "seed": 600060,
+      "planner_actions": 13
+    },
+    {
+      "seed": 600061,
+      "planner_actions": 9
+    },
+    {
+      "seed": 600062,
+      "planner_actions": 1
+    },
+    {
+      "seed": 600063,
+      "planner_actions": 23
+    },
+    {
+      "seed": 600064,
+      "planner_actions": 24
+    },
+    {
+      "seed": 600065,
+      "planner_actions": 17
+    },
+    {
+      "seed": 600066,
+      "planner_actions": 4
+    },
+    {
+      "seed": 600067,
+      "planner_actions": 14
+    },
+    {
+      "seed": 600068,
+      "planner_actions": 11
+    },
+    {
+      "seed": 600069,
+      "planner_actions": 3
+    },
+    {
+      "seed": 600070,
+      "planner_actions": 25
+    },
+    {
+      "seed": 600071,
+      "planner_actions": 21
+    },
+    {
+      "seed": 600072,
+      "planner_actions": 17
+    },
+    {
+      "seed": 600073,
+      "planner_actions": 23
+    },
+    {
+      "seed": 600074,
+      "planner_actions": 5
+    },
+    {
+      "seed": 600075,
+      "planner_actions": 20
+    },
+    {
+      "seed": 600076,
+      "planner_actions": 11
+    },
+    {
+      "seed": 600077,
+      "planner_actions": 6
+    },
+    {
+      "seed": 600078,
+      "planner_actions": 4
+    },
+    {
+      "seed": 600079,
+      "planner_actions": 15
+    },
+    {
+      "seed": 600080,
+      "planner_actions": 15
+    },
+    {
+      "seed": 600081,
+      "planner_actions": 26
+    },
+    {
+      "seed": 600082,
+      "planner_actions": 23
+    },
+    {
+      "seed": 600083,
+      "planner_actions": 13
+    },
+    {
+      "seed": 600084,
+      "planner_actions": 4
+    },
+    {
+      "seed": 600085,
+      "planner_actions": 11
+    },
+    {
+      "seed": 600086,
+      "planner_actions": 9
+    },
+    {
+      "seed": 600087,
+      "planner_actions": 8
+    },
+    {
+      "seed": 600088,
+      "planner_actions": 7
+    },
+    {
+      "seed": 600089,
+      "planner_actions": 23
+    },
+    {
+      "seed": 600090,
+      "planner_actions": 6
+    },
+    {
+      "seed": 600091,
+      "planner_actions": 23
+    },
+    {
+      "seed": 600092,
+      "planner_actions": 20
+    },
+    {
+      "seed": 600093,
+      "planner_actions": 1
+    },
+    {
+      "seed": 600094,
+      "planner_actions": 9
+    },
+    {
+      "seed": 600095,
+      "planner_actions": 13
+    },
+    {
+      "seed": 600096,
+      "planner_actions": 16
+    },
+    {
+      "seed": 600097,
+      "planner_actions": 11
+    },
+    {
+      "seed": 600098,
+      "planner_actions": 20
+    },
+    {
+      "seed": 600099,
+      "planner_actions": 14
+    }
+  ],
+  "rectangular_sensor_checks_passed": true,
+  "seed_safety_timeout_checks_passed": true,
+  "training_performed": false,
+  "learned_model_evaluation_performed": false,
+  "original10x10_settings_unchanged": true
+}

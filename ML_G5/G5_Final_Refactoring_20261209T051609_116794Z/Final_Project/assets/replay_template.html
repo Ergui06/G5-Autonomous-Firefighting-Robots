@@ -1,0 +1,1653 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>FIRE RESPONSE G5</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    background: #10161d;
+    color: #e7edf4;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    padding: 18px 20px;
+    border-bottom: 1px solid #34414d;
+    background: #151e27;
+}
+
+h1 {
+    font-size: 23px;
+    margin: 0;
+    letter-spacing: 2px;
+    color: #ff9a50;
+}
+
+.subtitle {
+    color: #a9b6c4;
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+.toolbar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px;
+    background: #19232d;
+}
+
+button, select {
+    font-size: 13px;
+    padding: 9px 12px;
+    color: #e7edf4;
+    border: 1px solid #465462;
+    border-radius: 5px;
+    background: #253340;
+}
+
+button { cursor: pointer; }
+
+button:hover { background: #394b5c; }
+
+.primary {
+    background: #d76a2d;
+    border-color: #ef945e;
+    color: white;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 235px;
+    gap: 12px;
+    padding: 12px;
+}
+
+#scene {
+    height: 540px;
+    position: relative;
+    background: #1a232d;
+    border: 1px solid #34414d;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#scene canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.side {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.metric {
+    background: #1b2732;
+    border: 1px solid #34414d;
+    border-radius: 6px;
+    padding: 10px 12px;
+}
+
+.metric-label {
+    font-size: 10px;
+    letter-spacing: 1px;
+    color: #9daebe;
+}
+
+.metric-value {
+    font-size: 22px;
+    margin-top: 5px;
+    font-weight: bold;
+}
+
+#status { font-size: 17px; color: #ffac70; }
+
+.timeline {
+    padding: 0 12px 12px;
+}
+
+#seek {
+    width: 100%;
+    accent-color: #ef8744;
+}
+
+#eventLog {
+    margin: 0 12px 12px;
+    background: #141e28;
+    border: 1px solid #34414d;
+    border-radius: 6px;
+    min-height: 110px;
+    padding: 12px;
+    font-family: monospace;
+    font-size: 12px;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.note {
+    padding: 10px 14px;
+    font-size: 11px;
+    color: #a9b6c4;
+}
+
+@media (max-width: 720px) {
+    .layout { grid-template-columns: 1fr; }
+    .side { display: grid; grid-template-columns: 1fr 1fr; }
+    #scene { height: 420px; }
+}
+</style>
+
+<!-- Fixed library versions -->
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+
+</head>
+
+<body>
+
+<header>
+    <h1>FIRE RESPONSE G5</h1>
+    <div class="subtitle">
+        AUTONOMOUS INDOOR EMERGENCY SIMULATOR
+        &nbsp; | &nbsp; __MODE_LABEL__
+        &nbsp; | &nbsp; RECORDED REPLAY
+    </div>
+</header>
+
+<div class="toolbar">
+
+    <label>Controller</label>
+
+    <select id="controller">
+        <option value="DQN">DQN</option>
+        <option value="QR-DQN" selected>QR-DQN</option>
+        <option value="PPO">PPO</option>
+    </select>
+
+    <button class="primary" id="play">Play</button>
+    <button id="step">Step +1</button>
+    <button id="reset">Reset</button>
+
+    <select id="speed">
+        <option value="0.5">0.5x</option>
+        <option value="1" selected>1x</option>
+        <option value="2">2x</option>
+        <option value="4">4x</option>
+    </select>
+
+    <button id="orbit">Perspective</button>
+    <button id="top">Top View</button>
+
+    <label>
+        <input type="checkbox" id="trail" checked>
+        Robot trail
+    </label>
+
+</div>
+
+<div class="layout">
+
+    <div id="scene"></div>
+
+    <div class="side">
+
+        <div class="metric">
+            <div class="metric-label">MISSION STATUS</div>
+            <div class="metric-value" id="status">READY</div>
+        </div>
+
+        <div class="metric">
+            <div class="metric-label">ACTIONS USED</div>
+            <div class="metric-value" id="actions">0 / 600</div>
+        </div>
+
+        <div class="metric">
+            <div class="metric-label">ACTIVE FIRES</div>
+            <div class="metric-value" id="fires">1</div>
+        </div>
+
+        <div class="metric">
+            <div class="metric-label">FIRES EXTINGUISHED</div>
+            <div class="metric-value" id="out">0</div>
+        </div>
+
+        <div class="metric">
+            <div class="metric-label">LAST ACTION</div>
+            <div class="metric-value" id="action">—</div>
+        </div>
+
+        <div class="metric">
+            <div class="metric-label">TOTAL RETURN</div>
+            <div class="metric-value" id="reward">0.000</div>
+        </div>
+
+    </div>
+</div>
+
+<div class="timeline">
+    <input type="range" id="seek"
+           min="0" max="80" value="0">
+    <div id="frameLabel">Frame 0</div>
+</div>
+
+<div id="eventLog">Mission initialized.</div>
+
+<div class="note">
+    Room seed: __ROOM_SEED__. Actual recorded RL trajectories.
+    Fire and debris states are driven by the Python simulator.
+    Visual smoke, lighting and animation are illustrative.
+    Drag to rotate. Scroll to zoom.
+</div>
+
+<script>
+
+const DATA = __MISSION_DATA__;
+
+const $ = id => document.getElementById(id);
+
+function startScene() {
+
+if (!window.THREE || !THREE.OrbitControls) {
+    throw new Error(
+        "Three.js could not load. Check browser internet access."
+    );
+}
+
+
+const initial =
+    Object.values(DATA)[0].initial_state;
+
+
+const ROWS = initial.rows;
+const COLS = initial.cols;
+
+const scene = new THREE.Scene();
+
+scene.background =
+    new THREE.Color(0x18232d)
+    .convertSRGBToLinear();
+
+
+const container = $("scene");
+
+const renderer = new THREE.WebGLRenderer({
+    antialias: true
+});
+
+renderer.setPixelRatio(
+    Math.min(window.devicePixelRatio || 1, 1.6)
+);
+
+renderer.outputEncoding = THREE.sRGBEncoding;
+
+renderer.toneMapping = THREE.NoToneMapping;
+
+renderer.toneMappingExposure = 1.0;
+
+renderer.shadowMap.enabled = true;
+
+renderer.shadowMap.type =
+    THREE.PCFSoftShadowMap;
+
+
+container.appendChild(renderer.domElement);
+
+const camera = new THREE.PerspectiveCamera(
+    43, 1, 0.1, 150
+);
+
+const controls = new THREE.OrbitControls(
+    camera, renderer.domElement
+);
+
+controls.enableDamping = true;
+controls.dampingFactor = 0.07;
+controls.minDistance = 5;
+controls.maxDistance = 70;
+controls.maxPolarAngle = Math.PI / 2.05;
+
+function fitCamera(direction) {
+
+    const target =
+        new THREE.Vector3(0, 0.5, 0);
+
+    const dir = direction.normalize();
+
+    const right = new THREE.Vector3()
+        .crossVectors(
+            new THREE.Vector3(0,1,0),
+            dir
+        ).normalize();
+
+    const up = new THREE.Vector3()
+        .crossVectors(dir,right)
+        .normalize();
+
+    const aspect =
+        container.clientWidth /
+        Math.max(1,container.clientHeight);
+
+    const tanV = Math.tan(
+        THREE.MathUtils.degToRad(
+            camera.fov / 2
+        )
+    );
+
+    const tanH = tanV * aspect;
+
+    let distance = 0;
+
+    for (const x of [-COLS/2, COLS/2]) {
+
+        for (const z of [-ROWS/2, ROWS/2]) {
+
+            for (const y of [0,3.3]) {
+
+                const p =
+                    new THREE.Vector3(x,y,z)
+                    .sub(target);
+
+                const depth = p.dot(dir);
+
+                distance = Math.max(
+
+                    distance,
+
+                    depth
+                    + Math.abs(p.dot(right))
+                    / tanH,
+
+                    depth
+                    + Math.abs(p.dot(up))
+                    / tanV
+                );
+            }
+        }
+    }
+
+    distance *= 1.24;
+
+    controls.maxDistance = Math.max(
+        100,distance*2
+    );
+
+    controls.target.copy(target);
+
+    camera.position.copy(target)
+        .addScaledVector(dir,distance);
+
+    camera.lookAt(target);
+
+    controls.update();
+}
+
+function perspective() {
+
+    fitCamera(
+        new THREE.Vector3(
+            0.28, 1.35, 1.20
+        )
+    );
+}
+
+perspective();
+
+scene.add(
+    new THREE.HemisphereLight(
+        0xc9ddf1, 0x69747b, 0.85
+    )
+);
+
+const keyLight = new THREE.DirectionalLight(
+    0xfff0dd, 1.45
+);
+
+keyLight.position.set(-8, 15, 12);
+
+keyLight.castShadow = true;
+
+keyLight.shadow.mapSize.set(
+    2048, 2048
+);
+
+keyLight.shadow.camera.left = -22;
+keyLight.shadow.camera.right = 22;
+keyLight.shadow.camera.top = 18;
+keyLight.shadow.camera.bottom = -18;
+
+keyLight.shadow.camera.near = 0.5;
+keyLight.shadow.camera.far = 65;
+
+keyLight.shadow.bias = -0.0002;
+keyLight.shadow.normalBias = 0.025;
+
+scene.add(keyLight);
+
+const fillLight = new THREE.DirectionalLight(
+    0x9cc9ff, 0.35
+);
+
+fillLight.position.set(12, 6, -10);
+scene.add(fillLight);
+
+function resize() {
+    const w = container.clientWidth;
+    const h = container.clientHeight;
+    renderer.setSize(w, h);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+}
+
+window.addEventListener("resize", resize);
+
+if (window.ResizeObserver) {
+    new ResizeObserver(resize).observe(container);
+}
+
+resize();
+
+function world(cell, y=0) {
+    return new THREE.Vector3(
+        cell[1] - (COLS-1)/2,
+        y,
+        cell[0] - (ROWS-1)/2
+    );
+}
+
+function cellKey(cell) {
+    return cell.join(",");
+}
+
+const M = {};
+
+function material(color) {
+
+    if (!M[color]) {
+
+        M[color] = new THREE.MeshStandardMaterial({
+            color: new THREE.Color(color)
+                .convertSRGBToLinear(),
+            roughness: 0.82,
+            metalness: 0.03
+        });
+    }
+
+    return M[color];
+}
+
+function box(parent, w,h,d,x,y,z,color) {
+
+    const mesh = new THREE.Mesh(
+        new THREE.BoxGeometry(w,h,d),
+        material(color)
+    );
+
+    mesh.position.set(x,y,z);
+
+    mesh.castShadow = h > 0.06;
+    mesh.receiveShadow = true;
+
+    parent.add(mesh);
+
+    return mesh;
+}
+
+function cylinder(
+    parent, r1,r2,h,x,y,z,color
+) {
+
+    const mesh = new THREE.Mesh(
+        new THREE.CylinderGeometry(r1,r2,h,20),
+        material(color)
+    );
+
+    mesh.position.set(x,y,z);
+
+    mesh.castShadow = true;
+    mesh.receiveShadow = true;
+
+    parent.add(mesh);
+
+    return mesh;
+}
+
+
+// ------------------------------------------------------------
+// Room floor, tiles and cutaway walls
+// ------------------------------------------------------------
+
+box(
+    scene, COLS+0.15, 0.18, ROWS+0.15,
+    0,-0.12,0, 0x303b43
+);
+
+const tileMaterial = new THREE.MeshStandardMaterial({
+    color: 0xffffff,
+    roughness: 0.96,
+    metalness: 0
+});
+
+const tiles = new THREE.InstancedMesh(
+    new THREE.BoxGeometry(0.965,0.035,0.965),
+    tileMaterial,
+    ROWS * COLS
+);
+
+const tileTransform = new THREE.Object3D();
+
+let tileIndex = 0;
+
+for (let r=0; r<ROWS; r++) {
+
+    for (let c=0; c<COLS; c++) {
+
+        tileTransform.position.copy(
+            world([r,c], -0.006)
+        );
+
+        tileTransform.updateMatrix();
+
+        tiles.setMatrixAt(
+            tileIndex, tileTransform.matrix
+        );
+
+        const floorColor = new THREE.Color(
+            (r+c)%2 === 0
+            ? 0x525f68
+            : 0x48555e
+        ).convertSRGBToLinear();
+
+        tiles.setColorAt(
+            tileIndex, floorColor
+        );
+
+        tileIndex++;
+    }
+}
+
+
+tiles.receiveShadow = true;
+
+tiles.instanceMatrix.needsUpdate = true;
+
+if (tiles.instanceColor) {
+    tiles.instanceColor.needsUpdate = true;
+}
+
+scene.add(tiles);
+
+
+// Low cutaway walls keep the interior visible.
+
+for (let c=0; c<COLS; c++) {
+
+    for (const r of [0, ROWS-1]) {
+
+        if (
+            initial.entrance[0] === r &&
+            initial.entrance[1] === c
+        ) continue;
+
+        const p = world([r,c]);
+
+        box(
+            scene,1,0.35,0.12,
+            p.x,0.18,
+            p.z+(r===0?-0.5:0.5),
+            0x657986
+        );
+    }
+}
+
+for (let r=0; r<ROWS; r++) {
+
+    for (const c of [0,COLS-1]) {
+
+        if (
+            initial.entrance[0] === r &&
+            initial.entrance[1] === c
+        ) continue;
+
+        const p = world([r,c]);
+
+        box(
+            scene,0.12,0.35,1,
+            p.x+(c===0?-0.5:0.5),
+            0.18,p.z,
+            0x657986
+        );
+    }
+}
+
+const entrance = world(initial.entrance);
+
+box(
+    scene,0.86,0.035,0.86,
+    entrance.x,0.025,entrance.z,
+    0x37a477
+);
+
+
+// ------------------------------------------------------------
+// Furniture models
+// All furniture stays within its occupied grid cell.
+// ------------------------------------------------------------
+
+const furnitureHeight = new Map();
+
+function furniture(item) {
+
+    const g = new THREE.Group();
+
+    g.position.copy(world(item.cell));
+
+    let height = 0.65;
+
+    switch(item.type) {
+
+    case "wooden_desk":
+
+        box(g,.86,.09,.66,0,.55,0,0xc48d4e);
+
+        for (const x of [-.34,.34]) {
+            for (const z of [-.25,.25]) {
+                box(g,.065,.52,.065,x,.26,z,0x80532e);
+            }
+        }
+
+        // Monitor and stand
+        box(g,.34,.25,.045,0,.80,-.18,0x26333e);
+        box(g,.29,.19,.01,0,.80,-.151,0x517e9c);
+        box(g,.05,.13,.05,0,.64,-.18,0x26333e);
+        box(g,.29,.025,.10,0,.61,.10,0x38434a);
+
+        height = .93;
+        break;
+
+    case "bookshelf":
+
+        box(g,.82,1.05,.09,0,.525,-.30,0x80522f);
+
+        for (const x of [-.38,.38]) {
+            box(g,.065,1.05,.65,x,.525,0,0xa97643);
+        }
+
+        for (const y of [.06,.39,.72,1.05]) {
+            box(g,.82,.06,.65,0,y,0,0xc38c51);
+        }
+
+        for (let shelf=0; shelf<3; shelf++) {
+
+            for (let b=0; b<5; b++) {
+
+                const colors = [
+                    0xa5463e,0x386a8d,
+                    0xc19d47,0x59805c,
+                    0x8c6d83
+                ];
+
+                box(
+                    g,.105,.24,.22,
+                    -.28+b*.14,
+                    .21+shelf*.33,
+                    -.07,
+                    colors[b]
+                );
+            }
+        }
+
+        height = 1.10;
+        break;
+
+    case "cardboard_boxes":
+
+        box(g,.83,.40,.75,0,.20,0,0xc99b5c);
+        box(g,.57,.30,.58,.08,.55,-.04,0xe1b479);
+
+        box(g,.085,.008,.75,0,.405,0,0x96764b);
+        box(g,.07,.008,.58,.08,.705,-.04,0xa27f50);
+
+        height = .72;
+        break;
+
+    case "sofa":
+
+        box(g,.86,.24,.70,0,.17,0,0x296d64);
+        box(g,.86,.44,.15,0,.40,-.28,0x387d73);
+
+        for (const x of [-.36,.36]) {
+            box(g,.14,.34,.68,x,.31,0,0x296d64);
+        }
+
+        box(g,.32,.11,.49,-.17,.34,.04,0x559e91);
+        box(g,.32,.11,.49,.17,.34,.04,0x559e91);
+
+        height = .64;
+        break;
+
+    default:
+
+        box(g,.80,1.05,.72,0,.525,0,0x708ba0);
+
+        for (let i=0; i<3; i++) {
+
+            const y = .19 + i*.34;
+
+            box(g,.75,.30,.025,0,y,.375,0x466477);
+            box(g,.19,.035,.05,0,y+.03,.40,0xc1ccd3);
+        }
+
+        height = 1.05;
+    }
+
+    scene.add(g);
+
+    furnitureHeight.set(
+        cellKey(item.cell), height
+    );
+}
+
+initial.furniture.forEach(furniture);
+
+
+// ------------------------------------------------------------
+// Firefighting robot
+// Local front direction = +X
+// ------------------------------------------------------------
+
+const robot = new THREE.Group();
+
+for (const z of [-.24,.24]) {
+
+    box(
+        robot,.80,.19,.18,
+        0,.14,z,0x20262b
+    );
+
+    for (const x of [-.25,0,.25]) {
+
+        const wheel = cylinder(
+            robot,.10,.10,.19,
+            x,.14,z,0x68747a
+        );
+
+        wheel.rotation.x = Math.PI/2;
+    }
+}
+
+box(
+    robot,.66,.27,.48,
+    0,.35,0,0xff751f
+);
+
+box(
+    robot,.36,.12,.40,
+    -.04,.53,0,0x303b43
+);
+
+box(
+    robot,.045,.12,.36,
+    .337,.36,0,0x27343b
+);
+
+// Front headlights.
+
+for (const z of [-.13,.13]) {
+
+    box(
+        robot,.02,.08,.09,
+        .37,.42,z,0xe5f4ff
+    );
+}
+
+// Sensor unit.
+
+cylinder(
+    robot,.085,.085,.09,
+    -.20,.64,0,0x29434d
+);
+
+cylinder(
+    robot,.09,.09,.035,
+    -.20,.70,0,0x4dabb8
+);
+
+// Water turret.
+
+const turret = new THREE.Group();
+
+turret.position.set(.07,.64,0);
+
+robot.add(turret);
+
+cylinder(
+    turret,.12,.13,.10,
+    0,0,0,0x67747d
+);
+
+const nozzle = cylinder(
+    turret,.045,.055,.35,
+    .16,.08,0,0x35434d
+);
+
+nozzle.rotation.z = -Math.PI/2;
+
+
+// High-contrast robot locator.
+
+const locator = new THREE.Mesh(
+
+    new THREE.RingGeometry(
+        0.46, 0.51, 48
+    ),
+
+    new THREE.MeshBasicMaterial({
+
+        color: new THREE.Color(
+            0x53d9f8
+        ).convertSRGBToLinear(),
+
+        transparent: true,
+        opacity: 0.88,
+
+        side: THREE.DoubleSide,
+
+        depthWrite: false
+    })
+);
+
+locator.rotation.x = -Math.PI/2;
+
+locator.position.y = 0.045;
+
+robot.add(locator);
+
+scene.add(robot);
+
+
+
+// ------------------------------------------------------------
+// Ceiling fan: same location as environment event
+// ------------------------------------------------------------
+
+const fan = new THREE.Group();
+
+cylinder(
+    fan,.08,.10,.14,
+    0,.06,0,0x3e4850
+);
+
+for (let i=0; i<4; i++) {
+
+    const bladePivot = new THREE.Group();
+
+    bladePivot.rotation.y = i*Math.PI/2;
+
+    box(
+        bladePivot,.32,.045,.10,
+        .19,0,0,0xa8afb1
+    );
+
+    fan.add(bladePivot);
+}
+
+const fanPole = cylinder(
+    fan,.025,.025,.55,
+    0,.35,0,0x717c80
+);
+
+scene.add(fan);
+
+
+// ------------------------------------------------------------
+// Fire and smoke textures
+// ------------------------------------------------------------
+
+function flameTexture() {
+
+    const canvas = document.createElement("canvas");
+
+    canvas.width = 128;
+    canvas.height = 128;
+
+    const ctx = canvas.getContext("2d");
+
+    const gradient = ctx.createLinearGradient(
+        0,120,0,5
+    );
+
+    gradient.addColorStop(0,"#fff3a0");
+    gradient.addColorStop(.30,"#ffc640");
+    gradient.addColorStop(.65,"#ff650d");
+    gradient.addColorStop(1,"#e12a08");
+
+    ctx.fillStyle = gradient;
+
+    ctx.beginPath();
+    ctx.moveTo(64,122);
+    ctx.bezierCurveTo(8,119,10,75,39,46);
+    ctx.bezierCurveTo(29,77,60,72,62,9);
+    ctx.bezierCurveTo(98,29,88,52,103,65);
+    ctx.bezierCurveTo(132,100,102,124,64,122);
+    ctx.fill();
+
+    ctx.fillStyle = "#fff2a0";
+
+    ctx.beginPath();
+    ctx.moveTo(64,120);
+    ctx.bezierCurveTo(31,116,42,90,58,77);
+    ctx.bezierCurveTo(54,98,75,96,76,60);
+    ctx.bezierCurveTo(100,88,99,118,64,120);
+    ctx.fill();
+
+    return new THREE.CanvasTexture(canvas);
+}
+
+function smokeTexture() {
+
+    const canvas = document.createElement("canvas");
+
+    canvas.width = canvas.height = 64;
+
+    const ctx = canvas.getContext("2d");
+
+    const g = ctx.createRadialGradient(
+        32,32,1,32,32,31
+    );
+
+    g.addColorStop(0,"rgba(100,108,115,0.8)");
+    g.addColorStop(.5,"rgba(94,101,108,0.4)");
+    g.addColorStop(1,"rgba(100,108,115,0)");
+
+    ctx.fillStyle = g;
+    ctx.fillRect(0,0,64,64);
+
+    return new THREE.CanvasTexture(canvas);
+}
+
+const flameMap = flameTexture();
+const smokeMap = smokeTexture();
+
+flameMap.encoding = THREE.sRGBEncoding;
+smokeMap.encoding = THREE.sRGBEncoding;
+
+const fireObjects = new Map();
+const burnObjects = new Map();
+
+function createFire(cell) {
+
+    const group = new THREE.Group();
+
+    const height = furnitureHeight.get(
+        cellKey(cell)
+    ) || 0;
+
+    group.position.copy(
+        world(cell, height)
+    );
+
+    const flames = [];
+
+    for (let i=0; i<3; i++) {
+
+        const sprite = new THREE.Sprite(
+            new THREE.SpriteMaterial({
+                map: flameMap,
+                transparent: true,
+                depthWrite: false
+            })
+        );
+
+        sprite.center.set(.5,.08);
+
+        group.add(sprite);
+        flames.push(sprite);
+    }
+
+    const smoke = [];
+
+    for (let i=0; i<5; i++) {
+
+        const sprite = new THREE.Sprite(
+            new THREE.SpriteMaterial({
+                map: smokeMap,
+                transparent: true,
+                depthWrite: false,
+                opacity: .3
+            })
+        );
+
+        group.add(sprite);
+        smoke.push(sprite);
+    }
+
+    scene.add(group);
+
+    return {
+        group, flames, smoke,
+        intensity: .3
+    };
+}
+
+const glow = new THREE.PointLight(
+    0xff6818, 1.4, 4.5
+);
+
+scene.add(glow);
+
+const water = new THREE.Line(
+
+    new THREE.BufferGeometry().setFromPoints([
+        new THREE.Vector3(),
+        new THREE.Vector3()
+    ]),
+
+    new THREE.LineBasicMaterial({
+        color: 0x66dfff,
+        transparent: true,
+        opacity: .95
+    })
+);
+
+scene.add(water);
+water.visible = false;
+
+const waterDrops = [];
+
+for (let i=0; i<22; i++) {
+
+    const drop = new THREE.Mesh(
+        new THREE.SphereGeometry(.035,6,6),
+        new THREE.MeshBasicMaterial({
+            color: 0x8de5ff
+        })
+    );
+
+    scene.add(drop);
+    drop.visible = false;
+    waterDrops.push(drop);
+}
+
+const trailLine = new THREE.Line(
+
+    new THREE.BufferGeometry(),
+
+    new THREE.LineBasicMaterial({
+        color: 0x38e5b0,
+        transparent: true,
+        opacity: .85
+    })
+);
+
+scene.add(trailLine);
+
+
+// ------------------------------------------------------------
+// Replay state
+// ------------------------------------------------------------
+
+const ACTIONS = [
+    "Forward",
+    "Turn left",
+    "Turn right",
+    "Stop",
+    "Extinguish",
+    "Backward"
+];
+
+
+$("controller").innerHTML = "";
+
+Object.keys(DATA).forEach(label => {
+
+    const option = document.createElement("option");
+
+    option.value = label;
+    option.textContent = label;
+
+    $("controller").appendChild(option);
+});
+
+let episode = DATA[$("controller").value];
+
+
+let frameIndex = 0;
+let playing = false;
+
+let targetRobot = new THREE.Vector3();
+let targetHeading = 0;
+let targetFanY = 2.4;
+
+let waterTarget = null;
+
+let accumulator = 0;
+
+function updateFires(frame) {
+
+    const activeKeys = new Set(
+        frame.fires.map(f => cellKey(f.cell))
+    );
+
+    for (const [key,obj] of fireObjects) {
+
+        obj.group.visible = activeKeys.has(key);
+    }
+
+    frame.fires.forEach(f => {
+
+        const key = cellKey(f.cell);
+
+        if (!fireObjects.has(key)) {
+
+            fireObjects.set(
+                key, createFire(f.cell)
+            );
+        }
+
+        const obj = fireObjects.get(key);
+
+        obj.group.visible = true;
+        obj.intensity = f.intensity;
+    });
+
+    const extinguished = new Set(
+        frame.extinguished.map(cellKey)
+    );
+
+    for (const [key,mesh] of burnObjects) {
+
+        mesh.visible = extinguished.has(key);
+    }
+
+    frame.extinguished.forEach(cell => {
+
+        const key = cellKey(cell);
+
+        if (!burnObjects.has(key)) {
+
+            const stain = new THREE.Mesh(
+
+                new THREE.CircleGeometry(.39,24),
+
+                new THREE.MeshStandardMaterial({
+                    color: 0x2b2825,
+                    transparent: true,
+                    opacity: .72,
+                    roughness: 1,
+                    depthWrite: false
+                })
+            );
+
+            stain.rotation.x = -Math.PI/2;
+
+            stain.position.copy(
+                world(cell,.028)
+            );
+
+            scene.add(stain);
+
+            burnObjects.set(key,stain);
+        }
+
+        burnObjects.get(key).visible = true;
+    });
+
+    glow.visible = frame.fires.length > 0;
+
+    if (glow.visible) {
+
+        glow.position.copy(
+            world(frame.fires[0].cell,1.0)
+        );
+
+        glow.intensity = (
+            0.9 + frame.fires[0].intensity * 0.7
+        );
+    }
+}
+
+function eventText(event) {
+
+    const location = event.cell
+        ? " [" + event.cell.join(",") + "]"
+        : "";
+
+    const names = {
+
+        initial_ignition:
+            "Initial fire detected",
+
+        fire_spread:
+            "Fire spread: " +
+            (event.material || "floor"),
+
+        fan_collapse:
+            "Ceiling fan collapsed - route obstructed",
+
+        extinguish:
+            "Fire extinguished",
+
+        mission_success:
+            "MISSION SUCCESS",
+
+        mission_timeout:
+            "MISSION TIMEOUT"
+    };
+
+    return (
+        "[" + String(event.step).padStart(3,"0") +
+        "] " + (names[event.type] || event.type) +
+        location
+    );
+}
+
+function setFrame(index, snap=false) {
+
+    frameIndex = Math.max(
+        0,
+        Math.min(index,episode.frames.length-1)
+    );
+
+    const frame = episode.frames[frameIndex];
+
+    targetRobot.copy(
+        world(frame.robot)
+    );
+
+    targetHeading = -frame.heading*Math.PI/2;
+
+    if (snap) {
+
+        robot.position.copy(targetRobot);
+        robot.rotation.y = targetHeading;
+    }
+
+    // Dynamic fan state is taken from Python.
+    // Fallen fan becomes an actual obstacle.
+
+    fan.visible = Boolean(frame.fan.cell);
+
+    if (fan.visible) {
+
+        const p = world(frame.fan.cell);
+
+        fan.position.x = p.x;
+        fan.position.z = p.z;
+
+        targetFanY = frame.fan.collapsed
+            ? .13 : 2.4;
+
+        if (snap) {
+            fan.position.y = targetFanY;
+        }
+
+        fanPole.visible = !frame.fan.collapsed;
+
+        fan.rotation.z = frame.fan.collapsed
+            ? .20 : 0;
+    }
+
+    updateFires(frame);
+
+    // Water is shown only for actual successful
+    // extinguishing actions in recorded data.
+
+    waterTarget = frame.extinguished_now
+        ? world(
+            frame.extinguished_now,
+            (furnitureHeight.get(
+                cellKey(frame.extinguished_now)
+            ) || 0) + .16
+          )
+        : null;
+
+    const points = episode.frames
+        .slice(0,frameIndex+1)
+        .map(f => world(f.robot,.045));
+
+    trailLine.geometry.dispose();
+
+    trailLine.geometry =
+        new THREE.BufferGeometry().setFromPoints(points);
+
+    trailLine.visible = $("trail").checked;
+
+    $("actions").textContent =
+        frame.step + " / " + initial.max_steps;
+
+    $("fires").textContent = frame.fires.length;
+
+    $("out").textContent = frame.extinguished.length;
+
+    $("action").textContent =
+        frame.action === null
+        ? "Ready"
+        : ACTIONS[frame.action];
+
+    $("reward").textContent =
+        frame.return.toFixed(3);
+
+    $("seek").value = frameIndex;
+
+    $("frameLabel").textContent =
+        "Action " + frame.step +
+        " of " + episode.result.steps;
+
+    $("status").textContent =
+        frame.success ? "SUCCESS" :
+        frame.timeout ? "TIMEOUT" :
+        frameIndex === 0 ? "READY" :
+        playing ? "REPLAYING" : "PAUSED";
+
+    $("status").style.color =
+        frame.success ? "#6ee7a9" :
+        frame.timeout ? "#ff7979" :
+        "#ffac70";
+
+    const events = episode.frames
+        .slice(0,frameIndex+1)
+        .flatMap(f => f.events || []);
+
+    $("eventLog").textContent =
+        events.slice(-6).map(eventText).join("\n");
+
+    if (frame.blocked_move) {
+
+        $("eventLog").textContent +=
+            "\n[" + frame.step + "] BLOCKED: " +
+            frame.blocked_reason;
+    }
+}
+
+function setPlaying(value) {
+
+    playing = value;
+
+    $("play").textContent =
+        value ? "Pause" : "Play";
+
+    setFrame(frameIndex);
+}
+
+function resetReplay() {
+
+    setPlaying(false);
+
+    accumulator = 0;
+
+    setFrame(0,true);
+}
+
+$("controller").onchange = () => {
+
+    episode = DATA[$("controller").value];
+
+    $("seek").max = episode.frames.length-1;
+
+    resetReplay();
+};
+
+$("play").onclick = () => {
+
+    if (frameIndex >= episode.frames.length-1) {
+
+        setFrame(0,true);
+    }
+
+    setPlaying(!playing);
+};
+
+$("step").onclick = () => {
+
+    setPlaying(false);
+
+    setFrame(frameIndex+1,true);
+};
+
+$("reset").onclick = resetReplay;
+
+$("seek").oninput = () => {
+
+    setPlaying(false);
+
+    setFrame(Number($("seek").value),true);
+};
+
+$("trail").onchange = () => {
+
+    trailLine.visible = $("trail").checked;
+};
+
+$("orbit").onclick = perspective;
+
+$("top").onclick = () => {
+
+    fitCamera(
+        new THREE.Vector3(0,1,0.001)
+    );
+};
+
+$("seek").max = episode.frames.length-1;
+
+setFrame(0,true);
+
+
+// ------------------------------------------------------------
+// Animation loop
+// ------------------------------------------------------------
+
+const clock = new THREE.Clock();
+
+let visualTime = 0;
+
+function animate() {
+
+    requestAnimationFrame(animate);
+
+    const dt = Math.min(clock.getDelta(),.05);
+
+    visualTime += dt;
+
+    if (playing) {
+
+        accumulator += dt;
+
+        const interval =
+            .35 / Number($("speed").value);
+
+        while (
+            accumulator >= interval && playing
+        ) {
+
+            accumulator -= interval;
+
+            if (
+                frameIndex >=
+                episode.frames.length-1
+            ) {
+
+                setPlaying(false);
+
+            } else {
+
+                setFrame(frameIndex+1);
+
+                if (
+                    frameIndex ===
+                    episode.frames.length-1
+                ) {
+
+                    setPlaying(false);
+                }
+            }
+        }
+    }
+
+    const blend = 1-Math.exp(-14*dt);
+
+    robot.position.lerp(
+        targetRobot,blend
+    );
+
+    const angleDiff = Math.atan2(
+
+        Math.sin(
+            targetHeading-robot.rotation.y
+        ),
+
+        Math.cos(
+            targetHeading-robot.rotation.y
+        )
+    );
+
+    robot.rotation.y += angleDiff*blend;
+
+    fan.position.y += (
+        targetFanY-fan.position.y
+    ) * (1-Math.exp(-5*dt));
+
+    // Decorative flame and smoke animation.
+    // Never changes the Python fire state.
+
+    for (const obj of fireObjects.values()) {
+
+        if (!obj.group.visible) continue;
+
+        const strength = .55+obj.intensity*.55;
+
+        obj.flames.forEach((f,i) => {
+
+            const flicker =
+                1+.12*Math.sin(
+                    visualTime*9+i*2.5
+                );
+
+            f.position.set(
+                (i-1)*.18,
+                .04,
+                Math.sin(i*2)*.12
+            );
+
+            f.scale.set(
+                .56*strength*flicker,
+                1.35*strength*flicker,
+                1
+            );
+        });
+
+        obj.smoke.forEach((p,i) => {
+
+            const life = (
+                visualTime*.42+i*.2
+            ) % 1;
+
+            p.position.set(
+
+                Math.sin(
+                    visualTime+i
+                ) * life*.3,
+
+                .65+life*1.7,
+
+                Math.cos(
+                    visualTime*.6+i
+                ) * life*.25
+            );
+
+            const size = .45+life*1.3;
+
+            p.scale.set(size,size,1);
+
+            p.material.opacity =
+                .50*(1-life);
+        });
+    }
+
+    // Water cannon points toward the real
+    // extinguished cell, independent of chassis.
+
+    water.visible = waterTarget !== null;
+
+    waterDrops.forEach(
+        p => p.visible = water.visible
+    );
+
+    if (waterTarget) {
+
+        const dx =
+            waterTarget.x-robot.position.x;
+
+        const dz =
+            waterTarget.z-robot.position.z;
+
+        turret.rotation.y =
+            Math.atan2(-dz,dx)-robot.rotation.y;
+
+        robot.updateMatrixWorld(true);
+
+        const start = turret.localToWorld(
+            new THREE.Vector3(.33,.08,0)
+        );
+
+        water.geometry.setFromPoints([
+            start,waterTarget
+        ]);
+
+        waterDrops.forEach((p,i) => {
+
+            const t = (
+                visualTime*4+i/22
+            ) % 1;
+
+            p.position.copy(start).lerp(
+                waterTarget,t
+            );
+
+            p.position.y += (
+                Math.sin(t*Math.PI)*.12
+            );
+        });
+
+    } else {
+
+        turret.rotation.y = 0;
+    }
+
+    controls.update();
+
+    renderer.render(scene,camera);
+}
+
+animate();
+
+}
+
+try {
+
+    startScene();
+
+} catch(error) {
+
+    $("scene").textContent =
+        "3D renderer error: " + error.message;
+
+    console.error(error);
+}
+
+</script>
+
+</body>
+</html>

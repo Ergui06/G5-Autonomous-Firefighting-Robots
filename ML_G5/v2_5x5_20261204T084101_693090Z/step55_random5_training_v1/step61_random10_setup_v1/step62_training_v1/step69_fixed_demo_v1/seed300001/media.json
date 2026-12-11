@@ -1,0 +1,21 @@
+{
+  "signature": "7e9cc85ecfffe2f64622b54311dce06efd02904b29d35935d9ade555f73852dc",
+  "seed": 300001,
+  "file": "normal_replay.mp4",
+  "fps": 4,
+  "sha256": "3daaa3a776c0d49f58c2b9012a265ddd7abcf27041bcf106b3334c759b88d8af",
+  "frames": 18,
+  "properties": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1200,
+        "height": 500
+      }
+    ],
+    "format": {
+      "duration": "4.500000"
+    }
+  }
+}

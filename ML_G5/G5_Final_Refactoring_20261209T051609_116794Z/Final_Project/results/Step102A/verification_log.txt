@@ -1,0 +1,112 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796749751.593975   58060 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796749764.144516   58060 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+
+Independent Python process: PASS
+Standalone module import: PASS
+Environment 7D: 5/5 PASS
+Environment 14D: 5/5 PASS
+Environment 25D: 5/5 PASS
+Model verified: DQN | Original
+Model verified: DQN | Trained 7D
+Model verified: DQN | Enhanced 25D
+Model verified: QR-DQN | Original
+Model verified: QR-DQN | Trained 7D
+Model verified: QR-DQN | Enhanced 25D
+Model verified: PPO | Original
+Model verified: PPO | Trained 7D
+Model verified: PPO | Enhanced 25D
+Model verified: DQN | Fire-Time 14D
+
+Reproducing: DQN | Original
+Verified 25/100
+Verified 50/100
+Verified 75/100
+Verified 100/100
+100/100 PASS
+
+Reproducing: DQN | Trained 7D
+Verified 25/100
+Verified 50/100
+Verified 75/100
+Verified 100/100
+100/100 PASS
+
+Reproducing: DQN | Enhanced 25D
+Verified 25/100
+Verified 50/100
+Verified 75/100
+Verified 100/100
+100/100 PASS
+
+Reproducing: QR-DQN | Original
+Verified 25/100
+Verified 50/100
+Verified 75/100
+Verified 100/100
+100/100 PASS
+
+Reproducing: QR-DQN | Trained 7D
+Verified 25/100
+Verified 50/100
+Verified 75/100
+Verified 100/100
+100/100 PASS
+
+Reproducing: QR-DQN | Enhanced 25D
+Verified 25/100
+Verified 50/100
+Verified 75/100
+Verified 100/100
+100/100 PASS
+
+Reproducing: PPO | Original
+Verified 25/100
+Verified 50/100
+Verified 75/100
+Verified 100/100
+100/100 PASS
+
+Reproducing: PPO | Trained 7D
+Verified 25/100
+Verified 50/100
+Verified 75/100
+Verified 100/100
+100/100 PASS
+
+Reproducing: PPO | Enhanced 25D
+Verified 25/100
+Verified 50/100
+Verified 75/100
+Verified 100/100
+100/100 PASS
+
+Reproducing: Guard-only
+Verified 25/100
+Verified 50/100
+Verified 75/100
+Verified 100/100
+100/100 PASS
+
+Corrected Guard: 100/100 PASS
+DQN 14D validation: 50/50 PASS
+
+             Controller  Episodes  Matched  Success (%)
+        DQN | Original       100      100         56.0
+      DQN | Trained 7D       100      100         63.0
+    DQN | Enhanced 25D       100      100         99.0
+     QR-DQN | Original       100      100         52.0
+   QR-DQN | Trained 7D       100      100         59.0
+ QR-DQN | Enhanced 25D       100      100         99.0
+        PPO | Original       100      100         95.0
+      PPO | Trained 7D       100      100         97.0
+    PPO | Enhanced 25D       100      100         94.0
+            Guard-only       100      100        100.0
+Guard-only (corrected)       100      100        100.0
+   DQN | Fire-Time 14D        50       50         84.0
+
+INDEPENDENT REPRODUCTION: 1150/1150 PASS

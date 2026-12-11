@@ -1,0 +1,58 @@
+{
+  "source_experiment": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step106B_actual_budget_20261210_174317",
+  "budgets": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    600,
+    700,
+    800
+  ],
+  "new_budgets": [
+    100,
+    200,
+    300
+  ],
+  "algorithms": [
+    "DQN",
+    "QR-DQN",
+    "PPO"
+  ],
+  "models": {
+    "DQN": "Enhanced 25D",
+    "QR-DQN": "Enhanced 25D",
+    "PPO": "Reward 25D"
+  },
+  "seeds": [
+    1822000000,
+    1822000001,
+    1822000002,
+    1822000003,
+    1822000004,
+    1822000005,
+    1822000006,
+    1822000007,
+    1822000008,
+    1822000009,
+    1822000010,
+    1822000011,
+    1822000012,
+    1822000013,
+    1822000014,
+    1822000015,
+    1822000016,
+    1822000017,
+    1822000018,
+    1822000019
+  ],
+  "existing_episodes": 300,
+  "new_episodes": 180,
+  "total_episodes": 480,
+  "progressive_fire": true,
+  "falling_objects": true,
+  "deterministic": true,
+  "selection_rule": "Highest pooled success rate, then lowest mean actions",
+  "training_performed": false
+}

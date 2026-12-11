@@ -1,0 +1,17 @@
+Group,Phase,Training steps,Success count,Validation success (%),Mean return,Mean actions,Mean blocked moves,Mean ineffective extinguish,Recorded epsilon,Experiment,Rooms with reversal,Failed rooms with cycle
+Fire_Time_14D,initial_transfer,0,30,60.0,-1.8399731130804087,248.26,0.0,22.92,,Control - Fire + Time 14D,,
+Fire_Time_14D,checkpoint,10000,18,36.0,-3.338975343766839,393.14,22.82,0.0,0.05,Control - Fire + Time 14D,,
+Fire_Time_14D,checkpoint,20000,23,46.0,-3.682749120797067,333.52,3.1,108.52,0.05,Control - Fire + Time 14D,,
+Fire_Time_14D,checkpoint,30000,32,64.0,-1.4314657976744227,228.52,3.6,0.82,0.05,Control - Fire + Time 14D,,
+Fire_Time_14D,checkpoint,40000,35,70.0,-1.060857334475389,198.86,0.86,6.64,0.05,Control - Fire + Time 14D,,
+Fire_Time_14D,checkpoint,50000,42,84.0,-0.217961335953878,135.6,22.86,2.92,0.05,Control - Fire + Time 14D,,
+Fire_Time_14D,checkpoint,60000,37,74.0,-1.1558202195925593,189.56,11.12,32.28,0.05,Control - Fire + Time 14D,,
+Fire_Time_14D,final,60000,35,70.0,-1.225787242298367,200.12,2.38,23.88,0.05,Control - Fire + Time 14D,,
+Fire_Time_Memory_25D,initial_transfer,0,30,60.0,-1.8399731130804087,248.26,0.0,22.92,,Candidate - Memory 25D,9.0,20.0
+Fire_Time_Memory_25D,checkpoint,10000,48,96.0,0.7900026829507546,52.2,14.46,0.34,0.05,Candidate - Memory 25D,7.0,2.0
+Fire_Time_Memory_25D,checkpoint,20000,45,90.0,0.43831689487640835,80.78,38.92,0.82,0.05,Candidate - Memory 25D,9.0,4.0
+Fire_Time_Memory_25D,checkpoint,30000,48,96.0,0.736755374516229,56.72,8.76,0.96,0.05,Candidate - Memory 25D,9.0,2.0
+Fire_Time_Memory_25D,checkpoint,40000,49,98.0,0.8167237641193087,51.58,15.48,0.26,0.05,Candidate - Memory 25D,2.0,1.0
+Fire_Time_Memory_25D,checkpoint,50000,49,98.0,0.8672836758099526,36.12,1.74,10.5,0.05,Candidate - Memory 25D,4.0,1.0
+Fire_Time_Memory_25D,checkpoint,60000,50,100.0,1.1040050380510855,24.98,0.9,0.3,0.05,Candidate - Memory 25D,3.0,0.0
+Fire_Time_Memory_25D,final,60000,50,100.0,1.1107550119558847,24.28,1.24,0.3,0.05,Candidate - Memory 25D,3.0,0.0

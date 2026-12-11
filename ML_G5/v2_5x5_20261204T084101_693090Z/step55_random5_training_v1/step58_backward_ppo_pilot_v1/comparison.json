@@ -1,0 +1,28 @@
+{
+  "five": {
+    "success": 99.0,
+    "collision": 1.0,
+    "fire_entry_attempt": 0.0,
+    "timeout": 0.0,
+    "cases": 100,
+    "mean_return": 1.2232207257149021,
+    "successful_actions": 4.333333333333333
+  },
+  "six": {
+    "success": 97.0,
+    "collision": 0.0,
+    "fire_entry_attempt": 0.0,
+    "timeout": 3.0,
+    "cases": 100,
+    "mean_return": 1.1794150315644811,
+    "successful_actions": 4.288659793814433
+  },
+  "common_success_cases": 97,
+  "common_success_mean_actions_five": 4.319587628865979,
+  "common_success_mean_actions_six": 4.288659793814433,
+  "six_backward_attempts": 280,
+  "six_backward_moves": 280,
+  "six_episodes_using_backward": 57,
+  "evaluation_label": "Original test cases now used as development comparison; NOT a new untouched final test. No guard.",
+  "adoption": "Undecided; discuss after inspecting results."
+}

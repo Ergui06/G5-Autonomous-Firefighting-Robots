@@ -1,0 +1,3 @@
+Model,Observation dimensions,Initial success (%),Best success (%),Final success (%),Best checkpoint step,Mean checkpoint success (%),Checkpoint SD,Selected mean return
+QR_Control_7D,7,60.0,66.0,60.0,10000,60.0,6.0,-1.2035590219958037
+QR_Enhanced_25D,25,60.0,96.0,94.0,50000,94.0,1.632993161855452,0.8683027339821419

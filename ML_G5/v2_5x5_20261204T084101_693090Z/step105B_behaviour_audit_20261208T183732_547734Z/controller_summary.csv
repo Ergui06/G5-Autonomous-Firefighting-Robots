@@ -1,0 +1,4 @@
+Controller,Rooms,Success,Success_Rate,Total_Actions,Mean_Actions,Total_Reversals,Mean_Reversals,Total_Two_Cell_Loops,Total_Four_Step_Loops,Total_Blocked,Total_Repeated_Blockages,Total_Turning_Loops,Total_Stop_Actions,Total_Flagged_Actions,Reversal_Rate_Percent,Flagged_Action_Rate
+DQN | Enhanced 25D,30,28,93.33333333333333,2226,74.2,384,12.8,346,8,854,841,7,10,1250,17.250673854447438,56.15453728661276
+QR-DQN | Enhanced 25D,30,29,96.66666666666667,1455,48.5,264,8.8,11,408,81,67,0,0,551,18.144329896907216,37.86941580756014
+PPO | Enhanced 25D,30,27,90.0,2476,82.53333333333333,0,0.0,0,0,1808,1796,0,0,1808,0.0,73.02100161550888

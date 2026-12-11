@@ -1,0 +1,117 @@
+{
+  "training_steps_per_group": 10000,
+  "total_new_training_steps": 20000,
+  "test_rooms": 30,
+  "test_episodes": 90,
+  "demo_episodes": 3,
+  "summary": [
+    {
+      "Group": "Frozen Baseline",
+      "Rooms": 30,
+      "Success": 30,
+      "Success_Rate": 100.0,
+      "Mean_Actions": 34.0,
+      "Mean_Reversals": 0.6333333333,
+      "Mean_Loop_Events": 0.0,
+      "Mean_Blocked_Moves": 1.5666666667,
+      "Mean_Original_Return": 1.1349424769
+    },
+    {
+      "Group": "Fine-tuning Control",
+      "Rooms": 30,
+      "Success": 28,
+      "Success_Rate": 93.3333333333,
+      "Mean_Actions": 83.3333333333,
+      "Mean_Reversals": 6.6333333333,
+      "Mean_Loop_Events": 0.2666666667,
+      "Mean_Blocked_Moves": 23.9333333333,
+      "Mean_Original_Return": 0.5789071706
+    },
+    {
+      "Group": "Loop-aware Reward",
+      "Rooms": 30,
+      "Success": 29,
+      "Success_Rate": 96.6666666667,
+      "Mean_Actions": 49.9,
+      "Mean_Reversals": 0.2666666667,
+      "Mean_Loop_Events": 0.0,
+      "Mean_Blocked_Moves": 13.7666666667,
+      "Mean_Original_Return": 0.936480581
+    }
+  ],
+  "paired_comparison": [
+    {
+      "Reference": "Frozen Baseline",
+      "Common_Success_Rooms": 29,
+      "Reference_Only_Success": 1,
+      "Loop_Model_Only_Success": 0,
+      "Reference_Mean_Actions": 33.4827586207,
+      "Loop_Model_Mean_Actions": 30.9310344828,
+      "Reference_Mean_Loops": 0.0,
+      "Loop_Model_Mean_Loops": 0.0,
+      "Reference_Mean_Reversals": 0.4827586207,
+      "Loop_Model_Mean_Reversals": 0.275862069
+    },
+    {
+      "Reference": "Fine-tuning Control",
+      "Common_Success_Rooms": 27,
+      "Reference_Only_Success": 1,
+      "Loop_Model_Only_Success": 2,
+      "Reference_Mean_Actions": 46.037037037,
+      "Loop_Model_Mean_Actions": 29.3333333333,
+      "Reference_Mean_Loops": 0.0,
+      "Loop_Model_Mean_Loops": 0.0,
+      "Reference_Mean_Reversals": 0.0,
+      "Loop_Model_Mean_Reversals": 0.2592592593
+    }
+  ],
+  "demo_comparison": [
+    {
+      "Group": "Frozen Baseline",
+      "Seed": 1300001,
+      "Success": true,
+      "Timeout": false,
+      "Actions": 80,
+      "Immediate_Reversals": 16,
+      "Loop_Events": 6,
+      "Blocked_Moves": 0,
+      "Stop_Actions": 0,
+      "Total_Ignited": 12,
+      "Fires_Remaining": 0,
+      "Original_Return": 0.5127417616
+    },
+    {
+      "Group": "Fine-tuning Control",
+      "Seed": 1300001,
+      "Success": true,
+      "Timeout": false,
+      "Actions": 69,
+      "Immediate_Reversals": 3,
+      "Loop_Events": 0,
+      "Blocked_Moves": 1,
+      "Stop_Actions": 0,
+      "Total_Ignited": 12,
+      "Fires_Remaining": 0,
+      "Original_Return": 0.5992741121
+    },
+    {
+      "Group": "Loop-aware Reward",
+      "Seed": 1300001,
+      "Success": true,
+      "Timeout": false,
+      "Actions": 63,
+      "Immediate_Reversals": 2,
+      "Loop_Events": 0,
+      "Blocked_Moves": 1,
+      "Stop_Actions": 0,
+      "Total_Ignited": 12,
+      "Fires_Remaining": 0,
+      "Original_Return": 0.6360213849
+    }
+  ],
+  "original_package_modified": false,
+  "original_weights_modified": false,
+  "production_model_replaced": false,
+  "training_runs_per_group": 1,
+  "evaluation_scope": "Exploratory single-seed fine-tuning pilot"
+}

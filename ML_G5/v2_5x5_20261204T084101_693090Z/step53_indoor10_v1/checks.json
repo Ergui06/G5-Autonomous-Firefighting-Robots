@@ -1,0 +1,566 @@
+{
+  "grid": [
+    10,
+    10
+  ],
+  "wall_cells": 15,
+  "cabinets": 6,
+  "open_doorways": 4,
+  "allowed_fire_positions": 78,
+  "observation_size": 7,
+  "actions": 5,
+  "max_actions": 200,
+  "feasibility": [
+    {
+      "fire": [
+        0,
+        0
+      ],
+      "planner_actions": 14
+    },
+    {
+      "fire": [
+        0,
+        1
+      ],
+      "planner_actions": 15
+    },
+    {
+      "fire": [
+        0,
+        2
+      ],
+      "planner_actions": 14
+    },
+    {
+      "fire": [
+        0,
+        3
+      ],
+      "planner_actions": 15
+    },
+    {
+      "fire": [
+        0,
+        5
+      ],
+      "planner_actions": 17
+    },
+    {
+      "fire": [
+        0,
+        6
+      ],
+      "planner_actions": 18
+    },
+    {
+      "fire": [
+        0,
+        7
+      ],
+      "planner_actions": 19
+    },
+    {
+      "fire": [
+        0,
+        8
+      ],
+      "planner_actions": 21
+    },
+    {
+      "fire": [
+        0,
+        9
+      ],
+      "planner_actions": 22
+    },
+    {
+      "fire": [
+        1,
+        0
+      ],
+      "planner_actions": 12
+    },
+    {
+      "fire": [
+        1,
+        2
+      ],
+      "planner_actions": 12
+    },
+    {
+      "fire": [
+        1,
+        3
+      ],
+      "planner_actions": 13
+    },
+    {
+      "fire": [
+        1,
+        5
+      ],
+      "planner_actions": 15
+    },
+    {
+      "fire": [
+        1,
+        6
+      ],
+      "planner_actions": 16
+    },
+    {
+      "fire": [
+        1,
+        8
+      ],
+      "planner_actions": 22
+    },
+    {
+      "fire": [
+        1,
+        9
+      ],
+      "planner_actions": 23
+    },
+    {
+      "fire": [
+        2,
+        0
+      ],
+      "planner_actions": 10
+    },
+    {
+      "fire": [
+        2,
+        1
+      ],
+      "planner_actions": 9
+    },
+    {
+      "fire": [
+        2,
+        2
+      ],
+      "planner_actions": 10
+    },
+    {
+      "fire": [
+        2,
+        3
+      ],
+      "planner_actions": 12
+    },
+    {
+      "fire": [
+        2,
+        4
+      ],
+      "planner_actions": 13
+    },
+    {
+      "fire": [
+        2,
+        5
+      ],
+      "planner_actions": 14
+    },
+    {
+      "fire": [
+        2,
+        6
+      ],
+      "planner_actions": 15
+    },
+    {
+      "fire": [
+        2,
+        7
+      ],
+      "planner_actions": 16
+    },
+    {
+      "fire": [
+        2,
+        9
+      ],
+      "planner_actions": 22
+    },
+    {
+      "fire": [
+        3,
+        0
+      ],
+      "planner_actions": 9
+    },
+    {
+      "fire": [
+        3,
+        1
+      ],
+      "planner_actions": 8
+    },
+    {
+      "fire": [
+        3,
+        2
+      ],
+      "planner_actions": 9
+    },
+    {
+      "fire": [
+        3,
+        3
+      ],
+      "planner_actions": 11
+    },
+    {
+      "fire": [
+        3,
+        5
+      ],
+      "planner_actions": 15
+    },
+    {
+      "fire": [
+        3,
+        6
+      ],
+      "planner_actions": 16
+    },
+    {
+      "fire": [
+        3,
+        7
+      ],
+      "planner_actions": 17
+    },
+    {
+      "fire": [
+        3,
+        8
+      ],
+      "planner_actions": 19
+    },
+    {
+      "fire": [
+        3,
+        9
+      ],
+      "planner_actions": 21
+    },
+    {
+      "fire": [
+        4,
+        1
+      ],
+      "planner_actions": 7
+    },
+    {
+      "fire": [
+        4,
+        7
+      ],
+      "planner_actions": 16
+    },
+    {
+      "fire": [
+        5,
+        0
+      ],
+      "planner_actions": 5
+    },
+    {
+      "fire": [
+        5,
+        1
+      ],
+      "planner_actions": 6
+    },
+    {
+      "fire": [
+        5,
+        2
+      ],
+      "planner_actions": 7
+    },
+    {
+      "fire": [
+        5,
+        3
+      ],
+      "planner_actions": 8
+    },
+    {
+      "fire": [
+        5,
+        5
+      ],
+      "planner_actions": 12
+    },
+    {
+      "fire": [
+        5,
+        6
+      ],
+      "planner_actions": 13
+    },
+    {
+      "fire": [
+        5,
+        7
+      ],
+      "planner_actions": 14
+    },
+    {
+      "fire": [
+        5,
+        8
+      ],
+      "planner_actions": 16
+    },
+    {
+      "fire": [
+        5,
+        9
+      ],
+      "planner_actions": 17
+    },
+    {
+      "fire": [
+        6,
+        0
+      ],
+      "planner_actions": 4
+    },
+    {
+      "fire": [
+        6,
+        1
+      ],
+      "planner_actions": 5
+    },
+    {
+      "fire": [
+        6,
+        3
+      ],
+      "planner_actions": 7
+    },
+    {
+      "fire": [
+        6,
+        5
+      ],
+      "planner_actions": 10
+    },
+    {
+      "fire": [
+        6,
+        6
+      ],
+      "planner_actions": 11
+    },
+    {
+      "fire": [
+        6,
+        7
+      ],
+      "planner_actions": 13
+    },
+    {
+      "fire": [
+        6,
+        8
+      ],
+      "planner_actions": 15
+    },
+    {
+      "fire": [
+        6,
+        9
+      ],
+      "planner_actions": 16
+    },
+    {
+      "fire": [
+        7,
+        0
+      ],
+      "planner_actions": 3
+    },
+    {
+      "fire": [
+        7,
+        1
+      ],
+      "planner_actions": 4
+    },
+    {
+      "fire": [
+        7,
+        2
+      ],
+      "planner_actions": 5
+    },
+    {
+      "fire": [
+        7,
+        3
+      ],
+      "planner_actions": 6
+    },
+    {
+      "fire": [
+        7,
+        4
+      ],
+      "planner_actions": 7
+    },
+    {
+      "fire": [
+        7,
+        5
+      ],
+      "planner_actions": 9
+    },
+    {
+      "fire": [
+        7,
+        6
+      ],
+      "planner_actions": 10
+    },
+    {
+      "fire": [
+        7,
+        8
+      ],
+      "planner_actions": 16
+    },
+    {
+      "fire": [
+        7,
+        9
+      ],
+      "planner_actions": 17
+    },
+    {
+      "fire": [
+        8,
+        0
+      ],
+      "planner_actions": 1
+    },
+    {
+      "fire": [
+        8,
+        1
+      ],
+      "planner_actions": 2
+    },
+    {
+      "fire": [
+        8,
+        2
+      ],
+      "planner_actions": 3
+    },
+    {
+      "fire": [
+        8,
+        3
+      ],
+      "planner_actions": 4
+    },
+    {
+      "fire": [
+        8,
+        5
+      ],
+      "planner_actions": 10
+    },
+    {
+      "fire": [
+        8,
+        7
+      ],
+      "planner_actions": 16
+    },
+    {
+      "fire": [
+        8,
+        8
+      ],
+      "planner_actions": 17
+    },
+    {
+      "fire": [
+        8,
+        9
+      ],
+      "planner_actions": 18
+    },
+    {
+      "fire": [
+        9,
+        1
+      ],
+      "planner_actions": 1
+    },
+    {
+      "fire": [
+        9,
+        2
+      ],
+      "planner_actions": 2
+    },
+    {
+      "fire": [
+        9,
+        3
+      ],
+      "planner_actions": 3
+    },
+    {
+      "fire": [
+        9,
+        5
+      ],
+      "planner_actions": 12
+    },
+    {
+      "fire": [
+        9,
+        6
+      ],
+      "planner_actions": 13
+    },
+    {
+      "fire": [
+        9,
+        7
+      ],
+      "planner_actions": 15
+    },
+    {
+      "fire": [
+        9,
+        8
+      ],
+      "planner_actions": 16
+    },
+    {
+      "fire": [
+        9,
+        9
+      ],
+      "planner_actions": 17
+    }
+  ],
+  "sb3_check_passed": true,
+  "movement_safety_timeout_checks_passed": true,
+  "training_performed": false,
+  "scope": "One static fire per episode; no spread, smoke or physical fire dynamics.",
+  "code_sha256": "6857ee877fa8968ee1f5d311b1fba8ba392c8762c9f2cda75d3d55f2950273b1"
+}

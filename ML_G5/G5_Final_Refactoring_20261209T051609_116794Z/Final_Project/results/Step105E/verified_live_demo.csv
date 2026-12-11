@@ -1,0 +1,7 @@
+controller,seed,mode,dimensions,steps,success,timeout,finished,return,fires_remaining,fires_extinguished,total_ignited,blocked_moves,stop_actions,fan_collapsed,action_counts,model_group,immediate_reversals,two_cell_loops,four_step_loops,movement_loops,repeated_blockages
+DQN | Enhanced 25D,1300001,Advanced,25,32,True,False,True,0.9187401288040269,0,4,4,0,0,True,"{'Forward': 5, 'Turn left': 3, 'Turn right': 3, 'Stop': 0, 'Extinguish': 4, 'Backward': 17}",Frozen Baseline,4,0,3,3,0
+DQN | Reward 25D,1300001,Advanced,25,38,True,False,True,0.8348116806705964,0,5,5,0,0,True,"{'Forward': 4, 'Turn left': 5, 'Turn right': 3, 'Stop': 0, 'Extinguish': 9, 'Backward': 17}",Behaviour-aware Reward,0,0,0,0,0
+QR-DQN | Enhanced 25D,1300001,Advanced,25,80,True,False,True,0.512741761614976,0,12,12,0,0,True,"{'Forward': 31, 'Turn left': 9, 'Turn right': 0, 'Stop': 0, 'Extinguish': 12, 'Backward': 28}",Frozen Baseline,16,6,2,8,0
+QR-DQN | Reward 25D,1300001,Advanced,25,20,True,False,True,0.9999399703193719,0,1,1,0,0,True,"{'Forward': 8, 'Turn left': 2, 'Turn right': 2, 'Stop': 0, 'Extinguish': 1, 'Backward': 7}",Behaviour-aware Reward,0,0,0,0,0
+PPO | Enhanced 25D,1300001,Advanced,25,20,True,False,True,0.999939970319372,0,1,1,0,0,True,"{'Forward': 13, 'Turn left': 2, 'Turn right': 4, 'Stop': 0, 'Extinguish': 1, 'Backward': 0}",Frozen Baseline,0,0,0,0,0
+PPO | Reward 25D,1300001,Advanced,25,28,True,False,True,0.9394482798934107,0,4,4,4,0,True,"{'Forward': 20, 'Turn left': 1, 'Turn right': 3, 'Stop': 0, 'Extinguish': 4, 'Backward': 0}",Behaviour-aware Reward,0,0,0,0,3

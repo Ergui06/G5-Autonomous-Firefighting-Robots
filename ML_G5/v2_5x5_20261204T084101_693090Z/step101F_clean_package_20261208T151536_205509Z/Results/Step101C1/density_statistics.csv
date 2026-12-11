@@ -1,0 +1,15 @@
+Controller,Condition,Normal rooms,Stress rooms,Normal success (%),Stress success (%),Change (pp),Fisher exact p,Holm adjusted p,Significant at 0.05
+DQN | Trained 7D,Low density 8%,100,100,63.0,71.0,7.9999999999999964,0.2924746155628533,1.0,False
+DQN | Enhanced 25D,Low density 8%,100,100,100.0,100.0,0.0,1.0,1.0,False
+QR-DQN | Trained 7D,Low density 8%,100,100,65.0,73.0,7.9999999999999964,0.28447907314350357,1.0,False
+QR-DQN | Enhanced 25D,Low density 8%,100,100,96.0,93.0,-2.9999999999999916,0.5371378752365883,1.0,False
+PPO | Trained 7D,Low density 8%,100,100,97.0,96.0,-1.0000000000000009,1.0,1.0,False
+PPO | Enhanced 25D,Low density 8%,100,100,97.0,100.0,3.0000000000000027,0.24623115577889448,1.0,False
+Guard-only (corrected),Low density 8%,100,100,100.0,100.0,0.0,1.0,1.0,False
+DQN | Trained 7D,High density 18%,100,100,63.0,44.0,-19.0,0.010531932637527764,0.13320605180059275,False
+DQN | Enhanced 25D,High density 18%,100,100,100.0,95.0,-5.000000000000004,0.059383210468586585,0.6532153151544524,False
+QR-DQN | Trained 7D,High density 18%,100,100,65.0,46.0,-19.0,0.010246619369276365,0.13320605180059275,False
+QR-DQN | Enhanced 25D,High density 18%,100,100,96.0,93.0,-2.9999999999999916,0.5371378752365883,1.0,False
+PPO | Trained 7D,High density 18%,100,100,97.0,86.0,-10.999999999999998,0.0093294271889986,0.1306119806459804,False
+PPO | Enhanced 25D,High density 18%,100,100,97.0,92.0,-4.999999999999993,0.21340990107170205,1.0,False
+Guard-only (corrected),High density 18%,100,100,100.0,100.0,0.0,1.0,1.0,False

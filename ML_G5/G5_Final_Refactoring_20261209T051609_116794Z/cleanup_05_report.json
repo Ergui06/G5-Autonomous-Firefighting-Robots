@@ -1,0 +1,19 @@
+{
+  "clean_notebook": "/content/drive/MyDrive/ML_G5/G5_Final_Refactoring_20261209T051609_116794Z/Final_Project/notebooks/G5_Final_ML_Clean.ipynb",
+  "notebook_sha256": "8ae26967d9802cc42005cd7fe58a5e73f3b283979572cc0257e6257a632a6357",
+  "original_cells": 147,
+  "clean_cells": 16,
+  "clean_code_cells": 8,
+  "clean_markdown_cells": 8,
+  "clean_code_lines": 547,
+  "independent_notebook_test": true,
+  "historical_demo_checks": 6,
+  "original_integrity_checks": 271,
+  "runtime_integrity_checks": 6,
+  "original_research_backup_preserved": true,
+  "original_models_modified": false,
+  "original_results_modified": false,
+  "training_performed": false,
+  "actual_colab_restart_test": false,
+  "browser_visual_test": false
+}

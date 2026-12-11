@@ -1,0 +1,3 @@
+Model,Success (%),Timeout rooms,Mean actions (all),Mean actions (success),Mean blocked moves,Mean ineffective extinguish,Rooms with reversal,Failed rooms with cycle,Cycle percentage of failures
+Fire + Time 14D,84.0,8,135.6,47.142857142857146,22.86,2.92,10,8,100.0
+Memory 25D,100.0,0,24.28,24.28,1.24,0.3,3,0,

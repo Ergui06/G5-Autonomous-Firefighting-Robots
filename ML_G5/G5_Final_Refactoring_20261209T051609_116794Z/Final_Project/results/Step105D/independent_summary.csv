@@ -1,0 +1,10 @@
+Algorithm,Group,Rooms,Success,Success_Rate,Mean_Actions,Mean_Reversals,Mean_Two_Loops,Mean_Four_Loops,Mean_Total_Loops,Mean_Repeated_Blocks,Mean_Blocked,Mean_Stop_Actions,Mean_Ignited,Mean_Return
+DQN,Frozen Baseline,100,94,94.0,72.23,4.48,4.06,0.01,4.07,21.25,22.39,6.87,4.17,0.5580013342443677
+DQN,Fine-tuning Control,100,96,96.0,57.23,5.79,5.07,0.54,5.61,5.6,6.53,6.21,3.95,0.7798555405209711
+DQN,Behaviour-aware Reward,100,98,98.0,40.12,1.61,1.4,0.0,1.4,5.82,6.05,0.03,3.54,0.9667811122210488
+QR-DQN,Frozen Baseline,100,93,93.0,70.02,20.39,12.62,10.66,23.28,10.51,10.99,0.35,4.04,0.624335600795037
+QR-DQN,Fine-tuning Control,100,93,93.0,67.42,1.67,0.15,0.03,0.18,5.79,6.09,4.54,3.78,0.613632855888915
+QR-DQN,Behaviour-aware Reward,100,93,93.0,71.41,0.08,0.0,0.0,0.0,3.02,3.96,0.5,4.04,0.3275702268133033
+PPO,Frozen Baseline,100,88,88.0,91.65,0.0,0.0,0.0,0.0,54.73,55.0,0.0,3.55,0.3501809010443944
+PPO,Fine-tuning Control,100,90,90.0,84.78,0.0,0.0,0.0,0.0,50.71,53.03,0.0,3.7,0.42470575132740845
+PPO,Behaviour-aware Reward,100,95,95.0,55.34,0.01,0.0,0.0,0.0,20.11,21.16,0.0,3.26,0.7851132262916863

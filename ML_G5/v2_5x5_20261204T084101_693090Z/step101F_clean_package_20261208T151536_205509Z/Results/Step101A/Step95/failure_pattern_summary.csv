@@ -1,0 +1,5 @@
+Controller,Timeout cases,Repeated ineffective extinguish,Repeated blocked movement,Repeated rotation,Repeated stop,Stationary final 100 actions,Exact short state-action cycle
+PPO,4,1,1,0,1,3,4
+DQN,48,5,0,6,21,32,48
+QR-DQN,50,24,0,13,3,40,50
+Guard-only,0,0,0,0,0,0,0

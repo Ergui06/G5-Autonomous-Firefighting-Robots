@@ -1,0 +1,17 @@
+Group,Phase,Training steps,Success count,Validation success (%),Mean return,Mean actions,Recorded epsilon,Experiment
+LR_0.00003,initial_transfer,0,30,60.0,-1.8399731130804087,248.26,,Control - Timeout bootstrap
+LR_0.00003,checkpoint,10000,16,32.0,-3.7025138503836676,412.7,0.05,Control - Timeout bootstrap
+LR_0.00003,checkpoint,20000,35,70.0,-1.3590859410782457,190.7,0.05,Control - Timeout bootstrap
+LR_0.00003,checkpoint,30000,28,56.0,-2.435889755277361,273.1,0.05,Control - Timeout bootstrap
+LR_0.00003,checkpoint,40000,36,72.0,-0.8532893342127926,181.5,0.05,Control - Timeout bootstrap
+LR_0.00003,checkpoint,50000,27,54.0,-2.9224675197820016,284.38,0.05,Control - Timeout bootstrap
+LR_0.00003,checkpoint,60000,35,70.0,-1.624916879520968,193.64,0.05,Control - Timeout bootstrap
+LR_0.00003,final,60000,34,68.0,-1.7645331634846146,205.08,0.05,Control - Timeout bootstrap
+Timeout_Terminal,initial_transfer,0,30,60.0,-1.8399731130804087,248.26,,Candidate - Terminal timeout
+Timeout_Terminal,checkpoint,10000,21,42.0,-3.2851262152120615,353.96,0.05,Candidate - Terminal timeout
+Timeout_Terminal,checkpoint,20000,19,38.0,-4.902971257760148,375.84,0.05,Candidate - Terminal timeout
+Timeout_Terminal,checkpoint,30000,31,62.0,-2.670762607482745,238.72,0.05,Candidate - Terminal timeout
+Timeout_Terminal,checkpoint,40000,27,54.0,-3.2449079728473964,285.6,0.05,Candidate - Terminal timeout
+Timeout_Terminal,checkpoint,50000,36,72.0,-0.9455419102188745,181.78,0.05,Candidate - Terminal timeout
+Timeout_Terminal,checkpoint,60000,31,62.0,-2.131415580432206,240.16,0.05,Candidate - Terminal timeout
+Timeout_Terminal,final,60000,33,66.0,-1.7381261883529595,216.78,0.05,Candidate - Terminal timeout

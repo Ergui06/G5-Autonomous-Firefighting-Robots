@@ -1,0 +1,54 @@
+[
+  {
+    "step": "97D",
+    "replacements": [
+      {
+        "old": "print(\"\\nControl best validation: 72%\")",
+        "new": "print(f\"Control best validation: {control97D['selected']['Validation success (%)']:.1f}%\")"
+      },
+      {
+        "old": "print(\"Control final validation: 68%\")",
+        "new": "print(f\"Control final validation: {control97D['final']['Validation success (%)']:.1f}%\")"
+      }
+    ]
+  },
+  {
+    "step": "98A",
+    "replacements": [
+      {
+        "old": "print(\"Control best validation: 72%\")",
+        "new": "print(f\"Control best validation: {control98A['selected']['Validation success (%)']:.1f}%\")"
+      },
+      {
+        "old": "print(\"Control final validation: 68%\")",
+        "new": "print(f\"Control final validation: {control98A['final']['Validation success (%)']:.1f}%\")"
+      }
+    ]
+  },
+  {
+    "step": "98B",
+    "replacements": [
+      {
+        "old": "print(\"Control best validation: 72%\")",
+        "new": "print(f\"Control best validation: {control98B['selected']['Validation success (%)']:.1f}%\")"
+      },
+      {
+        "old": "print(\"Control final validation: 68%\")",
+        "new": "print(f\"Control final validation: {control98B['final']['Validation success (%)']:.1f}%\")"
+      }
+    ]
+  },
+  {
+    "step": "98C",
+    "replacements": [
+      {
+        "old": "print(\"Control best validation: 84%\")",
+        "new": "print(f\"Control best validation: {control98C['selected']['Validation success (%)']:.1f}%\")"
+      },
+      {
+        "old": "print(\"Control final validation: 70%\")",
+        "new": "print(f\"Control final validation: {control98C['final']['Validation success (%)']:.1f}%\")"
+      }
+    ]
+  }
+]

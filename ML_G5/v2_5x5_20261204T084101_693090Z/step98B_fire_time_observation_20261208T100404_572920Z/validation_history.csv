@@ -1,0 +1,17 @@
+Group,Phase,Training steps,Success count,Validation success (%),Mean return,Mean actions,Recorded epsilon,Experiment,Mean blocked moves,Mean ineffective extinguish
+LR_0.00003,initial_transfer,0,30,60.0,-1.8399731130804087,248.26,,Control - Original 7D,,
+LR_0.00003,checkpoint,10000,16,32.0,-3.7025138503836676,412.7,0.05,Control - Original 7D,,
+LR_0.00003,checkpoint,20000,35,70.0,-1.3590859410782457,190.7,0.05,Control - Original 7D,,
+LR_0.00003,checkpoint,30000,28,56.0,-2.435889755277361,273.1,0.05,Control - Original 7D,,
+LR_0.00003,checkpoint,40000,36,72.0,-0.8532893342127926,181.5,0.05,Control - Original 7D,,
+LR_0.00003,checkpoint,50000,27,54.0,-2.9224675197820016,284.38,0.05,Control - Original 7D,,
+LR_0.00003,checkpoint,60000,35,70.0,-1.624916879520968,193.64,0.05,Control - Original 7D,,
+LR_0.00003,final,60000,34,68.0,-1.7645331634846146,205.08,0.05,Control - Original 7D,,
+Fire_Time_14D,initial_transfer,0,30,60.0,-1.8399731130804087,248.26,,Candidate - Fire + Time 14D,0.0,22.92
+Fire_Time_14D,checkpoint,10000,18,36.0,-3.338975343766839,393.14,0.05,Candidate - Fire + Time 14D,22.82,0.0
+Fire_Time_14D,checkpoint,20000,23,46.0,-3.682749120797067,333.52,0.05,Candidate - Fire + Time 14D,3.1,108.52
+Fire_Time_14D,checkpoint,30000,32,64.0,-1.4314657976744227,228.52,0.05,Candidate - Fire + Time 14D,3.6,0.82
+Fire_Time_14D,checkpoint,40000,35,70.0,-1.060857334475389,198.86,0.05,Candidate - Fire + Time 14D,0.86,6.64
+Fire_Time_14D,checkpoint,50000,42,84.0,-0.217961335953878,135.6,0.05,Candidate - Fire + Time 14D,22.86,2.92
+Fire_Time_14D,checkpoint,60000,37,74.0,-1.1558202195925593,189.56,0.05,Candidate - Fire + Time 14D,11.12,32.28
+Fire_Time_14D,final,60000,35,70.0,-1.225787242298367,200.12,0.05,Candidate - Fire + Time 14D,2.38,23.88

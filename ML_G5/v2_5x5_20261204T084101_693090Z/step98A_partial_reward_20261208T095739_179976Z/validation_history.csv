@@ -1,0 +1,17 @@
+Group,Phase,Training steps,Success count,Validation success (%),Mean return,Mean actions,Recorded epsilon,Experiment
+LR_0.00003,initial_transfer,0,30,60.0,-1.8399731130804087,248.26,,Control - Original reward
+LR_0.00003,checkpoint,10000,16,32.0,-3.7025138503836676,412.7,0.05,Control - Original reward
+LR_0.00003,checkpoint,20000,35,70.0,-1.3590859410782457,190.7,0.05,Control - Original reward
+LR_0.00003,checkpoint,30000,28,56.0,-2.435889755277361,273.1,0.05,Control - Original reward
+LR_0.00003,checkpoint,40000,36,72.0,-0.8532893342127926,181.5,0.05,Control - Original reward
+LR_0.00003,checkpoint,50000,27,54.0,-2.9224675197820016,284.38,0.05,Control - Original reward
+LR_0.00003,checkpoint,60000,35,70.0,-1.624916879520968,193.64,0.05,Control - Original reward
+LR_0.00003,final,60000,34,68.0,-1.7645331634846146,205.08,0.05,Control - Original reward
+Partial_Reward_0.2,initial_transfer,0,30,60.0,-1.8399731130804087,248.26,,Candidate - Partial reward
+Partial_Reward_0.2,checkpoint,10000,23,46.0,-3.5872387875927894,330.8,0.05,Candidate - Partial reward
+Partial_Reward_0.2,checkpoint,20000,16,32.0,-5.3074924069658,412.1,0.05,Candidate - Partial reward
+Partial_Reward_0.2,checkpoint,30000,14,28.0,-5.922212811869676,434.44,0.05,Candidate - Partial reward
+Partial_Reward_0.2,checkpoint,40000,22,44.0,-3.657921121998478,342.46,0.05,Candidate - Partial reward
+Partial_Reward_0.2,checkpoint,50000,30,60.0,-1.724763519782948,251.3,0.05,Candidate - Partial reward
+Partial_Reward_0.2,checkpoint,60000,26,52.0,-2.9265074438087684,296.14,0.05,Candidate - Partial reward
+Partial_Reward_0.2,final,60000,25,50.0,-3.300137430880255,307.84,0.05,Candidate - Partial reward

@@ -1,0 +1,1509 @@
+
+<style>
+
+/* Main research table */
+.fire-dashboard table.research-table {
+    background: #18232d !important;
+    color: #e4edf5 !important;
+    border-collapse: collapse !important;
+    width: 100% !important;
+}
+
+/* Column headings */
+.fire-dashboard table.research-table thead tr,
+.fire-dashboard table.research-table thead th {
+    background: #293c4d !important;
+    color: #dce8f3 !important;
+    border-bottom: 2px solid #526779 !important;
+    padding: 12px !important;
+    font-weight: 600 !important;
+}
+
+/* All table cells */
+.fire-dashboard table.research-table tbody td,
+.fire-dashboard table.research-table tbody th {
+    color: #e4edf5 !important;
+    background: transparent !important;
+    border-bottom: 1px solid #344654 !important;
+    padding: 10px 12px !important;
+}
+
+/* Dark alternating rows */
+.fire-dashboard table.research-table tbody tr:nth-child(odd),
+.fire-dashboard table.research-table tbody tr:nth-child(odd) td {
+    background: #19252f !important;
+}
+
+.fire-dashboard table.research-table tbody tr:nth-child(even),
+.fire-dashboard table.research-table tbody tr:nth-child(even) td {
+    background: #21303c !important;
+}
+
+/* Hover effect */
+.fire-dashboard table.research-table tbody tr:hover,
+.fire-dashboard table.research-table tbody tr:hover td {
+    background: #344a5b !important;
+    color: #ffffff !important;
+}
+
+/* Numerical results */
+.fire-dashboard table.research-table td:not(:first-child) {
+    font-variant-numeric: tabular-nums;
+}
+
+/* Research section containers */
+.fire-dashboard details {
+    background: #151f28 !important;
+    color: #e4edf5 !important;
+    border: 1px solid #344654 !important;
+    border-radius: 7px !important;
+    padding: 10px !important;
+    margin-top: 12px !important;
+}
+
+.fire-dashboard details summary {
+    background: #263746 !important;
+    color: #e4edf5 !important;
+}
+
+.fire-dashboard details p {
+    color: #b8c9d7 !important;
+}
+
+.fire-dashboard .table-scroll {
+    background: #18232d !important;
+    border-radius: 5px;
+    overflow-x: auto;
+    margin-top: 10px;
+}
+
+</style>
+
+
+<div id="g5final_c0f78bfb52ff4f379c0a70a450827446" class="fire-dashboard">
+
+<style>
+
+.fire-dashboard {
+    background: #101820;
+    color: #e4edf5;
+    padding: 16px;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.fire-dashboard h2 {
+    color: #ff9b52;
+    margin: 0 0 6px;
+    letter-spacing: 1.5px;
+}
+
+.fire-dashboard h3 {
+    margin: 18px 0 10px;
+    color: #e1eaf3;
+}
+
+.fire-dashboard .subtitle {
+    color: #9aafbf;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.fire-dashboard .controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 9px;
+    padding: 11px;
+    background: #1c2934;
+    border-radius: 6px;
+    margin-bottom: 9px;
+}
+
+.fire-dashboard button,
+.fire-dashboard select,
+.fire-dashboard input {
+    background: #293a49;
+    color: #e4edf5;
+    border: 1px solid #536575;
+    border-radius: 5px;
+    padding: 8px;
+    font-size: 12px;
+}
+
+.fire-dashboard button {
+    cursor: pointer;
+}
+
+.fire-dashboard button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+}
+
+.fire-dashboard .primary {
+    background: #c76c30;
+    border-color: #ee9b61;
+}
+
+.fire-dashboard .status {
+    padding: 10px;
+    color: #8de2bd;
+    background: #142b28;
+    margin: 10px 0;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+    border-radius: 5px;
+}
+
+.fire-dashboard .comparison {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit,minmax(260px,1fr));
+    gap: 9px;
+}
+
+.fire-dashboard .panel {
+    background: #1c2934;
+    border: 1px solid #3a4c59;
+    border-radius: 7px;
+    padding: 10px;
+}
+
+.fire-dashboard canvas {
+    width: 100%;
+    height: auto;
+    background: #34434f;
+    border-radius: 4px;
+}
+
+.fire-dashboard .panel-title {
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 7px;
+}
+
+.fire-dashboard .panel-result {
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 7px;
+}
+
+.fire-dashboard .research-table {
+    border-collapse: collapse;
+    width: 100%;
+    font-size: 12px;
+    color: #e4edf5;
+}
+
+.fire-dashboard .research-table th,
+.fire-dashboard .research-table td {
+    border-bottom: 1px solid #3a4c59;
+    padding: 8px;
+    text-align: left;
+}
+
+.fire-dashboard .table-scroll {
+    overflow-x: auto;
+}
+
+.fire-dashboard summary {
+    cursor: pointer;
+    padding: 10px;
+    background: #263746;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+</style>
+
+<h2>FIRE RESPONSE G5</h2>
+
+<div class="subtitle">
+    AUTONOMOUS INDOOR EMERGENCY OPERATIONS
+    | LIVE RL SIMULATION
+</div>
+
+<div class="controls">
+
+    <label>Environment</label>
+
+    <select data-id="mode">
+        <option>Standard</option>
+        <option selected>Advanced</option>
+    </select>
+
+    <label>Model configuration</label>
+
+    <select data-id="version">
+
+        <option>Original</option>
+
+        <option>Trained 7D</option>
+
+        
+<option>Enhanced 25D</option>
+
+<optgroup label="Advanced Reward Research">
+
+    <option selected>
+        Advanced Qualified 25D
+    </option>
+
+    <option>
+        Advanced Reward Candidates
+    </option>
+
+    <option>
+        Advanced Fine-tuning Controls
+    </option>
+
+    <option>
+        Advanced Before vs Reward
+    </option>
+
+</optgroup>
+
+
+        <option>Original vs Enhanced</option>
+
+        <option>Trained vs Enhanced</option>
+
+    </select>
+
+    <label>Room seed</label>
+
+    <input data-id="seed"
+           type="number"
+           min="0"
+           max="2147483647"
+           value="1300001"
+           style="width:115px;">
+
+    <button data-id="random">
+        Random Room
+    </button>
+
+    <button data-id="load">
+        Load / Reset
+    </button>
+
+</div>
+
+<div class="controls">
+
+    <button data-id="run" class="primary">
+        Start Mission
+    </button>
+
+    <button data-id="pause">Pause</button>
+
+    <button data-id="step">Step +1</button>
+
+    <label>Speed</label>
+
+    <select data-id="speed">
+        <option value="1">1 action/sec</option>
+        <option value="2" selected>2 actions/sec</option>
+        <option value="4">4 actions/sec</option>
+        <option value="8">8 actions/sec</option>
+    </select>
+
+    <button data-id="save">
+        Save Completed Replay
+    </button>
+
+</div>
+
+<div class="status" data-id="status">
+    Initializing simulation...
+</div>
+
+<iframe data-id="viewer"
+        style="width:100%;height:1030px;border:0;border-radius:8px;"
+        allowfullscreen>
+</iframe>
+
+<h3>Synchronized Controller Comparison</h3>
+
+<div class="subtitle">
+
+    Independent robots · Identical initial room ·
+    One action per controller per simulation tick.
+    Completed missions remain frozen.
+
+</div>
+
+<div class="comparison"
+     data-id="comparison">
+</div>
+
+<div class="subtitle" style="margin-top:12px;">
+
+    <span style="color:#ff8a36;">●</span> Robot &nbsp;
+    <span style="color:#ff4b26;">■</span> Active fire &nbsp;
+    <span style="color:#7891a6;">■</span> Furniture &nbsp;
+    <span style="color:#e7bf56;">■</span> Fallen object &nbsp;
+    <span style="color:#38e5b0;">━</span> Robot trail
+
+</div>
+
+<details>
+
+    <summary>
+        Research Analytics — Standard Mode
+    </summary>
+
+    <p>
+        Official Step101B evaluation:
+        300 held-out rooms per controller.
+    </p>
+
+    <div class="table-scroll">
+        <table class="dataframe research-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>controller</th>
+      <th>Rooms</th>
+      <th>Success</th>
+      <th>Success (%)</th>
+      <th>Mean_Actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>DQN | Enhanced 25D</td>
+      <td>300</td>
+      <td>298</td>
+      <td>99.33</td>
+      <td>29.98</td>
+    </tr>
+    <tr>
+      <td>DQN | Fire-Time 14D</td>
+      <td>300</td>
+      <td>240</td>
+      <td>80.00</td>
+      <td>161.86</td>
+    </tr>
+    <tr>
+      <td>DQN | Original</td>
+      <td>300</td>
+      <td>157</td>
+      <td>52.33</td>
+      <td>296.29</td>
+    </tr>
+    <tr>
+      <td>DQN | Trained 7D</td>
+      <td>300</td>
+      <td>194</td>
+      <td>64.67</td>
+      <td>224.41</td>
+    </tr>
+    <tr>
+      <td>Guard-only (corrected)</td>
+      <td>300</td>
+      <td>300</td>
+      <td>100.00</td>
+      <td>23.70</td>
+    </tr>
+    <tr>
+      <td>PPO | Enhanced 25D</td>
+      <td>300</td>
+      <td>294</td>
+      <td>98.00</td>
+      <td>34.49</td>
+    </tr>
+    <tr>
+      <td>PPO | Original</td>
+      <td>300</td>
+      <td>291</td>
+      <td>97.00</td>
+      <td>38.74</td>
+    </tr>
+    <tr>
+      <td>PPO | Trained 7D</td>
+      <td>300</td>
+      <td>286</td>
+      <td>95.33</td>
+      <td>48.00</td>
+    </tr>
+    <tr>
+      <td>QR-DQN | Enhanced 25D</td>
+      <td>300</td>
+      <td>293</td>
+      <td>97.67</td>
+      <td>37.72</td>
+    </tr>
+    <tr>
+      <td>QR-DQN | Original</td>
+      <td>300</td>
+      <td>160</td>
+      <td>53.33</td>
+      <td>289.46</td>
+    </tr>
+    <tr>
+      <td>QR-DQN | Trained 7D</td>
+      <td>300</td>
+      <td>188</td>
+      <td>62.67</td>
+      <td>235.50</td>
+    </tr>
+  </tbody>
+</table>
+    </div>
+
+</details>
+
+<details>
+
+    <summary>
+        Advanced Emergency Evaluation
+    </summary>
+
+    <p>
+        Exploratory Step102C evaluation:
+        30 historical rooms per algorithm.
+        These are not a new independent test set.
+    </p>
+
+    <div class="table-scroll">
+        <table class="dataframe research-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Algorithm</th>
+      <th>Rooms</th>
+      <th>Standard success (%)</th>
+      <th>Advanced success (%)</th>
+      <th>Change (pp)</th>
+      <th>Both success</th>
+      <th>Standard only success</th>
+      <th>Advanced only success</th>
+      <th>Both failed</th>
+      <th>Standard mean actions</th>
+      <th>Advanced mean actions</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>DQN</td>
+      <td>30</td>
+      <td>100.00</td>
+      <td>93.33</td>
+      <td>-6.67</td>
+      <td>28</td>
+      <td>2</td>
+      <td>0</td>
+      <td>0</td>
+      <td>22.33</td>
+      <td>74.20</td>
+    </tr>
+    <tr>
+      <td>QR-DQN</td>
+      <td>30</td>
+      <td>100.00</td>
+      <td>96.67</td>
+      <td>-3.33</td>
+      <td>29</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0</td>
+      <td>21.20</td>
+      <td>48.50</td>
+    </tr>
+    <tr>
+      <td>PPO</td>
+      <td>30</td>
+      <td>86.67</td>
+      <td>90.00</td>
+      <td>3.33</td>
+      <td>25</td>
+      <td>1</td>
+      <td>2</td>
+      <td>2</td>
+      <td>95.73</td>
+      <td>82.53</td>
+    </tr>
+  </tbody>
+</table>
+    </div>
+
+</details>
+
+
+
+<details>
+
+    <summary>
+        Final Reward Optimization — Independent Evaluation
+    </summary>
+
+    <p>
+
+        Step105D: 100 held-out Advanced rooms
+        per model, nine models and 900 episodes.
+
+        Experimental reward candidates and
+        qualified models are shown separately.
+
+        All evaluations use the original reward.
+
+    </p>
+
+    <div class="table-scroll">
+
+        <table class="dataframe research-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Algorithm</th>
+      <th>Group</th>
+      <th>Rooms</th>
+      <th>Success_Rate</th>
+      <th>Mean_Actions</th>
+      <th>Mean_Reversals</th>
+      <th>Mean_Total_Loops</th>
+      <th>Mean_Repeated_Blocks</th>
+      <th>Mean_Return</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>DQN</td>
+      <td>Frozen Baseline</td>
+      <td>100</td>
+      <td>94.0</td>
+      <td>72.23</td>
+      <td>4.48</td>
+      <td>4.07</td>
+      <td>21.25</td>
+      <td>0.558</td>
+    </tr>
+    <tr>
+      <td>DQN</td>
+      <td>Fine-tuning Control</td>
+      <td>100</td>
+      <td>96.0</td>
+      <td>57.23</td>
+      <td>5.79</td>
+      <td>5.61</td>
+      <td>5.60</td>
+      <td>0.780</td>
+    </tr>
+    <tr>
+      <td>DQN</td>
+      <td>Behaviour-aware Reward</td>
+      <td>100</td>
+      <td>98.0</td>
+      <td>40.12</td>
+      <td>1.61</td>
+      <td>1.40</td>
+      <td>5.82</td>
+      <td>0.967</td>
+    </tr>
+    <tr>
+      <td>QR-DQN</td>
+      <td>Frozen Baseline</td>
+      <td>100</td>
+      <td>93.0</td>
+      <td>70.02</td>
+      <td>20.39</td>
+      <td>23.28</td>
+      <td>10.51</td>
+      <td>0.624</td>
+    </tr>
+    <tr>
+      <td>QR-DQN</td>
+      <td>Fine-tuning Control</td>
+      <td>100</td>
+      <td>93.0</td>
+      <td>67.42</td>
+      <td>1.67</td>
+      <td>0.18</td>
+      <td>5.79</td>
+      <td>0.614</td>
+    </tr>
+    <tr>
+      <td>QR-DQN</td>
+      <td>Behaviour-aware Reward</td>
+      <td>100</td>
+      <td>93.0</td>
+      <td>71.41</td>
+      <td>0.08</td>
+      <td>0.00</td>
+      <td>3.02</td>
+      <td>0.328</td>
+    </tr>
+    <tr>
+      <td>PPO</td>
+      <td>Frozen Baseline</td>
+      <td>100</td>
+      <td>88.0</td>
+      <td>91.65</td>
+      <td>0.00</td>
+      <td>0.00</td>
+      <td>54.73</td>
+      <td>0.350</td>
+    </tr>
+    <tr>
+      <td>PPO</td>
+      <td>Fine-tuning Control</td>
+      <td>100</td>
+      <td>90.0</td>
+      <td>84.78</td>
+      <td>0.00</td>
+      <td>0.00</td>
+      <td>50.71</td>
+      <td>0.425</td>
+    </tr>
+    <tr>
+      <td>PPO</td>
+      <td>Behaviour-aware Reward</td>
+      <td>100</td>
+      <td>95.0</td>
+      <td>55.34</td>
+      <td>0.01</td>
+      <td>0.00</td>
+      <td>20.11</td>
+      <td>0.785</td>
+    </tr>
+  </tbody>
+</table>
+
+    </div>
+
+    <p>
+
+        Model qualification follows the
+        acceptance criteria recorded before
+        final evaluation.
+
+        Improvements are conditional on these
+        trained checkpoints.
+
+    </p>
+
+    <div class="table-scroll">
+
+        <table class="dataframe research-table">
+  <thead>
+    <tr style="text-align: right;">
+      <th>Algorithm</th>
+      <th>Preselected_Candidate</th>
+      <th>Qualified</th>
+      <th>Recommended_Model</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>DQN</td>
+      <td>Fine-tuning Control</td>
+      <td>False</td>
+      <td>Frozen Baseline</td>
+    </tr>
+    <tr>
+      <td>QR-DQN</td>
+      <td>Behaviour-aware Reward</td>
+      <td>False</td>
+      <td>Frozen Baseline</td>
+    </tr>
+    <tr>
+      <td>PPO</td>
+      <td>Behaviour-aware Reward</td>
+      <td>True</td>
+      <td>Behaviour-aware Reward</td>
+    </tr>
+  </tbody>
+</table>
+
+    </div>
+
+    <p>
+
+        Reversal and loop counters are diagnostic
+        indicators, not proof that every
+        detected movement is unnecessary.
+
+    </p>
+
+</details>
+
+<p class="subtitle">
+
+    The live system uses frozen RL policies.
+    No training takes place here.
+    The Advanced Mode uses a simplified,
+    uncalibrated material-dependent fire model.
+
+</p>
+
+<script>
+
+(async function(){
+
+const root = document.getElementById("g5final_c0f78bfb52ff4f379c0a70a450827446");
+
+const $ = name =>
+    root.querySelector('[data-id="'+name+'"]');
+
+const CONFIG = {"callback": "g5.final_fire_response.1772dfc0226f42b5bbe89b93c7e4eacc", "template": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n<meta charset=\"UTF-8\">\n<meta name=\"viewport\"\n      content=\"width=device-width, initial-scale=1.0\">\n\n<title>FIRE RESPONSE G5<\/title>\n\n<style>\n* { box-sizing: border-box; }\n\nbody {\n    margin: 0;\n    background: #10161d;\n    color: #e7edf4;\n    font-family: Arial, sans-serif;\n}\n\nheader {\n    padding: 18px 20px;\n    border-bottom: 1px solid #34414d;\n    background: #151e27;\n}\n\nh1 {\n    font-size: 23px;\n    margin: 0;\n    letter-spacing: 2px;\n    color: #ff9a50;\n}\n\n.subtitle {\n    color: #a9b6c4;\n    font-size: 12px;\n    margin-top: 6px;\n}\n\n.toolbar {\n    display: flex;\n    align-items: center;\n    flex-wrap: wrap;\n    gap: 8px;\n    padding: 12px;\n    background: #19232d;\n}\n\nbutton, select {\n    font-size: 13px;\n    padding: 9px 12px;\n    color: #e7edf4;\n    border: 1px solid #465462;\n    border-radius: 5px;\n    background: #253340;\n}\n\nbutton { cursor: pointer; }\n\nbutton:hover { background: #394b5c; }\n\n.primary {\n    background: #d76a2d;\n    border-color: #ef945e;\n    color: white;\n}\n\n.layout {\n    display: grid;\n    grid-template-columns: minmax(0, 1fr) 235px;\n    gap: 12px;\n    padding: 12px;\n}\n\n#scene {\n    height: 540px;\n    position: relative;\n    background: #1a232d;\n    border: 1px solid #34414d;\n    border-radius: 8px;\n    overflow: hidden;\n}\n\n#scene canvas {\n    display: block;\n    width: 100%;\n    height: 100%;\n}\n\n.side {\n    display: flex;\n    flex-direction: column;\n    gap: 8px;\n}\n\n.metric {\n    background: #1b2732;\n    border: 1px solid #34414d;\n    border-radius: 6px;\n    padding: 10px 12px;\n}\n\n.metric-label {\n    font-size: 10px;\n    letter-spacing: 1px;\n    color: #9daebe;\n}\n\n.metric-value {\n    font-size: 22px;\n    margin-top: 5px;\n    font-weight: bold;\n}\n\n#status { font-size: 17px; color: #ffac70; }\n\n.timeline {\n    padding: 0 12px 12px;\n}\n\n#seek {\n    width: 100%;\n    accent-color: #ef8744;\n}\n\n#eventLog {\n    margin: 0 12px 12px;\n    background: #141e28;\n    border: 1px solid #34414d;\n    border-radius: 6px;\n    min-height: 110px;\n    padding: 12px;\n    font-family: monospace;\n    font-size: 12px;\n    line-height: 1.6;\n    white-space: pre-wrap;\n}\n\n.note {\n    padding: 10px 14px;\n    font-size: 11px;\n    color: #a9b6c4;\n}\n\n@media (max-width: 720px) {\n    .layout { grid-template-columns: 1fr; }\n    .side { display: grid; grid-template-columns: 1fr 1fr; }\n    #scene { height: 420px; }\n}\n\n#play, #step, #reset, #speed {\n    display: none !important;\n}\n<\/style>\n\n\n<!-- Fixed library versions -->\n<script src=\"https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js\"><\/script>\n\n<script src=\"https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js\"><\/script>\n\n<\/head>\n\n<body>\n\n<header>\n    <h1>FIRE RESPONSE G5<\/h1>\n    <div class=\"subtitle\">\n        AUTONOMOUS INDOOR EMERGENCY SIMULATOR\n        &nbsp; | &nbsp; __MODE_LABEL__\n        &nbsp; | &nbsp; LIVE PYTHON INFERENCE\n    <\/div>\n<\/header>\n\n<div class=\"toolbar\">\n\n    <label>Controller<\/label>\n\n    <select id=\"controller\">\n        <option value=\"DQN\">DQN<\/option>\n        <option value=\"QR-DQN\" selected>QR-DQN<\/option>\n        <option value=\"PPO\">PPO<\/option>\n    <\/select>\n\n    <button class=\"primary\" id=\"play\">Play<\/button>\n    <button id=\"step\">Step +1<\/button>\n    <button id=\"reset\">Reset<\/button>\n\n    <select id=\"speed\">\n        <option value=\"0.5\">0.5x<\/option>\n        <option value=\"1\" selected>1x<\/option>\n        <option value=\"2\">2x<\/option>\n        <option value=\"4\">4x<\/option>\n    <\/select>\n\n    <button id=\"orbit\">Perspective<\/button>\n    <button id=\"top\">Top View<\/button>\n\n    <label>\n        <input type=\"checkbox\" id=\"trail\" checked>\n        Robot trail\n    <\/label>\n\n<\/div>\n\n<div class=\"layout\">\n\n    <div id=\"scene\"><\/div>\n\n    <div class=\"side\">\n\n        <div class=\"metric\">\n            <div class=\"metric-label\">MISSION STATUS<\/div>\n            <div class=\"metric-value\" id=\"status\">READY<\/div>\n        <\/div>\n\n        <div class=\"metric\">\n            <div class=\"metric-label\">ACTIONS USED<\/div>\n            <div class=\"metric-value\" id=\"actions\">0 / 600<\/div>\n        <\/div>\n\n        <div class=\"metric\">\n            <div class=\"metric-label\">ACTIVE FIRES<\/div>\n            <div class=\"metric-value\" id=\"fires\">1<\/div>\n        <\/div>\n\n        <div class=\"metric\">\n            <div class=\"metric-label\">FIRES EXTINGUISHED<\/div>\n            <div class=\"metric-value\" id=\"out\">0<\/div>\n        <\/div>\n\n        <div class=\"metric\">\n            <div class=\"metric-label\">LAST ACTION<\/div>\n            <div class=\"metric-value\" id=\"action\">\u2014<\/div>\n        <\/div>\n\n        <div class=\"metric\">\n            <div class=\"metric-label\">TOTAL RETURN<\/div>\n            <div class=\"metric-value\" id=\"reward\">0.000<\/div>\n        <\/div>\n\n    <\/div>\n<\/div>\n\n<div class=\"timeline\">\n    <input type=\"range\" id=\"seek\"\n           min=\"0\" max=\"80\" value=\"0\">\n    <div id=\"frameLabel\">Frame 0<\/div>\n<\/div>\n\n<div id=\"eventLog\">Mission initialized.<\/div>\n\n<div class=\"note\">\n    Room seed: __ROOM_SEED__. Actions computed by frozen RL policies.\n    Fire and debris states are driven by the Python simulator.\n    Visual smoke, lighting and animation are illustrative.\n    Drag to rotate. Scroll to zoom.\n<\/div>\n\n<script>\n\nconst DATA = __MISSION_DATA__;\n\nconst $ = id => document.getElementById(id);\n\nfunction startScene() {\n\nif (!window.THREE || !THREE.OrbitControls) {\n    throw new Error(\n        \"Three.js could not load. Check browser internet access.\"\n    );\n}\n\n\nconst initial =\n    Object.values(DATA)[0].initial_state;\n\n\nconst ROWS = initial.rows;\nconst COLS = initial.cols;\n\nconst scene = new THREE.Scene();\n\nscene.background =\n    new THREE.Color(0x18232d)\n    .convertSRGBToLinear();\n\n\nconst container = $(\"scene\");\n\nconst renderer = new THREE.WebGLRenderer({\n    antialias: true\n});\n\nrenderer.setPixelRatio(\n    Math.min(window.devicePixelRatio || 1, 1.6)\n);\n\nrenderer.outputEncoding = THREE.sRGBEncoding;\n\nrenderer.toneMapping = THREE.NoToneMapping;\n\nrenderer.toneMappingExposure = 1.0;\n\nrenderer.shadowMap.enabled = true;\n\nrenderer.shadowMap.type =\n    THREE.PCFSoftShadowMap;\n\n\ncontainer.appendChild(renderer.domElement);\n\nconst camera = new THREE.PerspectiveCamera(\n    43, 1, 0.1, 150\n);\n\nconst controls = new THREE.OrbitControls(\n    camera, renderer.domElement\n);\n\ncontrols.enableDamping = true;\ncontrols.dampingFactor = 0.07;\ncontrols.minDistance = 5;\ncontrols.maxDistance = 70;\ncontrols.maxPolarAngle = Math.PI / 2.05;\n\nfunction fitCamera(direction) {\n\n    const target =\n        new THREE.Vector3(0, 0.5, 0);\n\n    const dir = direction.normalize();\n\n    const right = new THREE.Vector3()\n        .crossVectors(\n            new THREE.Vector3(0,1,0),\n            dir\n        ).normalize();\n\n    const up = new THREE.Vector3()\n        .crossVectors(dir,right)\n        .normalize();\n\n    const aspect =\n        container.clientWidth /\n        Math.max(1,container.clientHeight);\n\n    const tanV = Math.tan(\n        THREE.MathUtils.degToRad(\n            camera.fov / 2\n        )\n    );\n\n    const tanH = tanV * aspect;\n\n    let distance = 0;\n\n    for (const x of [-COLS/2, COLS/2]) {\n\n        for (const z of [-ROWS/2, ROWS/2]) {\n\n            for (const y of [0,3.3]) {\n\n                const p =\n                    new THREE.Vector3(x,y,z)\n                    .sub(target);\n\n                const depth = p.dot(dir);\n\n                distance = Math.max(\n\n                    distance,\n\n                    depth\n                    + Math.abs(p.dot(right))\n                    / tanH,\n\n                    depth\n                    + Math.abs(p.dot(up))\n                    / tanV\n                );\n            }\n        }\n    }\n\n    distance *= 1.24;\n\n    controls.maxDistance = Math.max(\n        100,distance*2\n    );\n\n    controls.target.copy(target);\n\n    camera.position.copy(target)\n        .addScaledVector(dir,distance);\n\n    camera.lookAt(target);\n\n    controls.update();\n}\n\nfunction perspective() {\n\n    fitCamera(\n        new THREE.Vector3(\n            0.28, 1.35, 1.20\n        )\n    );\n}\n\nperspective();\n\nscene.add(\n    new THREE.HemisphereLight(\n        0xc9ddf1, 0x69747b, 0.85\n    )\n);\n\nconst keyLight = new THREE.DirectionalLight(\n    0xfff0dd, 1.45\n);\n\nkeyLight.position.set(-8, 15, 12);\n\nkeyLight.castShadow = true;\n\nkeyLight.shadow.mapSize.set(\n    2048, 2048\n);\n\nkeyLight.shadow.camera.left = -22;\nkeyLight.shadow.camera.right = 22;\nkeyLight.shadow.camera.top = 18;\nkeyLight.shadow.camera.bottom = -18;\n\nkeyLight.shadow.camera.near = 0.5;\nkeyLight.shadow.camera.far = 65;\n\nkeyLight.shadow.bias = -0.0002;\nkeyLight.shadow.normalBias = 0.025;\n\nscene.add(keyLight);\n\nconst fillLight = new THREE.DirectionalLight(\n    0x9cc9ff, 0.35\n);\n\nfillLight.position.set(12, 6, -10);\nscene.add(fillLight);\n\nfunction resize() {\n    const w = container.clientWidth;\n    const h = container.clientHeight;\n    renderer.setSize(w, h);\n    camera.aspect = w / h;\n    camera.updateProjectionMatrix();\n}\n\nwindow.addEventListener(\"resize\", resize);\n\nif (window.ResizeObserver) {\n    new ResizeObserver(resize).observe(container);\n}\n\nresize();\n\nfunction world(cell, y=0) {\n    return new THREE.Vector3(\n        cell[1] - (COLS-1)/2,\n        y,\n        cell[0] - (ROWS-1)/2\n    );\n}\n\nfunction cellKey(cell) {\n    return cell.join(\",\");\n}\n\nconst M = {};\n\nfunction material(color) {\n\n    if (!M[color]) {\n\n        M[color] = new THREE.MeshStandardMaterial({\n            color: new THREE.Color(color)\n                .convertSRGBToLinear(),\n            roughness: 0.82,\n            metalness: 0.03\n        });\n    }\n\n    return M[color];\n}\n\nfunction box(parent, w,h,d,x,y,z,color) {\n\n    const mesh = new THREE.Mesh(\n        new THREE.BoxGeometry(w,h,d),\n        material(color)\n    );\n\n    mesh.position.set(x,y,z);\n\n    mesh.castShadow = h > 0.06;\n    mesh.receiveShadow = true;\n\n    parent.add(mesh);\n\n    return mesh;\n}\n\nfunction cylinder(\n    parent, r1,r2,h,x,y,z,color\n) {\n\n    const mesh = new THREE.Mesh(\n        new THREE.CylinderGeometry(r1,r2,h,20),\n        material(color)\n    );\n\n    mesh.position.set(x,y,z);\n\n    mesh.castShadow = true;\n    mesh.receiveShadow = true;\n\n    parent.add(mesh);\n\n    return mesh;\n}\n\n\n// ------------------------------------------------------------\n// Room floor, tiles and cutaway walls\n// ------------------------------------------------------------\n\nbox(\n    scene, COLS+0.15, 0.18, ROWS+0.15,\n    0,-0.12,0, 0x303b43\n);\n\nconst tileMaterial = new THREE.MeshStandardMaterial({\n    color: 0xffffff,\n    roughness: 0.96,\n    metalness: 0\n});\n\nconst tiles = new THREE.InstancedMesh(\n    new THREE.BoxGeometry(0.965,0.035,0.965),\n    tileMaterial,\n    ROWS * COLS\n);\n\nconst tileTransform = new THREE.Object3D();\n\nlet tileIndex = 0;\n\nfor (let r=0; r<ROWS; r++) {\n\n    for (let c=0; c<COLS; c++) {\n\n        tileTransform.position.copy(\n            world([r,c], -0.006)\n        );\n\n        tileTransform.updateMatrix();\n\n        tiles.setMatrixAt(\n            tileIndex, tileTransform.matrix\n        );\n\n        const floorColor = new THREE.Color(\n            (r+c)%2 === 0\n            ? 0x525f68\n            : 0x48555e\n        ).convertSRGBToLinear();\n\n        tiles.setColorAt(\n            tileIndex, floorColor\n        );\n\n        tileIndex++;\n    }\n}\n\n\ntiles.receiveShadow = true;\n\ntiles.instanceMatrix.needsUpdate = true;\n\nif (tiles.instanceColor) {\n    tiles.instanceColor.needsUpdate = true;\n}\n\nscene.add(tiles);\n\n\n// Low cutaway walls keep the interior visible.\n\nfor (let c=0; c<COLS; c++) {\n\n    for (const r of [0, ROWS-1]) {\n\n        if (\n            initial.entrance[0] === r &&\n            initial.entrance[1] === c\n        ) continue;\n\n        const p = world([r,c]);\n\n        box(\n            scene,1,0.35,0.12,\n            p.x,0.18,\n            p.z+(r===0?-0.5:0.5),\n            0x657986\n        );\n    }\n}\n\nfor (let r=0; r<ROWS; r++) {\n\n    for (const c of [0,COLS-1]) {\n\n        if (\n            initial.entrance[0] === r &&\n            initial.entrance[1] === c\n        ) continue;\n\n        const p = world([r,c]);\n\n        box(\n            scene,0.12,0.35,1,\n            p.x+(c===0?-0.5:0.5),\n            0.18,p.z,\n            0x657986\n        );\n    }\n}\n\nconst entrance = world(initial.entrance);\n\nbox(\n    scene,0.86,0.035,0.86,\n    entrance.x,0.025,entrance.z,\n    0x37a477\n);\n\n\n// ------------------------------------------------------------\n// Furniture models\n// All furniture stays within its occupied grid cell.\n// ------------------------------------------------------------\n\nconst furnitureHeight = new Map();\n\nfunction furniture(item) {\n\n    const g = new THREE.Group();\n\n    g.position.copy(world(item.cell));\n\n    let height = 0.65;\n\n    switch(item.type) {\n\n    case \"wooden_desk\":\n\n        box(g,.86,.09,.66,0,.55,0,0xc48d4e);\n\n        for (const x of [-.34,.34]) {\n            for (const z of [-.25,.25]) {\n                box(g,.065,.52,.065,x,.26,z,0x80532e);\n            }\n        }\n\n        // Monitor and stand\n        box(g,.34,.25,.045,0,.80,-.18,0x26333e);\n        box(g,.29,.19,.01,0,.80,-.151,0x517e9c);\n        box(g,.05,.13,.05,0,.64,-.18,0x26333e);\n        box(g,.29,.025,.10,0,.61,.10,0x38434a);\n\n        height = .93;\n        break;\n\n    case \"bookshelf\":\n\n        box(g,.82,1.05,.09,0,.525,-.30,0x80522f);\n\n        for (const x of [-.38,.38]) {\n            box(g,.065,1.05,.65,x,.525,0,0xa97643);\n        }\n\n        for (const y of [.06,.39,.72,1.05]) {\n            box(g,.82,.06,.65,0,y,0,0xc38c51);\n        }\n\n        for (let shelf=0; shelf<3; shelf++) {\n\n            for (let b=0; b<5; b++) {\n\n                const colors = [\n                    0xa5463e,0x386a8d,\n                    0xc19d47,0x59805c,\n                    0x8c6d83\n                ];\n\n                box(\n                    g,.105,.24,.22,\n                    -.28+b*.14,\n                    .21+shelf*.33,\n                    -.07,\n                    colors[b]\n                );\n            }\n        }\n\n        height = 1.10;\n        break;\n\n    case \"cardboard_boxes\":\n\n        box(g,.83,.40,.75,0,.20,0,0xc99b5c);\n        box(g,.57,.30,.58,.08,.55,-.04,0xe1b479);\n\n        box(g,.085,.008,.75,0,.405,0,0x96764b);\n        box(g,.07,.008,.58,.08,.705,-.04,0xa27f50);\n\n        height = .72;\n        break;\n\n    case \"sofa\":\n\n        box(g,.86,.24,.70,0,.17,0,0x296d64);\n        box(g,.86,.44,.15,0,.40,-.28,0x387d73);\n\n        for (const x of [-.36,.36]) {\n            box(g,.14,.34,.68,x,.31,0,0x296d64);\n        }\n\n        box(g,.32,.11,.49,-.17,.34,.04,0x559e91);\n        box(g,.32,.11,.49,.17,.34,.04,0x559e91);\n\n        height = .64;\n        break;\n\n    default:\n\n        box(g,.80,1.05,.72,0,.525,0,0x708ba0);\n\n        for (let i=0; i<3; i++) {\n\n            const y = .19 + i*.34;\n\n            box(g,.75,.30,.025,0,y,.375,0x466477);\n            box(g,.19,.035,.05,0,y+.03,.40,0xc1ccd3);\n        }\n\n        height = 1.05;\n    }\n\n    scene.add(g);\n\n    furnitureHeight.set(\n        cellKey(item.cell), height\n    );\n}\n\ninitial.furniture.forEach(furniture);\n\n\n// ------------------------------------------------------------\n// Firefighting robot\n// Local front direction = +X\n// ------------------------------------------------------------\n\nconst robot = new THREE.Group();\n\nfor (const z of [-.24,.24]) {\n\n    box(\n        robot,.80,.19,.18,\n        0,.14,z,0x20262b\n    );\n\n    for (const x of [-.25,0,.25]) {\n\n        const wheel = cylinder(\n            robot,.10,.10,.19,\n            x,.14,z,0x68747a\n        );\n\n        wheel.rotation.x = Math.PI/2;\n    }\n}\n\nbox(\n    robot,.66,.27,.48,\n    0,.35,0,0xff751f\n);\n\nbox(\n    robot,.36,.12,.40,\n    -.04,.53,0,0x303b43\n);\n\nbox(\n    robot,.045,.12,.36,\n    .337,.36,0,0x27343b\n);\n\n// Front headlights.\n\nfor (const z of [-.13,.13]) {\n\n    box(\n        robot,.02,.08,.09,\n        .37,.42,z,0xe5f4ff\n    );\n}\n\n// Sensor unit.\n\ncylinder(\n    robot,.085,.085,.09,\n    -.20,.64,0,0x29434d\n);\n\ncylinder(\n    robot,.09,.09,.035,\n    -.20,.70,0,0x4dabb8\n);\n\n// Water turret.\n\nconst turret = new THREE.Group();\n\nturret.position.set(.07,.64,0);\n\nrobot.add(turret);\n\ncylinder(\n    turret,.12,.13,.10,\n    0,0,0,0x67747d\n);\n\nconst nozzle = cylinder(\n    turret,.045,.055,.35,\n    .16,.08,0,0x35434d\n);\n\nnozzle.rotation.z = -Math.PI/2;\n\n\n// High-contrast robot locator.\n\nconst locator = new THREE.Mesh(\n\n    new THREE.RingGeometry(\n        0.46, 0.51, 48\n    ),\n\n    new THREE.MeshBasicMaterial({\n\n        color: new THREE.Color(\n            0x53d9f8\n        ).convertSRGBToLinear(),\n\n        transparent: true,\n        opacity: 0.88,\n\n        side: THREE.DoubleSide,\n\n        depthWrite: false\n    })\n);\n\nlocator.rotation.x = -Math.PI/2;\n\nlocator.position.y = 0.045;\n\nrobot.add(locator);\n\nscene.add(robot);\n\n\n\n// ------------------------------------------------------------\n// Ceiling fan: same location as environment event\n// ------------------------------------------------------------\n\nconst fan = new THREE.Group();\n\ncylinder(\n    fan,.08,.10,.14,\n    0,.06,0,0x3e4850\n);\n\nfor (let i=0; i<4; i++) {\n\n    const bladePivot = new THREE.Group();\n\n    bladePivot.rotation.y = i*Math.PI/2;\n\n    box(\n        bladePivot,.32,.045,.10,\n        .19,0,0,0xa8afb1\n    );\n\n    fan.add(bladePivot);\n}\n\nconst fanPole = cylinder(\n    fan,.025,.025,.55,\n    0,.35,0,0x717c80\n);\n\nscene.add(fan);\n\n\n// ------------------------------------------------------------\n// Fire and smoke textures\n// ------------------------------------------------------------\n\nfunction flameTexture() {\n\n    const canvas = document.createElement(\"canvas\");\n\n    canvas.width = 128;\n    canvas.height = 128;\n\n    const ctx = canvas.getContext(\"2d\");\n\n    const gradient = ctx.createLinearGradient(\n        0,120,0,5\n    );\n\n    gradient.addColorStop(0,\"#fff3a0\");\n    gradient.addColorStop(.30,\"#ffc640\");\n    gradient.addColorStop(.65,\"#ff650d\");\n    gradient.addColorStop(1,\"#e12a08\");\n\n    ctx.fillStyle = gradient;\n\n    ctx.beginPath();\n    ctx.moveTo(64,122);\n    ctx.bezierCurveTo(8,119,10,75,39,46);\n    ctx.bezierCurveTo(29,77,60,72,62,9);\n    ctx.bezierCurveTo(98,29,88,52,103,65);\n    ctx.bezierCurveTo(132,100,102,124,64,122);\n    ctx.fill();\n\n    ctx.fillStyle = \"#fff2a0\";\n\n    ctx.beginPath();\n    ctx.moveTo(64,120);\n    ctx.bezierCurveTo(31,116,42,90,58,77);\n    ctx.bezierCurveTo(54,98,75,96,76,60);\n    ctx.bezierCurveTo(100,88,99,118,64,120);\n    ctx.fill();\n\n    return new THREE.CanvasTexture(canvas);\n}\n\nfunction smokeTexture() {\n\n    const canvas = document.createElement(\"canvas\");\n\n    canvas.width = canvas.height = 64;\n\n    const ctx = canvas.getContext(\"2d\");\n\n    const g = ctx.createRadialGradient(\n        32,32,1,32,32,31\n    );\n\n    g.addColorStop(0,\"rgba(100,108,115,0.8)\");\n    g.addColorStop(.5,\"rgba(94,101,108,0.4)\");\n    g.addColorStop(1,\"rgba(100,108,115,0)\");\n\n    ctx.fillStyle = g;\n    ctx.fillRect(0,0,64,64);\n\n    return new THREE.CanvasTexture(canvas);\n}\n\nconst flameMap = flameTexture();\nconst smokeMap = smokeTexture();\n\nflameMap.encoding = THREE.sRGBEncoding;\nsmokeMap.encoding = THREE.sRGBEncoding;\n\nconst fireObjects = new Map();\nconst burnObjects = new Map();\n\nfunction createFire(cell) {\n\n    const group = new THREE.Group();\n\n    const height = furnitureHeight.get(\n        cellKey(cell)\n    ) || 0;\n\n    group.position.copy(\n        world(cell, height)\n    );\n\n    const flames = [];\n\n    for (let i=0; i<3; i++) {\n\n        const sprite = new THREE.Sprite(\n            new THREE.SpriteMaterial({\n                map: flameMap,\n                transparent: true,\n                depthWrite: false\n            })\n        );\n\n        sprite.center.set(.5,.08);\n\n        group.add(sprite);\n        flames.push(sprite);\n    }\n\n    const smoke = [];\n\n    for (let i=0; i<5; i++) {\n\n        const sprite = new THREE.Sprite(\n            new THREE.SpriteMaterial({\n                map: smokeMap,\n                transparent: true,\n                depthWrite: false,\n                opacity: .3\n            })\n        );\n\n        group.add(sprite);\n        smoke.push(sprite);\n    }\n\n    scene.add(group);\n\n    return {\n        group, flames, smoke,\n        intensity: .3\n    };\n}\n\nconst glow = new THREE.PointLight(\n    0xff6818, 1.4, 4.5\n);\n\nscene.add(glow);\n\nconst water = new THREE.Line(\n\n    new THREE.BufferGeometry().setFromPoints([\n        new THREE.Vector3(),\n        new THREE.Vector3()\n    ]),\n\n    new THREE.LineBasicMaterial({\n        color: 0x66dfff,\n        transparent: true,\n        opacity: .95\n    })\n);\n\nscene.add(water);\nwater.visible = false;\n\nconst waterDrops = [];\n\nfor (let i=0; i<22; i++) {\n\n    const drop = new THREE.Mesh(\n        new THREE.SphereGeometry(.035,6,6),\n        new THREE.MeshBasicMaterial({\n            color: 0x8de5ff\n        })\n    );\n\n    scene.add(drop);\n    drop.visible = false;\n    waterDrops.push(drop);\n}\n\nconst trailLine = new THREE.Line(\n\n    new THREE.BufferGeometry(),\n\n    new THREE.LineBasicMaterial({\n        color: 0x38e5b0,\n        transparent: true,\n        opacity: .85\n    })\n);\n\nscene.add(trailLine);\n\n\n// ------------------------------------------------------------\n// Replay state\n// ------------------------------------------------------------\n\nconst ACTIONS = [\n    \"Forward\",\n    \"Turn left\",\n    \"Turn right\",\n    \"Stop\",\n    \"Extinguish\",\n    \"Backward\"\n];\n\n\n$(\"controller\").innerHTML = \"\";\n\nObject.keys(DATA).forEach(label => {\n\n    const option = document.createElement(\"option\");\n\n    option.value = label;\n    option.textContent = label;\n\n    $(\"controller\").appendChild(option);\n});\n\nlet episode = DATA[$(\"controller\").value];\n\n\nlet frameIndex = 0;\nlet playing = false;\n\nlet targetRobot = new THREE.Vector3();\nlet targetHeading = 0;\nlet targetFanY = 2.4;\n\nlet waterTarget = null;\n\nlet accumulator = 0;\n\nfunction updateFires(frame) {\n\n    const activeKeys = new Set(\n        frame.fires.map(f => cellKey(f.cell))\n    );\n\n    for (const [key,obj] of fireObjects) {\n\n        obj.group.visible = activeKeys.has(key);\n    }\n\n    frame.fires.forEach(f => {\n\n        const key = cellKey(f.cell);\n\n        if (!fireObjects.has(key)) {\n\n            fireObjects.set(\n                key, createFire(f.cell)\n            );\n        }\n\n        const obj = fireObjects.get(key);\n\n        obj.group.visible = true;\n        obj.intensity = f.intensity;\n    });\n\n    const extinguished = new Set(\n        frame.extinguished.map(cellKey)\n    );\n\n    for (const [key,mesh] of burnObjects) {\n\n        mesh.visible = extinguished.has(key);\n    }\n\n    frame.extinguished.forEach(cell => {\n\n        const key = cellKey(cell);\n\n        if (!burnObjects.has(key)) {\n\n            const stain = new THREE.Mesh(\n\n                new THREE.CircleGeometry(.39,24),\n\n                new THREE.MeshStandardMaterial({\n                    color: 0x2b2825,\n                    transparent: true,\n                    opacity: .72,\n                    roughness: 1,\n                    depthWrite: false\n                })\n            );\n\n            stain.rotation.x = -Math.PI/2;\n\n            stain.position.copy(\n                world(cell,.028)\n            );\n\n            scene.add(stain);\n\n            burnObjects.set(key,stain);\n        }\n\n        burnObjects.get(key).visible = true;\n    });\n\n    glow.visible = frame.fires.length > 0;\n\n    if (glow.visible) {\n\n        glow.position.copy(\n            world(frame.fires[0].cell,1.0)\n        );\n\n        glow.intensity = (\n            0.9 + frame.fires[0].intensity * 0.7\n        );\n    }\n}\n\nfunction eventText(event) {\n\n    const location = event.cell\n        ? \" [\" + event.cell.join(\",\") + \"]\"\n        : \"\";\n\n    const names = {\n\n        initial_ignition:\n            \"Initial fire detected\",\n\n        fire_spread:\n            \"Fire spread: \" +\n            (event.material || \"floor\"),\n\n        fan_collapse:\n            \"Ceiling fan collapsed - route obstructed\",\n\n        extinguish:\n            \"Fire extinguished\",\n\n        mission_success:\n            \"MISSION SUCCESS\",\n\n        mission_timeout:\n            \"MISSION TIMEOUT\"\n    };\n\n    return (\n        \"[\" + String(event.step).padStart(3,\"0\") +\n        \"] \" + (names[event.type] || event.type) +\n        location\n    );\n}\n\nfunction setFrame(index, snap=false) {\n\n    frameIndex = Math.max(\n        0,\n        Math.min(index,episode.frames.length-1)\n    );\n\n    const frame = episode.frames[frameIndex];\n\n    targetRobot.copy(\n        world(frame.robot)\n    );\n\n    targetHeading = -frame.heading*Math.PI/2;\n\n    if (snap) {\n\n        robot.position.copy(targetRobot);\n        robot.rotation.y = targetHeading;\n    }\n\n    // Dynamic fan state is taken from Python.\n    // Fallen fan becomes an actual obstacle.\n\n    fan.visible = Boolean(frame.fan.cell);\n\n    if (fan.visible) {\n\n        const p = world(frame.fan.cell);\n\n        fan.position.x = p.x;\n        fan.position.z = p.z;\n\n        targetFanY = frame.fan.collapsed\n            ? .13 : 2.4;\n\n        if (snap) {\n            fan.position.y = targetFanY;\n        }\n\n        fanPole.visible = !frame.fan.collapsed;\n\n        fan.rotation.z = frame.fan.collapsed\n            ? .20 : 0;\n    }\n\n    updateFires(frame);\n\n    // Water is shown only for actual successful\n    // extinguishing actions in recorded data.\n\n    waterTarget = frame.extinguished_now\n        ? world(\n            frame.extinguished_now,\n            (furnitureHeight.get(\n                cellKey(frame.extinguished_now)\n            ) || 0) + .16\n          )\n        : null;\n\n    const points = episode.frames\n        .slice(0,frameIndex+1)\n        .map(f => world(f.robot,.045));\n\n    trailLine.geometry.dispose();\n\n    trailLine.geometry =\n        new THREE.BufferGeometry().setFromPoints(points);\n\n    trailLine.visible = $(\"trail\").checked;\n\n    $(\"actions\").textContent =\n        frame.step + \" / \" + initial.max_steps;\n\n    $(\"fires\").textContent = frame.fires.length;\n\n    $(\"out\").textContent = frame.extinguished.length;\n\n    $(\"action\").textContent =\n        frame.action === null\n        ? \"Ready\"\n        : ACTIONS[frame.action];\n\n    $(\"reward\").textContent =\n        frame.return.toFixed(3);\n\n    $(\"seek\").value = frameIndex;\n\n    $(\"frameLabel\").textContent =\n        \"Action \" + frame.step +\n        \" of \" + episode.result.steps;\n\n    $(\"status\").textContent =\n        frame.success ? \"SUCCESS\" :\n        frame.timeout ? \"TIMEOUT\" :\n        frameIndex === 0 ? \"READY\" :\n        \"LIVE SNAPSHOT\";\n\n    $(\"status\").style.color =\n        frame.success ? \"#6ee7a9\" :\n        frame.timeout ? \"#ff7979\" :\n        \"#ffac70\";\n\n    const events = episode.frames\n        .slice(0,frameIndex+1)\n        .flatMap(f => f.events || []);\n\n    $(\"eventLog\").textContent =\n        events.slice(-6).map(eventText).join(\"\\n\");\n\n    if (frame.blocked_move) {\n\n        $(\"eventLog\").textContent +=\n            \"\\n[\" + frame.step + \"] BLOCKED: \" +\n            frame.blocked_reason;\n    }\n}\n\nfunction setPlaying(value) {\n\n    playing = value;\n\n    $(\"play\").textContent =\n        value ? \"Pause\" : \"Play\";\n\n    setFrame(frameIndex);\n}\n\nfunction resetReplay() {\n\n    setPlaying(false);\n\n    accumulator = 0;\n\n    setFrame(0,true);\n}\n\n$(\"controller\").onchange = () => {\n\n    episode = DATA[$(\"controller\").value];\n\n    $(\"seek\").max = episode.frames.length-1;\n\n    setFrame(\n        episode.frames.length-1,\n        true\n    );\n};\n\n$(\"play\").onclick = () => {\n\n    if (frameIndex >= episode.frames.length-1) {\n\n        setFrame(0,true);\n    }\n\n    setPlaying(!playing);\n};\n\n$(\"step\").onclick = () => {\n\n    setPlaying(false);\n\n    setFrame(frameIndex+1,true);\n};\n\n$(\"reset\").onclick = resetReplay;\n\n$(\"seek\").oninput = () => {\n\n    setPlaying(false);\n\n    setFrame(Number($(\"seek\").value),true);\n};\n\n$(\"trail\").onchange = () => {\n\n    trailLine.visible = $(\"trail\").checked;\n};\n\n$(\"orbit\").onclick = perspective;\n\n$(\"top\").onclick = () => {\n\n    fitCamera(\n        new THREE.Vector3(0,1,0.001)\n    );\n};\n\n$(\"seek\").max = episode.frames.length-1;\n\nsetFrame(0,true);\n\n\nconst CHANNEL = \"__MISSION_CHANNEL__\";\n\nwindow.addEventListener(\"message\", event => {\n\n    if (event.source !== window.parent) return;\n\n    const message = event.data;\n\n    if (\n        !message ||\n        message.channel !== CHANNEL ||\n        message.type !== \"frames\"\n    ) return;\n\n    let selectedUpdated = false;\n\n    for (\n        const [label, update]\n        of Object.entries(message.updates)\n    ) {\n\n        if (!DATA[label]) continue;\n\n        const record = DATA[label];\n\n        const previous = record.frames[\n            record.frames.length-1\n        ];\n\n        if (\n            update.frame.step !==\n            previous.step+1\n        ) {\n\n            window.parent.postMessage({\n\n                channel: CHANNEL,\n                type: \"error\",\n                error: \"Frame sequence mismatch\"\n\n            }, \"*\");\n\n            continue;\n        }\n\n        record.frames.push(update.frame);\n\n        record.result = update.result;\n\n        if (label === $(\"controller\").value) {\n\n            selectedUpdated = true;\n        }\n    }\n\n    if (selectedUpdated) {\n\n        $(\"seek\").max =\n            episode.frames.length-1;\n\n        setFrame(\n            episode.frames.length-1\n        );\n    }\n});\n\nwindow.parent.postMessage({\n\n    channel: CHANNEL,\n    type: \"ready\"\n\n}, \"*\");\n\n\n// ------------------------------------------------------------\n// Animation loop\n// ------------------------------------------------------------\n\nconst clock = new THREE.Clock();\n\nlet visualTime = 0;\n\nfunction animate() {\n\n    requestAnimationFrame(animate);\n\n    const dt = Math.min(clock.getDelta(),.05);\n\n    visualTime += dt;\n\n    if (playing) {\n\n        accumulator += dt;\n\n        const interval =\n            .35 / Number($(\"speed\").value);\n\n        while (\n            accumulator >= interval && playing\n        ) {\n\n            accumulator -= interval;\n\n            if (\n                frameIndex >=\n                episode.frames.length-1\n            ) {\n\n                setPlaying(false);\n\n            } else {\n\n                setFrame(frameIndex+1);\n\n                if (\n                    frameIndex ===\n                    episode.frames.length-1\n                ) {\n\n                    setPlaying(false);\n                }\n            }\n        }\n    }\n\n    const blend = 1-Math.exp(-14*dt);\n\n    robot.position.lerp(\n        targetRobot,blend\n    );\n\n    const angleDiff = Math.atan2(\n\n        Math.sin(\n            targetHeading-robot.rotation.y\n        ),\n\n        Math.cos(\n            targetHeading-robot.rotation.y\n        )\n    );\n\n    robot.rotation.y += angleDiff*blend;\n\n    fan.position.y += (\n        targetFanY-fan.position.y\n    ) * (1-Math.exp(-5*dt));\n\n    // Decorative flame and smoke animation.\n    // Never changes the Python fire state.\n\n    for (const obj of fireObjects.values()) {\n\n        if (!obj.group.visible) continue;\n\n        const strength = .55+obj.intensity*.55;\n\n        obj.flames.forEach((f,i) => {\n\n            const flicker =\n                1+.12*Math.sin(\n                    visualTime*9+i*2.5\n                );\n\n            f.position.set(\n                (i-1)*.18,\n                .04,\n                Math.sin(i*2)*.12\n            );\n\n            f.scale.set(\n                .56*strength*flicker,\n                1.35*strength*flicker,\n                1\n            );\n        });\n\n        obj.smoke.forEach((p,i) => {\n\n            const life = (\n                visualTime*.42+i*.2\n            ) % 1;\n\n            p.position.set(\n\n                Math.sin(\n                    visualTime+i\n                ) * life*.3,\n\n                .65+life*1.7,\n\n                Math.cos(\n                    visualTime*.6+i\n                ) * life*.25\n            );\n\n            const size = .45+life*1.3;\n\n            p.scale.set(size,size,1);\n\n            p.material.opacity =\n                .50*(1-life);\n        });\n    }\n\n    // Water cannon points toward the real\n    // extinguished cell, independent of chassis.\n\n    water.visible = waterTarget !== null;\n\n    waterDrops.forEach(\n        p => p.visible = water.visible\n    );\n\n    if (waterTarget) {\n\n        const dx =\n            waterTarget.x-robot.position.x;\n\n        const dz =\n            waterTarget.z-robot.position.z;\n\n        turret.rotation.y =\n            Math.atan2(-dz,dx)-robot.rotation.y;\n\n        robot.updateMatrixWorld(true);\n\n        const start = turret.localToWorld(\n            new THREE.Vector3(.33,.08,0)\n        );\n\n        water.geometry.setFromPoints([\n            start,waterTarget\n        ]);\n\n        waterDrops.forEach((p,i) => {\n\n            const t = (\n                visualTime*4+i/22\n            ) % 1;\n\n            p.position.copy(start).lerp(\n                waterTarget,t\n            );\n\n            p.position.y += (\n                Math.sin(t*Math.PI)*.12\n            );\n        });\n\n    } else {\n\n        turret.rotation.y = 0;\n    }\n\n    controls.update();\n\n    renderer.render(scene,camera);\n}\n\nanimate();\n\n}\n\ntry {\n\n    startScene();\n\n} catch(error) {\n\n    $(\"scene\").textContent =\n        \"3D renderer error: \" + error.message;\n\n    \nconsole.error(error);\n\nwindow.parent.postMessage({\n\n    channel: \"__MISSION_CHANNEL__\",\n\n    type: \"error\",\n\n    error: error.message\n\n}, \"*\");\n\n}\n\n<\/script>\n\n<\/body>\n<\/html>\n"};
+
+let data = {};
+
+let ready = false;
+let busy = false;
+let playing = false;
+let completed = false;
+let dirty = true;
+
+let token = 0;
+
+let channel = "";
+
+let tick = 0;
+
+let panelMap = new Map();
+
+function status(message,error=false){
+
+    $("status").textContent = message;
+
+    $("status").style.color =
+        error ? "#ff9999" : "#8de2bd";
+}
+
+
+function sync(){
+
+    for(const option of $("version").options){
+
+        if(option.value.startsWith("Advanced ")){
+
+            option.disabled = (
+                $("mode").value === "Standard"
+            );
+        }
+    }
+
+
+    $("run").disabled =
+        busy || playing || !ready ||
+        completed || dirty;
+
+    $("pause").disabled = !playing;
+
+    $("step").disabled =
+        busy || playing || !ready ||
+        completed || dirty;
+
+    $("save").disabled =
+        busy || playing || !completed || dirty;
+
+    for(const name of [
+        "mode","version","seed","random","load"
+    ]){
+
+        $(name).disabled = busy || playing;
+    }
+}
+
+function pause(){
+
+    playing = false;
+
+    token++;
+
+    sync();
+}
+
+async function request(command,payload={}){
+
+    const response =
+        await google.colab.kernel.invokeFunction(
+
+            CONFIG.callback,
+
+            [command,payload],
+
+            {}
+        );
+
+    const result =
+        response.data["application/json"];
+
+    if(!result || !result.ok){
+
+        throw new Error(
+            result?.error ||
+            "Python callback unavailable"
+        );
+    }
+
+    return result;
+}
+
+function drawMap(canvas,episode){
+
+    const initial = episode.initial_state;
+
+    const frame = episode.frames[
+        episode.frames.length-1
+    ];
+
+    const ctx = canvas.getContext("2d");
+
+    const size = 12;
+
+    canvas.width = initial.cols*size;
+
+    canvas.height = initial.rows*size;
+
+    ctx.fillStyle = "#41515d";
+
+    ctx.fillRect(
+        0,0,canvas.width,canvas.height
+    );
+
+    function cell(p,color,inset=1){
+
+        ctx.fillStyle=color;
+
+        ctx.fillRect(
+            p[1]*size+inset,
+            p[0]*size+inset,
+            size-2*inset,
+            size-2*inset
+        );
+    }
+
+    ctx.strokeStyle="#53636f";
+
+    ctx.lineWidth=0.6;
+
+    for(let c=0;c<=initial.cols;c++){
+
+        ctx.beginPath();
+
+        ctx.moveTo(c*size,0);
+
+        ctx.lineTo(
+            c*size,canvas.height
+        );
+
+        ctx.stroke();
+    }
+
+    for(let r=0;r<=initial.rows;r++){
+
+        ctx.beginPath();
+
+        ctx.moveTo(0,r*size);
+
+        ctx.lineTo(
+            canvas.width,r*size
+        );
+
+        ctx.stroke();
+    }
+
+    const palette={
+
+        wooden_desk:"#c18b50",
+
+        bookshelf:"#a97643",
+
+        cardboard_boxes:"#d1a66e",
+
+        sofa:"#398a7d",
+
+        metal_cabinet:"#7891a6"
+    };
+
+    for(const item of initial.furniture){
+
+        cell(
+            item.cell,
+            palette[item.type] || "#7891a6"
+        );
+    }
+
+    cell(
+        initial.entrance,
+        "#3ea67c"
+    );
+
+    for(const p of frame.extinguished){
+
+        cell(p,"#24282a",2);
+    }
+
+    for(const p of frame.dynamic_obstacles){
+
+        cell(p,"#e7bf56");
+    }
+
+    for(const fire of frame.fires){
+
+        cell(fire.cell,"#ff4b26");
+
+        cell(fire.cell,"#ffb14d",4);
+    }
+
+    ctx.beginPath();
+
+    ctx.strokeStyle="#38e5b0";
+
+    ctx.lineWidth=1.5;
+
+    episode.frames.forEach((f,i)=>{
+
+        const x=(f.robot[1]+.5)*size;
+
+        const y=(f.robot[0]+.5)*size;
+
+        if(i===0){
+
+            ctx.moveTo(x,y);
+
+        }else{
+
+            ctx.lineTo(x,y);
+        }
+    });
+
+    ctx.stroke();
+
+    const x=(frame.robot[1]+.5)*size;
+
+    const y=(frame.robot[0]+.5)*size;
+
+    ctx.save();
+
+    ctx.translate(x,y);
+
+    ctx.rotate(frame.heading*Math.PI/2);
+
+    ctx.fillStyle="#ff8a36";
+
+    ctx.strokeStyle="#ffe1ae";
+
+    ctx.lineWidth=1;
+
+    ctx.fillRect(-4,-4,8,8);
+
+    ctx.strokeRect(-4,-4,8,8);
+
+    ctx.beginPath();
+
+    ctx.moveTo(6,0);
+
+    ctx.lineTo(1,-3);
+
+    ctx.lineTo(1,3);
+
+    ctx.closePath();
+
+    ctx.fill();
+
+    ctx.restore();
+}
+
+function createPanels(){
+
+    $("comparison").innerHTML="";
+
+    panelMap.clear();
+
+    for(const label of Object.keys(data)){
+
+        const panel=
+            document.createElement("div");
+
+        panel.className="panel";
+
+        const title=
+            document.createElement("div");
+
+        title.className="panel-title";
+
+        title.textContent=label;
+
+        const canvas=
+            document.createElement("canvas");
+
+        const result=
+            document.createElement("div");
+
+        result.className="panel-result";
+
+        panel.append(title,canvas,result);
+
+        $("comparison").appendChild(panel);
+
+        panelMap.set(
+            label,{canvas,result}
+        );
+    }
+
+    renderPanels();
+}
+
+function renderPanels(){
+
+    for(
+        const [label,episode]
+        of Object.entries(data)
+    ){
+
+        const panel=panelMap.get(label);
+
+        if(!panel) continue;
+
+        drawMap(panel.canvas,episode);
+
+        const r=episode.result;
+
+        const missionState=
+
+            r.success ? "SUCCESS" :
+
+            r.timeout ? "TIMEOUT" :
+
+            "ACTIVE";
+
+        panel.result.textContent=
+
+            missionState
+
+            +" | Actions: "+r.steps
+
+            +" | Active fires: "+r.fires_remaining
+
+            +" | Extinguished: "+r.fires_extinguished
+
+            +" | Blocked: "+r.blocked_moves
+
+            
++" | Stop: "+r.stop_actions
+
++" | Reversals: "+r.immediate_reversals
+
++" | Loops: "+r.movement_loops
+
++" | Repeated blocks: "+r.repeated_blockages
+
+
+            +" | Return: "+r.return.toFixed(3);
+
+        panel.result.style.color=
+
+            r.success ? "#79e3b3" :
+
+            r.timeout ? "#ff9999" :
+
+            "#d7e5ef";
+    }
+}
+
+window.addEventListener(
+    "message",
+    event=>{
+
+        if(
+            event.source !==
+            $("viewer").contentWindow
+        ) return;
+
+        const message=event.data;
+
+        if(
+            !message ||
+            message.channel!==channel
+        ) return;
+
+        if(message.type==="ready"){
+
+            ready=true;
+
+            status(
+                "Room loaded. Select a controller "
+                +"in the 3D view and start the mission."
+            );
+
+            sync();
+        }
+
+        if(message.type==="error"){
+
+            ready=false;
+
+            pause();
+
+            status(
+                "3D renderer: "+message.error,
+                true
+            );
+        }
+    }
+);
+
+async function reset(){
+
+    if(busy) return;
+
+    pause();
+
+    ready=false;
+    completed=false;
+    busy=true;
+    dirty=true;
+
+    tick=0;
+
+    sync();
+
+    $("viewer").srcdoc="";
+
+    status(
+        "Creating independent environments..."
+    );
+
+    try{
+
+        const result=await request(
+
+            "reset",
+
+            {
+
+                seed:Number($("seed").value),
+
+                mode:$("mode").value,
+
+                version:$("version").value
+            }
+        );
+
+        data=result.data;
+
+        createPanels();
+
+        channel=
+
+            "g5_"
+
+            +Date.now()
+
+            +"_"
+
+            +Math.random().toString(36).slice(2);
+
+        let page=CONFIG.template
+
+            .replace(
+                "__MISSION_DATA__",
+                ()=>JSON.stringify(data)
+                    .replace(/<\//g,"<\\/")
+            )
+
+            .split("__MISSION_CHANNEL__")
+            .join(channel)
+
+            .split("__ROOM_SEED__")
+            .join(String(result.seed))
+
+            .split("__MODE_LABEL__")
+            .join(
+                result.mode.toUpperCase()+" MODE"
+            );
+
+        dirty=false;
+
+        status("Loading 3D renderer...");
+
+        $("viewer").srcdoc=page;
+
+        const pendingChannel=channel;
+
+        setTimeout(()=>{
+
+            if(
+                channel===pendingChannel
+                && !ready
+            ){
+
+                status(
+
+                    "3D renderer did not initialize. "
+                    +"Check CDN access and reload.",
+
+                    true
+                );
+            }
+
+        },15000);
+
+    }catch(error){
+
+        status(error.message,true);
+
+    }finally{
+
+        busy=false;
+
+        sync();
+    }
+}
+
+async function advance(){
+
+    if(
+        busy || !ready ||
+        completed || dirty
+    ) return false;
+
+    busy=true;
+
+    sync();
+
+    try{
+
+        const result=await request("step");
+
+        for(
+            const [label,update]
+            of Object.entries(result.updates)
+        ){
+
+            const episode=data[label];
+
+            const previous=episode.frames[
+                episode.frames.length-1
+            ];
+
+            if(
+                update.frame.step!==previous.step+1
+            ){
+
+                throw new Error(
+                    "Unexpected frame sequence"
+                );
+            }
+
+            episode.frames.push(
+                update.frame
+            );
+
+            episode.result=update.result;
+        }
+
+        tick++;
+
+        $("viewer").contentWindow.postMessage(
+
+            {
+
+                channel:channel,
+
+                type:"frames",
+
+                updates:result.updates
+            },
+
+            "*"
+        );
+
+        renderPanels();
+
+        completed=Boolean(
+            result.finished
+        );
+
+        if(completed){
+
+            pause();
+
+            const success=Object.values(data)
+
+                .filter(
+                    e=>e.result.success
+                ).length;
+
+            status(
+
+                "Mission comparison completed | "
+
+                +success
+
+                +"/"
+
+                +Object.keys(data).length
+
+                +" successful controllers"
+
+                +" | Replay can now be saved."
+            );
+
+        }else{
+
+            status(
+
+                "Simulation tick "+tick
+
+                +" | Actual frozen-policy inference"
+            );
+        }
+
+        return true;
+
+    }catch(error){
+
+        pause();
+
+        status(error.message,true);
+
+        return false;
+
+    }finally{
+
+        busy=false;
+
+        sync();
+    }
+}
+
+$("run").onclick=async()=>{
+
+    if(
+        playing || busy ||
+        !ready || completed || dirty
+    ) return;
+
+    playing=true;
+
+    const currentToken=++token;
+
+    sync();
+
+    while(
+
+        playing
+
+        && currentToken===token
+
+        && !completed
+
+    ){
+
+        const ok=await advance();
+
+        if(!ok) break;
+
+        await new Promise(resolve=>
+
+            setTimeout(
+
+                resolve,
+
+                1000/Number(
+                    $("speed").value
+                )
+            )
+        );
+    }
+
+    if(currentToken===token){
+
+        pause();
+    }
+};
+
+$("pause").onclick=pause;
+
+$("step").onclick=advance;
+
+$("load").onclick=reset;
+
+$("random").onclick=async()=>{
+
+    $("seed").value=
+
+        2000000
+
+        +Math.floor(
+            Math.random()*1000000000
+        );
+
+    await reset();
+};
+
+for(const name of [
+    "mode","version","seed"
+]){
+
+    
+$(name).onchange=()=>{
+
+    if(
+
+        $("mode").value === "Standard"
+
+        &&
+
+        $("version").value.startsWith("Advanced ")
+
+    ){
+
+        $("version").value = "Enhanced 25D";
+    }
+
+
+        dirty=true;
+
+        status(
+            "Configuration changed. "
+            +"Click Load / Reset."
+        );
+
+        sync();
+    };
+}
+
+$("save").onclick=async()=>{
+
+    if(busy || !completed || dirty) return;
+
+    busy=true;
+
+    sync();
+
+    try{
+
+        const result=await request("save");
+
+        status(
+
+            "Replay saved: "
+
+            +result.replay
+        );
+
+    }catch(error){
+
+        status(error.message,true);
+
+    }finally{
+
+        busy=false;
+
+        sync();
+    }
+};
+
+sync();
+
+await reset();
+
+})();
+
+</script>
+
+</div>
+

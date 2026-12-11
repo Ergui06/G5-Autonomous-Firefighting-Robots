@@ -1,0 +1,3 @@
+Reference,Common_Success_Rooms,Reference_Only_Success,Loop_Model_Only_Success,Reference_Mean_Actions,Loop_Model_Mean_Actions,Reference_Mean_Loops,Loop_Model_Mean_Loops,Reference_Mean_Reversals,Loop_Model_Mean_Reversals
+Frozen Baseline,29,1,0,33.48275862068966,30.93103448275862,0.0,0.0,0.4827586206896552,0.27586206896551724
+Fine-tuning Control,27,1,2,46.03703703703704,29.333333333333332,0.0,0.0,0.0,0.25925925925925924

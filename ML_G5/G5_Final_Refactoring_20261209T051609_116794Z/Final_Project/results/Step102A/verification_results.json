@@ -1,0 +1,21 @@
+{
+  "independent_python_process": true,
+  "fresh_colab_runtime": false,
+  "historical_matched": 1000,
+  "corrected_guard_matched": 100,
+  "dqn14_validation_matched": 50,
+  "total_matched": 1150,
+  "package_files_verified": 168,
+  "model_archives_verified": 10,
+  "runtime_versions": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "torch": "2.14.1+cpu",
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "sb3-contrib": "2.9.2",
+    "scipy": "1.16.3",
+    "matplotlib": "3.10.0"
+  },
+  "training_performed": false
+}

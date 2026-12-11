@@ -1,0 +1,59 @@
+{
+  "frozen_package": "engine/frozen_package",
+  "advanced_environment": "engine/advanced_fire_env.py",
+  "advanced_qualified_models": {
+    "DQN": "Frozen Baseline",
+    "QR-DQN": "Frozen Baseline",
+    "PPO": "Behaviour-aware Reward"
+  },
+  "experimental_models": [
+    {
+      "algorithm": "DQN",
+      "group": "Fine-tuning Control",
+      "checkpoint": "models/DQN_Control/model.zip",
+      "checkpoint_sha256": "e0372e7dcc9b29e83bde764d8a8259b6937c10be74f827313b094b5406102e8b",
+      "weights": "models/DQN_Control/policy_weights.pt",
+      "weights_sha256": "bf33a42522047233dbd06c2f3f11798e51d368357cbc5f642491eeeeb28570b6"
+    },
+    {
+      "algorithm": "DQN",
+      "group": "Behaviour-aware Reward",
+      "checkpoint": "models/DQN_Behaviour_Aware/model.zip",
+      "checkpoint_sha256": "224eb37832941df24ed18be8131f84974b11e718d2aefc4db4208793ba213ea1",
+      "weights": "models/DQN_Behaviour_Aware/policy_weights.pt",
+      "weights_sha256": "16ce7deed2595559abe573d4cecbf6af7ef96bb4a3b66f2f4a1f6244b0207f83"
+    },
+    {
+      "algorithm": "QR-DQN",
+      "group": "Fine-tuning Control",
+      "checkpoint": "models/QRDQN_Control/model.zip",
+      "checkpoint_sha256": "5c494be32d1995ec46745f8e38e58cd4739aaff7e374fab3e6ec1e921ebe33f4",
+      "weights": "models/QRDQN_Control/policy_weights.pt",
+      "weights_sha256": "65145507d4a416366d7c7a5d967f341fa1a0ab0292eb40a7d2787a35a8d51b17"
+    },
+    {
+      "algorithm": "QR-DQN",
+      "group": "Behaviour-aware Reward",
+      "checkpoint": "models/QRDQN_Behaviour_Aware/model.zip",
+      "checkpoint_sha256": "ff15a5cf1809b61e98307ee51336145b4dbb30d006975e86fbca18cb02028bca",
+      "weights": "models/QRDQN_Behaviour_Aware/policy_weights.pt",
+      "weights_sha256": "a075dc851021401925974dd989c59916bf12e7b36a17e2bf54bc5370f9cdd60b"
+    },
+    {
+      "algorithm": "PPO",
+      "group": "Fine-tuning Control",
+      "checkpoint": "models/PPO_Control/model.zip",
+      "checkpoint_sha256": "7d1fb951bca65754b5e60aec719da0fd604a770be971d4532916e12bff735d03",
+      "weights": "models/PPO_Control/policy_weights.pt",
+      "weights_sha256": "c9218e1bbd82eef5bec83d3e2512e29054457465f580ffd4dcf333ca448458b2"
+    },
+    {
+      "algorithm": "PPO",
+      "group": "Behaviour-aware Reward",
+      "checkpoint": "models/PPO_Behaviour_Aware/model.zip",
+      "checkpoint_sha256": "ad9633c6948e98e9d81168e43ce7054127a16d8cbdd48efe233efaf33a26c21a",
+      "weights": "models/PPO_Behaviour_Aware/policy_weights.pt",
+      "weights_sha256": "570e0818c7aa9da4fc536f0e79712e8870cfe39af7f28e14a45c8db551ee085e"
+    }
+  ]
+}

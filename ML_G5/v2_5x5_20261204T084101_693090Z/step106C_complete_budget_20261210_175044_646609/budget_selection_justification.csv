@@ -1,0 +1,9 @@
+Action_Budget,Success_Rate,Mean_Actions,Decision
+100,85.0,45.18333333333333,Selected in pilot evaluation
+200,85.0,62.15,Same success count but 16.97 additional mean actions
+300,83.33333333333334,81.36666666666666,Lower completion count: 1 fewer successful episodes
+400,85.0,93.51666666666667,Same success count but 48.33 additional mean actions
+500,85.0,109.03333333333333,Same success count but 63.85 additional mean actions
+600,85.0,124.63333333333334,Same success count but 79.45 additional mean actions
+700,85.0,140.15,Same success count but 94.97 additional mean actions
+800,85.0,155.71666666666667,Same success count but 110.53 additional mean actions

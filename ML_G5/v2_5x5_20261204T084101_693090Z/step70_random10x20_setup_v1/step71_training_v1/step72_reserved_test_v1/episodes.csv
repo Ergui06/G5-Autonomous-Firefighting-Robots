@@ -1,0 +1,1301 @@
+﻿policy,seed,repeat,steps,return,success,collision,fire_entry_attempt,timeout,backward_attempts,backward_moves
+DQN,600000,0,20,1.3780567131598018,True,False,False,False,13,13
+DQN,600001,0,8,1.0851526654903092,True,False,False,False,4,4
+DQN,600002,0,20,1.3071350468097798,True,False,False,False,7,7
+DQN,600003,0,13,1.1415115729431884,True,False,False,False,7,7
+DQN,600004,0,400,-3.7872821850942446,False,False,False,True,203,203
+DQN,600005,0,1,0.99,True,False,False,False,0,0
+DQN,600006,0,400,-3.625039962268957,False,False,False,True,203,203
+DQN,600007,0,400,-3.6696946690193846,False,False,False,True,198,198
+DQN,600008,0,400,-3.5055864933261867,False,False,False,True,5,5
+DQN,600009,0,21,1.360781792985393,True,False,False,False,16,16
+DQN,600010,0,13,1.260963860238065,True,False,False,False,3,3
+DQN,600011,0,12,1.175432020869568,True,False,False,False,7,7
+DQN,600012,0,400,-3.9999999999999587,False,False,False,True,0,0
+DQN,600013,0,400,-3.9999999999999587,False,False,False,True,0,0
+DQN,600014,0,13,1.2146671208609185,True,False,False,False,6,6
+DQN,600015,0,400,-3.6584660603973678,False,False,False,True,8,8
+DQN,600016,0,4,1.0187937580374298,True,False,False,False,1,1
+DQN,600017,0,5,1.0528490599835973,True,False,False,False,3,3
+DQN,600018,0,400,-3.5632770136280203,False,False,False,True,192,192
+DQN,600019,0,400,-3.8962561103917754,False,False,False,True,2,2
+DQN,600020,0,18,1.3980567131598018,True,False,False,False,3,3
+DQN,600021,0,400,-3.6662301741371954,False,False,False,True,196,196
+DQN,600022,0,16,1.334760995131191,True,False,False,False,4,4
+DQN,600023,0,14,1.2378704803960676,True,False,False,False,9,9
+DQN,600024,0,4,1.0187937580374298,True,False,False,False,2,2
+DQN,600025,0,400,-3.5763403464473877,False,False,False,True,194,194
+DQN,600026,0,400,-3.5806345434033404,False,False,False,True,8,8
+DQN,600027,0,19,1.3191706507009269,True,False,False,False,11,11
+DQN,600028,0,24,1.3523584885628948,True,False,False,False,13,13
+DQN,600029,0,400,-3.419473570355224,False,False,False,True,194,194
+DQN,600030,0,24,1.4147258655372252,True,False,False,False,11,11
+DQN,600031,0,400,-3.6171064633055683,False,False,False,True,10,10
+DQN,600032,0,22,1.413464148762959,True,False,False,False,9,9
+DQN,600033,0,6,1.0885509857227347,True,False,False,False,4,4
+DQN,600034,0,10,1.1532632693826441,True,False,False,False,7,7
+DQN,600035,0,8,1.1617623591968824,True,False,False,False,5,5
+DQN,600036,0,400,-3.47508676236359,False,False,False,True,5,5
+DQN,600037,0,400,-7.989999999999918,False,False,False,True,0,0
+DQN,600038,0,10,1.1987143652290693,True,False,False,False,1,1
+DQN,600039,0,400,-3.80580279021857,False,False,False,True,198,198
+DQN,600040,0,400,-3.7154964827038395,False,False,False,True,197,197
+DQN,600041,0,14,1.1839305433910159,True,False,False,False,10,10
+DQN,600042,0,10,1.1297849486971652,True,False,False,False,7,7
+DQN,600043,0,13,1.1846802362791287,True,False,False,False,7,7
+DQN,600044,0,400,-3.736911151145588,False,False,False,True,197,197
+DQN,600045,0,22,1.3415659727429086,True,False,False,False,12,12
+DQN,600046,0,18,1.2621480365668016,True,False,False,False,13,13
+DQN,600047,0,6,1.177825747077247,True,False,False,False,0,0
+DQN,600048,0,1,0.99,True,False,False,False,0,0
+DQN,600049,0,400,-3.6960055491457506,False,False,False,True,201,201
+DQN,600050,0,400,-4.000000000000003,False,False,False,True,200,200
+DQN,600051,0,8,1.0851526654903092,True,False,False,False,5,5
+DQN,600052,0,3,1.0651302988308988,True,False,False,False,0,0
+DQN,600053,0,16,1.2309638602380653,True,False,False,False,7,7
+DQN,600054,0,23,1.429541631771098,True,False,False,False,12,12
+DQN,600055,0,10,1.1987143652290693,True,False,False,False,7,7
+DQN,600056,0,400,-3.5302040433218616,False,False,False,True,2,2
+DQN,600057,0,400,-3.9999999999999587,False,False,False,True,0,0
+DQN,600058,0,400,-3.809739402338206,False,False,False,True,198,198
+DQN,600059,0,9,1.1397849486971652,True,False,False,False,3,3
+DQN,600060,0,13,1.2531555976944968,True,False,False,False,9,9
+DQN,600061,0,10,1.1532632693826441,True,False,False,False,7,7
+DQN,600062,0,1,0.99,True,False,False,False,0,0
+DQN,600063,0,400,-3.947318932872161,False,False,False,True,0,0
+DQN,600064,0,400,-3.8573045517536553,False,False,False,True,198,198
+DQN,600065,0,19,1.268059324475288,True,False,False,False,8,8
+DQN,600066,0,4,1.0551302988308988,True,False,False,False,2,2
+DQN,600067,0,400,-3.9650746667442327,False,False,False,True,1,1
+DQN,600068,0,12,1.1946802362791287,True,False,False,False,8,8
+DQN,600069,0,400,-7.950908371946671,False,False,False,True,0,0
+DQN,600070,0,400,-3.432845892961101,False,False,False,True,201,201
+DQN,600071,0,400,-3.4303311161154006,False,False,False,True,204,204
+DQN,600072,0,17,1.3610898678092143,True,False,False,False,12,12
+DQN,600073,0,400,-3.422457504834558,False,False,False,True,4,4
+DQN,600074,0,7,1.1202605976617976,True,False,False,False,1,1
+DQN,600075,0,22,1.3526085235305927,True,False,False,False,14,14
+DQN,600076,0,400,-3.80580279021857,False,False,False,True,198,198
+DQN,600077,0,8,1.1149704756208836,True,False,False,False,4,4
+DQN,600078,0,4,1.0551302988308988,True,False,False,False,2,2
+DQN,600079,0,15,1.422608523530593,True,False,False,False,13,13
+DQN,600080,0,17,1.2508972434984968,True,False,False,False,10,10
+DQN,600081,0,28,1.4852284800889257,True,False,False,False,11,11
+DQN,600082,0,23,1.5799277762970947,True,False,False,False,7,7
+DQN,600083,0,13,1.2478704803960676,True,False,False,False,3,3
+DQN,600084,0,6,1.0428490599835973,True,False,False,False,2,2
+DQN,600085,0,13,1.2146671208609185,True,False,False,False,3,3
+DQN,600086,0,10,1.2359173450082357,True,False,False,False,1,1
+DQN,600087,0,400,-3.9789156242565404,False,False,False,True,199,199
+DQN,600088,0,7,1.1249704756208836,True,False,False,False,5,5
+DQN,600089,0,400,-3.904869701169062,False,False,False,True,0,0
+DQN,600090,0,8,1.1149704756208836,True,False,False,False,5,5
+DQN,600091,0,26,1.368462641922032,True,False,False,False,14,14
+DQN,600092,0,400,-7.971023617914269,False,False,False,True,1,1
+DQN,600093,0,1,0.99,True,False,False,False,0,0
+DQN,600094,0,400,-4.01150091018572,False,False,False,True,0,0
+DQN,600095,0,13,1.1553908964926964,True,False,False,False,8,8
+DQN,600096,0,16,1.3651950959250718,True,False,False,False,7,7
+DQN,600097,0,12,1.1687712475827068,True,False,False,False,7,7
+DQN,600098,0,400,-3.551921640801785,False,False,False,True,2,2
+DQN,600099,0,400,-3.874534777371033,False,False,False,True,0,0
+QR-DQN,600000,0,22,1.3580567131598018,True,False,False,False,7,7
+QR-DQN,600001,0,12,1.0451526654903092,True,False,False,False,2,2
+QR-DQN,600002,0,21,1.2971350468097798,True,False,False,False,0,0
+QR-DQN,600003,0,13,1.1415115729431884,True,False,False,False,0,0
+QR-DQN,600004,0,400,-3.7872821850942446,False,False,False,True,192,192
+QR-DQN,600005,0,1,0.99,True,False,False,False,0,0
+QR-DQN,600006,0,400,-3.625039962268957,False,False,False,True,194,194
+QR-DQN,600007,0,400,-7.5949785795874565,False,False,False,True,0,0
+QR-DQN,600008,0,18,1.4383469424008424,True,False,False,False,0,0
+QR-DQN,600009,0,21,1.360781792985393,True,False,False,False,2,2
+QR-DQN,600010,0,12,1.270963860238065,True,False,False,False,0,0
+QR-DQN,600011,0,12,1.175432020869568,True,False,False,False,0,0
+QR-DQN,600012,0,400,-3.9952696662461626,False,False,False,True,0,0
+QR-DQN,600013,0,400,-3.9524348505845106,False,False,False,True,0,0
+QR-DQN,600014,0,13,1.2146671208609185,True,False,False,False,1,1
+QR-DQN,600015,0,400,-3.769033881533661,False,False,False,True,0,0
+QR-DQN,600016,0,4,1.0187937580374298,True,False,False,False,0,0
+QR-DQN,600017,0,6,1.0428490599835973,True,False,False,False,0,0
+QR-DQN,600018,0,27,1.408485345568865,True,False,False,False,0,0
+QR-DQN,600019,0,12,1.1787143652290692,True,False,False,False,0,0
+QR-DQN,600020,0,16,1.4180567131598019,True,False,False,False,0,0
+QR-DQN,600021,0,400,-3.555662353000865,False,False,False,True,0,0
+QR-DQN,600022,0,400,-3.6291724405958354,False,False,False,True,0,0
+QR-DQN,600023,0,14,1.2378704803960676,True,False,False,False,0,0
+QR-DQN,600024,0,5,1.0087937580374298,True,False,False,False,0,0
+QR-DQN,600025,0,400,-3.679617501789237,False,False,False,True,0,0
+QR-DQN,600026,0,19,1.276930606012077,True,False,False,False,0,0
+QR-DQN,600027,0,19,1.3191706507009269,True,False,False,False,3,3
+QR-DQN,600028,0,26,1.3323584885628947,True,False,False,False,1,1
+QR-DQN,600029,0,400,-3.9032859539567615,False,False,False,True,0,0
+QR-DQN,600030,0,400,-7.094976264446894,False,False,False,True,2,2
+QR-DQN,600031,0,400,-3.9054586588983486,False,False,False,True,1,1
+QR-DQN,600032,0,21,1.423464148762959,True,False,False,False,1,1
+QR-DQN,600033,0,8,1.0685509857227347,True,False,False,False,1,1
+QR-DQN,600034,0,10,1.1532632693826441,True,False,False,False,0,0
+QR-DQN,600035,0,8,1.1617623591968824,True,False,False,False,0,0
+QR-DQN,600036,0,400,-3.47508676236359,False,False,False,True,4,4
+QR-DQN,600037,0,400,-3.758732178726114,False,False,False,True,5,5
+QR-DQN,600038,0,10,1.1987143652290693,True,False,False,False,0,0
+QR-DQN,600039,0,400,-3.80580279021857,False,False,False,True,198,198
+QR-DQN,600040,0,400,-3.7154964827038013,False,False,False,True,0,0
+QR-DQN,600041,0,14,1.1839305433910159,True,False,False,False,0,0
+QR-DQN,600042,0,11,1.1197849486971652,True,False,False,False,0,0
+QR-DQN,600043,0,14,1.1746802362791287,True,False,False,False,1,1
+QR-DQN,600044,0,400,-3.9999999999999587,False,False,False,True,0,0
+QR-DQN,600045,0,23,1.3315659727429086,True,False,False,False,6,6
+QR-DQN,600046,0,21,1.2321480365668016,True,False,False,False,1,1
+QR-DQN,600047,0,6,1.177825747077247,True,False,False,False,0,0
+QR-DQN,600048,0,1,0.99,True,False,False,False,0,0
+QR-DQN,600049,0,400,-3.6566012891773507,False,False,False,True,2,2
+QR-DQN,600050,0,400,-3.44709360645356,False,False,False,True,0,0
+QR-DQN,600051,0,8,1.085152665490309,True,False,False,False,0,0
+QR-DQN,600052,0,3,1.0651302988308988,True,False,False,False,0,0
+QR-DQN,600053,0,16,1.2309638602380653,True,False,False,False,0,0
+QR-DQN,600054,0,400,-3.3601604982130566,False,False,False,True,1,1
+QR-DQN,600055,0,10,1.1987143652290693,True,False,False,False,7,7
+QR-DQN,600056,0,400,-3.619478804676372,False,False,False,True,0,0
+QR-DQN,600057,0,400,-3.9524348505845537,False,False,False,True,199,199
+QR-DQN,600058,0,400,-3.8097394023381654,False,False,False,True,0,0
+QR-DQN,600059,0,9,1.1397849486971652,True,False,False,False,0,0
+QR-DQN,600060,0,13,1.2531555976944968,True,False,False,False,0,0
+QR-DQN,600061,0,10,1.1532632693826441,True,False,False,False,0,0
+QR-DQN,600062,0,1,0.99,True,False,False,False,0,0
+QR-DQN,600063,0,400,-3.42921820701461,False,False,False,True,195,195
+QR-DQN,600064,0,26,1.54860754006264,True,False,False,False,1,1
+QR-DQN,600065,0,19,1.268059324475288,True,False,False,False,0,0
+QR-DQN,600066,0,4,1.0551302988308988,True,False,False,False,0,0
+QR-DQN,600067,0,400,-3.932966683152911,False,False,False,True,0,0
+QR-DQN,600068,0,12,1.1946802362791287,True,False,False,False,0,0
+QR-DQN,600069,0,3,1.0287937580374298,True,False,False,False,0,0
+QR-DQN,600070,0,400,-3.432845892961069,False,False,False,True,1,1
+QR-DQN,600071,0,400,-3.4666676569088373,False,False,False,True,0,0
+QR-DQN,600072,0,400,-3.4886122621749376,False,False,False,True,3,3
+QR-DQN,600073,0,400,-3.4777414154027047,False,False,False,True,0,0
+QR-DQN,600074,0,5,1.1402605976617977,True,False,False,False,0,0
+QR-DQN,600075,0,25,1.3226085235305929,True,False,False,False,1,1
+QR-DQN,600076,0,400,-3.80580279021857,False,False,False,True,198,198
+QR-DQN,600077,0,9,1.1049704756208836,True,False,False,False,1,1
+QR-DQN,600078,0,4,1.0551302988308988,True,False,False,False,0,0
+QR-DQN,600079,0,17,1.402608523530593,True,False,False,False,1,1
+QR-DQN,600080,0,17,1.2508972434984968,True,False,False,False,2,2
+QR-DQN,600081,0,30,1.4652284800889257,True,False,False,False,1,1
+QR-DQN,600082,0,400,-3.4788434712855825,False,False,False,True,0,0
+QR-DQN,600083,0,15,1.2278704803960676,True,False,False,False,0,0
+QR-DQN,600084,0,4,1.0628490599835974,True,False,False,False,0,0
+QR-DQN,600085,0,11,1.2346671208609186,True,False,False,False,0,0
+QR-DQN,600086,0,10,1.2359173450082357,True,False,False,False,0,0
+QR-DQN,600087,0,8,1.0439334357270593,True,False,False,False,1,1
+QR-DQN,600088,0,9,1.1049704756208836,True,False,False,False,1,1
+QR-DQN,600089,0,400,-3.8919282733649014,False,False,False,True,0,0
+QR-DQN,600090,0,6,1.1349704756208836,True,False,False,False,0,0
+QR-DQN,600091,0,400,-3.495470793804997,False,False,False,True,0,0
+QR-DQN,600092,0,20,1.3870330952454517,True,False,False,False,0,0
+QR-DQN,600093,0,1,0.99,True,False,False,False,0,0
+QR-DQN,600094,0,9,1.1517623591968824,True,False,False,False,0,0
+QR-DQN,600095,0,400,-4.0033803510899695,False,False,False,True,0,0
+QR-DQN,600096,0,16,1.3651950959250718,True,False,False,False,1,1
+QR-DQN,600097,0,13,1.1587712475827068,True,False,False,False,0,0
+QR-DQN,600098,0,400,-3.6822009961810784,False,False,False,True,193,193
+QR-DQN,600099,0,16,1.2608972434984969,True,False,False,False,0,0
+PPO,600000,0,20,1.3780567131598018,True,False,False,False,0,0
+PPO,600001,0,8,1.0851526654903092,True,False,False,False,0,0
+PPO,600002,0,20,1.3071350468097798,True,False,False,False,0,0
+PPO,600003,0,13,1.1415115729431884,True,False,False,False,0,0
+PPO,600004,0,13,1.1415115729431884,True,False,False,False,0,0
+PPO,600005,0,1,0.99,True,False,False,False,0,0
+PPO,600006,0,18,1.2978090977146428,True,False,False,False,0,0
+PPO,600007,0,20,1.1778704803960676,True,False,False,False,0,0
+PPO,600008,0,19,1.4283469424008421,True,False,False,False,0,0
+PPO,600009,0,21,1.360781792985393,True,False,False,False,0,0
+PPO,600010,0,12,1.270963860238065,True,False,False,False,0,0
+PPO,600011,0,12,1.175432020869568,True,False,False,False,0,0
+PPO,600012,0,22,1.4522261727823889,True,False,False,False,0,0
+PPO,600013,0,15,1.1829560459081458,True,False,False,False,0,0
+PPO,600014,0,11,1.2346671208609186,True,False,False,False,0,0
+PPO,600015,0,20,1.2842293878489468,True,False,False,False,0,0
+PPO,600016,0,4,1.0187937580374298,True,False,False,False,0,0
+PPO,600017,0,6,1.0428490599835973,True,False,False,False,0,0
+PPO,600018,0,400,-3.5632770136280114,False,False,False,True,0,0
+PPO,600019,0,17,1.1287143652290692,True,False,False,False,0,0
+PPO,600020,0,16,1.4180567131598019,True,False,False,False,0,0
+PPO,600021,0,22,1.3670330952454517,True,False,False,False,0,0
+PPO,600022,0,16,1.334760995131191,True,False,False,False,0,0
+PPO,600023,0,14,1.2378704803960676,True,False,False,False,0,0
+PPO,600024,0,4,1.0187937580374298,True,False,False,False,0,0
+PPO,600025,0,55,1.3111657542098314,True,False,False,False,0,0
+PPO,600026,0,19,1.276930606012077,True,False,False,False,0,0
+PPO,600027,0,19,1.3191706507009269,True,False,False,False,0,0
+PPO,600028,0,22,1.3723584885628948,True,False,False,False,0,0
+PPO,600029,0,400,-3.999999999999981,False,False,False,True,0,0
+PPO,600030,0,30,1.3547258655372252,True,False,False,False,0,0
+PPO,600031,0,18,1.2504586861098481,True,False,False,False,0,0
+PPO,600032,0,19,1.443464148762959,True,False,False,False,0,0
+PPO,600033,0,6,1.0885509857227347,True,False,False,False,0,0
+PPO,600034,0,10,1.1532632693826441,True,False,False,False,0,0
+PPO,600035,0,8,1.1617623591968824,True,False,False,False,0,0
+PPO,600036,0,22,1.4000435364672787,True,False,False,False,0,0
+PPO,600037,0,400,-3.9999999999999587,False,False,False,True,0,0
+PPO,600038,0,10,1.1987143652290693,True,False,False,False,0,0
+PPO,600039,0,11,1.1317623591968826,True,False,False,False,0,0
+PPO,600040,0,22,1.4949622034060117,True,False,False,False,0,0
+PPO,600041,0,13,1.193930543391016,True,False,False,False,0,0
+PPO,600042,0,11,1.1197849486971652,True,False,False,False,0,0
+PPO,600043,0,13,1.1846802362791284,True,False,False,False,0,0
+PPO,600044,0,18,1.278059324475288,True,False,False,False,0,0
+PPO,600045,0,21,1.3515659727429086,True,False,False,False,0,0
+PPO,600046,0,16,1.2821480365668017,True,False,False,False,0,0
+PPO,600047,0,6,1.177825747077247,True,False,False,False,0,0
+PPO,600048,0,1,0.99,True,False,False,False,0,0
+PPO,600049,0,19,1.2009638602380652,True,False,False,False,0,0
+PPO,600050,0,18,1.392608523530593,True,False,False,False,0,0
+PPO,600051,0,8,1.0851526654903092,True,False,False,False,0,0
+PPO,600052,0,3,1.0651302988308988,True,False,False,False,0,0
+PPO,600053,0,17,1.220963860238065,True,False,False,False,0,0
+PPO,600054,0,22,1.4395416317710983,True,False,False,False,0,0
+PPO,600055,0,11,1.1887143652290693,True,False,False,False,0,0
+PPO,600056,0,18,1.4383469424008424,True,False,False,False,0,0
+PPO,600057,0,7,1.0251302988308988,True,False,False,False,0,0
+PPO,600058,0,14,1.2405211953235953,True,False,False,False,0,0
+PPO,600059,0,9,1.1397849486971652,True,False,False,False,0,0
+PPO,600060,0,13,1.2531555976944968,True,False,False,False,0,0
+PPO,600061,0,10,1.1532632693826441,True,False,False,False,0,0
+PPO,600062,0,1,0.99,True,False,False,False,0,0
+PPO,600063,0,25,1.4159120918162915,True,False,False,False,0,0
+PPO,600064,0,24,1.56860754006264,True,False,False,False,0,0
+PPO,600065,0,19,1.268059324475288,True,False,False,False,0,0
+PPO,600066,0,4,1.0551302988308988,True,False,False,False,0,0
+PPO,600067,0,15,1.240963860238065,True,False,False,False,0,0
+PPO,600068,0,12,1.1946802362791287,True,False,False,False,0,0
+PPO,600069,0,3,1.0287937580374298,True,False,False,False,0,0
+PPO,600070,0,28,1.5404173764215463,True,False,False,False,0,0
+PPO,600071,0,24,1.388462641922032,True,False,False,False,0,0
+PPO,600072,0,20,1.3310898678092142,True,False,False,False,0,0
+PPO,600073,0,38,1.2451076445808629,True,False,False,False,0,0
+PPO,600074,0,5,1.1402605976617977,True,False,False,False,0,0
+PPO,600075,0,20,1.372608523530593,True,False,False,False,0,0
+PPO,600076,0,11,1.1317623591968826,True,False,False,False,0,0
+PPO,600077,0,6,1.1349704756208836,True,False,False,False,0,0
+PPO,600078,0,4,1.0551302988308988,True,False,False,False,0,0
+PPO,600079,0,16,1.4126085235305927,True,False,False,False,0,0
+PPO,600080,0,17,1.2508972434984968,True,False,False,False,0,0
+PPO,600081,0,28,1.4852284800889257,True,False,False,False,0,0
+PPO,600082,0,24,1.5699277762970947,True,False,False,False,0,0
+PPO,600083,0,13,1.2478704803960676,True,False,False,False,0,0
+PPO,600084,0,4,1.0628490599835974,True,False,False,False,0,0
+PPO,600085,0,11,1.2346671208609186,True,False,False,False,0,0
+PPO,600086,0,10,1.2359173450082357,True,False,False,False,0,0
+PPO,600087,0,400,-3.9999999999999587,False,False,False,True,0,0
+PPO,600088,0,7,1.1249704756208836,True,False,False,False,0,0
+PPO,600089,0,25,1.4159120918162915,True,False,False,False,0,0
+PPO,600090,0,6,1.1349704756208836,True,False,False,False,0,0
+PPO,600091,0,25,1.378462641922032,True,False,False,False,0,0
+PPO,600092,0,24,1.3470330952454517,True,False,False,False,0,0
+PPO,600093,0,1,0.99,True,False,False,False,0,0
+PPO,600094,0,9,1.1517623591968824,True,False,False,False,0,0
+PPO,600095,0,13,1.1553908964926964,True,False,False,False,0,0
+PPO,600096,0,22,1.3051950959250715,True,False,False,False,0,0
+PPO,600097,0,13,1.1587712475827068,True,False,False,False,0,0
+PPO,600098,0,33,1.2832310246884926,True,False,False,False,0,0
+PPO,600099,0,15,1.2708972434984969,True,False,False,False,0,0
+Random actions,600000,0,2,-1.03,False,True,False,False,1,0
+Random actions,600000,1,29,-1.2394493874974146,False,True,False,False,2,1
+Random actions,600000,2,5,-1.06,False,True,False,False,0,0
+Random actions,600000,3,47,-1.3829071470782632,False,True,False,False,6,6
+Random actions,600000,4,8,-0.986172674689145,False,True,False,False,1,1
+Random actions,600000,5,5,-1.07,False,True,False,False,1,0
+Random actions,600000,6,1,-1.01,False,True,False,False,1,0
+Random actions,600000,7,4,-1.05,False,True,False,False,1,0
+Random actions,600000,8,4,-1.05,False,True,False,False,0,0
+Random actions,600000,9,4,-1.04,False,True,False,False,2,1
+Random actions,600001,0,1,-1.01,False,True,False,False,1,0
+Random actions,600001,1,3,-1.03,False,True,False,False,1,0
+Random actions,600001,2,36,-1.3900000000000001,False,True,False,False,3,2
+Random actions,600001,3,16,-1.2051079321714886,False,True,False,False,4,3
+Random actions,600001,4,58,-1.6851079321714888,False,True,False,False,8,8
+Random actions,600001,5,2,-1.03,False,True,False,False,1,0
+Random actions,600001,6,1,-1.01,False,True,False,False,1,0
+Random actions,600001,7,45,-1.431816743893504,False,True,False,False,9,9
+Random actions,600001,8,1,-1.01,False,True,False,False,1,0
+Random actions,600001,9,1,-1.01,False,True,False,False,1,0
+Random actions,600002,0,30,-1.33,False,True,False,False,2,1
+Random actions,600002,1,1,-1.01,False,True,False,False,1,0
+Random actions,600002,2,15,-1.1600000000000001,False,True,False,False,1,1
+Random actions,600002,3,32,-1.404430925933129,False,True,False,False,6,5
+Random actions,600002,4,4,-1.05,False,True,False,False,2,1
+Random actions,600002,5,1,-1.01,False,True,False,False,1,0
+Random actions,600002,6,2,-1.03,False,True,False,False,1,0
+Random actions,600002,7,14,-1.194430925933129,False,True,False,False,0,0
+Random actions,600002,8,1,-1.01,False,True,False,False,1,0
+Random actions,600002,9,1,-1.01,False,True,False,False,1,0
+Random actions,600003,0,6,-1.07,False,True,False,False,2,1
+Random actions,600003,1,6,-1.07,False,True,False,False,2,1
+Random actions,600003,2,7,-1.09,False,True,False,False,1,1
+Random actions,600003,3,6,-1.0717516964394556,False,True,False,False,0,0
+Random actions,600003,4,20,-1.1799923952398872,False,True,False,False,4,4
+Random actions,600003,5,9,-1.0754888387205412,False,True,False,False,2,2
+Random actions,600003,6,25,-1.3,False,True,False,False,6,5
+Random actions,600003,7,1,-1.01,False,True,False,False,1,0
+Random actions,600003,8,10,-1.1239204479263798,False,True,False,False,3,2
+Random actions,600003,9,21,-1.22,False,True,False,False,1,1
+Random actions,600004,0,7,-1.0282733757539768,False,True,False,False,0,0
+Random actions,600004,1,16,-1.1487490247186094,False,True,False,False,3,3
+Random actions,600004,2,25,-1.2287490247186093,False,True,False,False,5,4
+Random actions,600004,3,9,-1.11,False,True,False,False,1,1
+Random actions,600004,4,3,-1.03,False,True,False,False,2,1
+Random actions,600004,5,8,-1.0087490247186093,False,True,False,False,0,0
+Random actions,600004,6,77,-1.9000000000000001,False,True,False,False,14,14
+Random actions,600004,7,1,-1.01,False,True,False,False,1,0
+Random actions,600004,8,118,-2.5421659058385027,False,True,False,False,15,14
+Random actions,600004,9,2,-1.02,False,True,False,False,1,0
+Random actions,600005,0,4,-1.04,False,True,False,False,0,0
+Random actions,600005,1,2,0.98,True,False,False,False,0,0
+Random actions,600005,2,7,-1.07,False,False,True,False,1,1
+Random actions,600005,3,1,0.99,True,False,False,False,0,0
+Random actions,600005,4,1,-1.01,False,True,False,False,1,0
+Random actions,600005,5,1,0.99,True,False,False,False,0,0
+Random actions,600005,6,4,-1.04,False,True,False,False,2,1
+Random actions,600005,7,61,-1.7775651494154499,False,True,False,False,12,12
+Random actions,600005,8,2,-1.02,False,False,True,False,1,0
+Random actions,600005,9,11,-1.18879375803743,False,True,False,False,1,1
+Random actions,600006,0,13,-1.3396867413139495,False,True,False,False,1,1
+Random actions,600006,1,3,-1.03,False,True,False,False,1,0
+Random actions,600006,2,5,-1.0973859982104288,False,True,False,False,2,1
+Random actions,600006,3,73,-1.9647994258159502,False,True,False,False,14,13
+Random actions,600006,4,26,-1.1581082472935929,False,True,False,False,4,3
+Random actions,600006,5,47,-1.5400000000000003,False,True,False,False,4,3
+Random actions,600006,6,11,-1.187385998210429,False,True,False,False,2,1
+Random actions,600006,7,52,-1.6143389388521592,False,True,False,False,8,7
+Random actions,600006,8,1,-1.01,False,True,False,False,1,0
+Random actions,600006,9,14,-1.26479942581595,False,True,False,False,1,0
+Random actions,600007,0,1,-1.01,False,True,False,False,1,0
+Random actions,600007,1,3,-1.03,False,True,False,False,1,0
+Random actions,600007,2,1,-1.01,False,True,False,False,1,0
+Random actions,600007,3,22,-1.3130267631024293,False,True,False,False,4,3
+Random actions,600007,4,9,-1.09,False,True,False,False,1,0
+Random actions,600007,5,4,-1.04,False,True,False,False,1,0
+Random actions,600007,6,1,-1.01,False,True,False,False,1,0
+Random actions,600007,7,26,-1.4263589074528793,False,True,False,False,9,8
+Random actions,600007,8,100,-2.000710538866656,False,True,False,False,17,17
+Random actions,600007,9,30,-1.2675615404735008,False,True,False,False,5,4
+Random actions,600008,0,25,-1.306760702180021,False,True,False,False,3,3
+Random actions,600008,1,1,-1.01,False,True,False,False,1,0
+Random actions,600008,2,11,-1.1416965940664365,False,True,False,False,2,2
+Random actions,600008,3,1,-1.01,False,True,False,False,1,0
+Random actions,600008,4,14,-1.1600000000000001,False,True,False,False,4,3
+Random actions,600008,5,3,-1.03,False,True,False,False,1,0
+Random actions,600008,6,4,-1.04,False,True,False,False,2,1
+Random actions,600008,7,3,-1.05,False,True,False,False,1,0
+Random actions,600008,8,15,-1.1297097707589596,False,True,False,False,4,3
+Random actions,600008,9,3,-1.03,False,True,False,False,2,1
+Random actions,600009,0,8,-1.12,False,True,False,False,0,0
+Random actions,600009,1,32,-1.283447594863554,False,True,False,False,4,3
+Random actions,600009,2,22,-1.2886090346169878,False,True,False,False,4,3
+Random actions,600009,3,1,-1.01,False,True,False,False,1,0
+Random actions,600009,4,6,-1.016384944726928,False,True,False,False,0,0
+Random actions,600009,5,3,-1.04,False,True,False,False,1,0
+Random actions,600009,6,27,-1.2634475948635542,False,True,False,False,6,5
+Random actions,600009,7,13,-1.1941589271198143,False,True,False,False,1,1
+Random actions,600009,8,68,-1.6601820672526726,False,True,False,False,9,8
+Random actions,600009,9,30,-1.3941589271198145,False,True,False,False,5,4
+Random actions,600010,0,106,-2.240199712475289,False,True,False,False,18,18
+Random actions,600010,1,1,-1.01,False,True,False,False,1,0
+Random actions,600010,2,2,-1.02,False,True,False,False,1,0
+Random actions,600010,3,4,-1.04,False,True,False,False,0,0
+Random actions,600010,4,12,-1.1421917374564317,False,True,False,False,3,2
+Random actions,600010,5,1,-1.01,False,True,False,False,1,0
+Random actions,600010,6,10,-1.0449534847701707,False,True,False,False,1,1
+Random actions,600010,7,1,-1.01,False,True,False,False,1,0
+Random actions,600010,8,44,-1.327617159024658,False,True,False,False,5,5
+Random actions,600010,9,1,-1.01,False,True,False,False,1,0
+Random actions,600011,0,33,-1.3892482154095604,False,True,False,False,9,8
+Random actions,600011,1,1,-1.01,False,True,False,False,1,0
+Random actions,600011,2,11,-1.2124384595264994,False,True,False,False,4,3
+Random actions,600011,3,1,-1.01,False,True,False,False,1,0
+Random actions,600011,4,2,-1.02,False,True,False,False,0,0
+Random actions,600011,5,1,-1.01,False,True,False,False,1,0
+Random actions,600011,6,22,-1.1248285767922295,False,True,False,False,5,4
+Random actions,600011,7,41,0.8454320208695681,True,False,False,False,9,9
+Random actions,600011,8,2,-1.02,False,True,False,False,0,0
+Random actions,600011,9,10,-1.13,False,True,False,False,2,1
+Random actions,600012,0,17,-1.1528814717984741,False,True,False,False,3,2
+Random actions,600012,1,11,-1.11,False,True,False,False,0,0
+Random actions,600012,2,14,-1.19,False,True,False,False,1,1
+Random actions,600012,3,43,-1.3520032150665582,False,True,False,False,5,5
+Random actions,600012,4,21,-1.3275519969853775,False,True,False,False,8,7
+Random actions,600012,5,13,-1.1478155529111607,False,True,False,False,4,3
+Random actions,600012,6,3,-1.03,False,True,False,False,2,1
+Random actions,600012,7,26,-1.2878155529111608,False,True,False,False,7,7
+Random actions,600012,8,8,-1.09,False,True,False,False,1,0
+Random actions,600012,9,1,-1.01,False,True,False,False,1,0
+Random actions,600013,0,27,-1.1920144297127377,False,True,False,False,6,5
+Random actions,600013,1,27,-1.2048697011691012,False,True,False,False,8,7
+Random actions,600013,2,47,-1.54296129910009,False,True,False,False,8,7
+Random actions,600013,3,1,-1.01,False,True,False,False,1,0
+Random actions,600013,4,6,-1.09,False,True,False,False,1,0
+Random actions,600013,5,9,-1.12,False,True,False,False,2,1
+Random actions,600013,6,33,-1.2885479222749299,False,True,False,False,1,1
+Random actions,600013,7,8,-1.1,False,True,False,False,1,0
+Random actions,600013,8,12,-1.0020144297127378,False,True,False,False,3,2
+Random actions,600013,9,53,-1.4721966195821636,False,True,False,False,5,5
+Random actions,600014,0,10,-1.1562967393771466,False,True,False,False,2,1
+Random actions,600014,1,5,-1.05,False,True,False,False,1,0
+Random actions,600014,2,1,-1.01,False,True,False,False,1,0
+Random actions,600014,3,25,-1.1885961485217253,False,True,False,False,1,1
+Random actions,600014,4,4,-1.05,False,True,False,False,0,0
+Random actions,600014,5,48,-1.4785961485217256,False,True,False,False,4,3
+Random actions,600014,6,29,-1.2840472443681508,False,True,False,False,1,1
+Random actions,600014,7,17,-1.23,False,True,False,False,2,1
+Random actions,600014,8,1,-1.01,False,True,False,False,1,0
+Random actions,600014,9,58,-1.458181939122679,False,True,False,False,6,6
+Random actions,600015,0,37,-1.37327671280827,False,True,False,False,7,7
+Random actions,600015,1,14,-1.1032767128082697,False,True,False,False,2,1
+Random actions,600015,2,1,-1.01,False,True,False,False,1,0
+Random actions,600015,3,11,-1.13,False,True,False,False,0,0
+Random actions,600015,4,19,-1.223579709865696,False,True,False,False,2,1
+Random actions,600015,5,6,-1.0132767128082696,False,True,False,False,2,1
+Random actions,600015,6,5,-0.9567344723891182,False,True,False,False,0,0
+Random actions,600015,7,1,-1.01,False,True,False,False,1,0
+Random actions,600015,8,12,-1.1400000000000001,False,True,False,False,2,2
+Random actions,600015,9,11,-1.1589872557209966,False,True,False,False,3,3
+Random actions,600016,0,63,-1.7481756513463838,False,True,False,False,10,9
+Random actions,600016,1,46,-1.5997572276853047,False,True,False,False,6,6
+Random actions,600016,2,21,-1.2481756513463833,False,True,False,False,1,1
+Random actions,600016,3,13,-1.2351396776896295,False,True,False,False,2,1
+Random actions,600016,4,24,-1.2881756513463833,False,True,False,False,3,2
+Random actions,600016,5,14,-1.15,False,True,False,False,2,1
+Random actions,600016,6,3,-1.04,False,True,False,False,1,0
+Random actions,600016,7,199,-3.269999999999997,False,True,False,False,37,37
+Random actions,600016,8,20,0.8287937580374298,True,False,False,False,2,2
+Random actions,600016,9,14,-1.2351396776896295,False,True,False,False,3,2
+Random actions,600017,0,7,-1.0359446980538325,False,True,False,False,0,0
+Random actions,600017,1,56,0.442849059983597,True,False,False,False,5,5
+Random actions,600017,2,69,-1.7268530700005849,False,True,False,False,7,7
+Random actions,600017,3,6,-1.07,False,True,False,False,2,1
+Random actions,600017,4,1,-1.01,False,True,False,False,1,0
+Random actions,600017,5,29,0.7628490599835973,True,False,False,False,7,7
+Random actions,600017,6,62,-1.637150940016403,False,False,True,False,5,5
+Random actions,600017,7,8,-1.0268530700005845,False,True,False,False,1,0
+Random actions,600017,8,12,-1.1300000000000001,False,True,False,False,2,1
+Random actions,600017,9,18,-1.2000000000000002,False,True,False,False,3,2
+Random actions,600018,0,8,-1.0699438455857206,False,True,False,False,1,1
+Random actions,600018,1,2,-1.02,False,True,False,False,1,0
+Random actions,600018,2,6,-1.07,False,True,False,False,1,0
+Random actions,600018,3,1,-1.01,False,True,False,False,1,0
+Random actions,600018,4,1,-1.01,False,True,False,False,1,0
+Random actions,600018,5,1,-1.01,False,True,False,False,1,0
+Random actions,600018,6,45,-1.2526782271444885,False,True,False,False,9,8
+Random actions,600018,7,3,-1.01624051996836,False,True,False,False,0,0
+Random actions,600018,8,17,-1.1299438455857207,False,True,False,False,1,1
+Random actions,600018,9,1,-1.01,False,True,False,False,1,0
+Random actions,600019,0,12,-1.2159527556318495,False,True,False,False,1,0
+Random actions,600019,1,11,-1.1772029797791665,False,True,False,False,2,1
+Random actions,600019,2,39,-1.5042416806790766,False,True,False,False,4,4
+Random actions,600019,3,6,-1.07,False,True,False,False,3,2
+Random actions,600019,4,8,-1.1559527556318494,False,True,False,False,2,1
+Random actions,600019,5,31,-1.4072029797791665,False,True,False,False,7,6
+Random actions,600019,6,5,-1.0600568823536376,False,True,False,False,0,0
+Random actions,600019,7,6,-1.08,False,True,False,False,2,1
+Random actions,600019,8,13,-1.18,False,True,False,False,1,1
+Random actions,600019,9,6,-1.07,False,True,False,False,1,0
+Random actions,600020,0,89,-1.9061726746891452,False,True,False,False,9,8
+Random actions,600020,1,5,-1.0589763820856497,False,True,False,False,1,1
+Random actions,600020,2,22,-1.2745518103707911,False,True,False,False,4,3
+Random actions,600020,3,26,-1.180972876464168,False,True,False,False,7,7
+Random actions,600020,4,5,-1.05,False,True,False,False,1,0
+Random actions,600020,5,11,-1.0771383827652699,False,True,False,False,1,0
+Random actions,600020,6,1,-1.01,False,True,False,False,1,0
+Random actions,600020,7,2,-1.03,False,True,False,False,1,0
+Random actions,600020,8,16,-1.2189763820856498,False,True,False,False,1,0
+Random actions,600020,9,14,-1.162725079825591,False,True,False,False,4,4
+Random actions,600021,0,7,-1.092357732356929,False,True,False,False,3,2
+Random actions,600021,1,27,-1.2670585929352858,False,True,False,False,5,5
+Random actions,600021,2,19,-1.21,False,True,False,False,6,5
+Random actions,600021,3,1,-1.01,False,True,False,False,1,0
+Random actions,600021,4,6,-1.07,False,True,False,False,1,1
+Random actions,600021,5,23,-1.2779076248597556,False,True,False,False,5,4
+Random actions,600021,6,119,-2.1388842497627847,False,True,False,False,16,15
+Random actions,600021,7,3,-1.03,False,True,False,False,1,0
+Random actions,600021,8,1,-1.01,False,True,False,False,1,0
+Random actions,600021,9,4,-1.05,False,True,False,False,2,1
+Random actions,600022,0,2,-1.02,False,True,False,False,1,0
+Random actions,600022,1,1,-1.01,False,True,False,False,1,0
+Random actions,600022,2,84,-1.9233253496078542,False,True,False,False,9,9
+Random actions,600022,3,11,-1.0362028651068742,False,True,False,False,4,3
+Random actions,600022,4,1,-1.01,False,True,False,False,1,0
+Random actions,600022,5,1,-1.01,False,True,False,False,1,0
+Random actions,600022,6,1,-1.01,False,True,False,False,1,0
+Random actions,600022,7,43,-1.607847528399402,False,True,False,False,6,5
+Random actions,600022,8,6,-1.0924057425811298,False,True,False,False,0,0
+Random actions,600022,9,20,-1.2824057425811297,False,True,False,False,2,1
+Random actions,600023,0,6,-1.07,False,True,False,False,0,0
+Random actions,600023,1,79,-1.9702158643429777,False,True,False,False,17,16
+Random actions,600023,2,8,-1.0580468646121681,False,True,False,False,1,0
+Random actions,600023,3,37,-1.4702158643429772,False,True,False,False,5,5
+Random actions,600023,4,8,-1.09,False,True,False,False,1,1
+Random actions,600023,5,67,0.6578704803960673,True,False,False,False,15,15
+Random actions,600023,6,3,-1.03,False,True,False,False,2,1
+Random actions,600023,7,120,-2.3380468646121693,False,True,False,False,19,18
+Random actions,600023,8,7,-1.1230267631024293,False,True,False,False,1,1
+Random actions,600023,9,4,-1.04,False,True,False,False,2,1
+Random actions,600024,0,32,-1.32120624196257,False,False,True,False,4,4
+Random actions,600024,1,9,-1.1440553019461674,False,True,False,False,2,1
+Random actions,600024,2,158,-3.0621701022006356,False,True,False,False,29,28
+Random actions,600024,3,11,-1.06120624196257,False,False,True,False,3,2
+Random actions,600024,4,56,-1.6487713913780198,False,True,False,False,5,5
+Random actions,600024,5,4,-1.000908371946752,False,True,False,False,1,1
+Random actions,600024,6,8,-1.1340553019461674,False,True,False,False,1,0
+Random actions,600024,7,24,-1.3240553019461676,False,True,False,False,2,2
+Random actions,600024,8,5,-1.06,False,True,False,False,2,1
+Random actions,600024,9,14,-1.100908371946752,False,True,False,False,1,1
+Random actions,600025,0,3,-1.03,False,True,False,False,1,0
+Random actions,600025,1,85,-2.0100000000000002,False,True,False,False,11,10
+Random actions,600025,2,11,-1.124817241557518,False,True,False,False,2,1
+Random actions,600025,3,4,-1.05,False,True,False,False,0,0
+Random actions,600025,4,82,-1.8437964491961807,False,True,False,False,13,12
+Random actions,600025,5,3,-1.04,False,True,False,False,1,0
+Random actions,600025,6,18,-1.2162030133316706,False,True,False,False,2,1
+Random actions,600025,7,25,-1.3062030133316704,False,True,False,False,3,3
+Random actions,600025,8,1,-1.01,False,True,False,False,1,0
+Random actions,600025,9,3,-1.03,False,True,False,False,1,0
+Random actions,600026,0,31,-1.2939666374864198,False,True,False,False,4,3
+Random actions,600026,1,92,-1.7782220594782325,False,True,False,False,19,19
+Random actions,600026,2,9,-1.127830389119114,False,True,False,False,2,1
+Random actions,600026,3,7,-1.08,False,True,False,False,1,1
+Random actions,600026,4,1,-1.01,False,True,False,False,1,0
+Random actions,600026,5,14,-1.1252174305547247,False,True,False,False,4,3
+Random actions,600026,6,26,-1.34,False,True,False,False,2,2
+Random actions,600026,7,17,-1.1442329667012763,False,True,False,False,4,3
+Random actions,600026,8,1,-1.01,False,True,False,False,1,0
+Random actions,600026,9,9,-1.1,False,True,False,False,1,0
+Random actions,600027,0,11,-1.12,False,True,False,False,1,0
+Random actions,600027,1,1,-1.01,False,True,False,False,1,0
+Random actions,600027,2,1,-1.01,False,True,False,False,1,0
+Random actions,600027,3,1,-1.01,False,True,False,False,1,0
+Random actions,600027,4,4,-1.05,False,True,False,False,1,0
+Random actions,600027,5,15,-1.16505873714802,False,True,False,False,3,3
+Random actions,600027,6,32,-1.2929773858658749,False,True,False,False,5,5
+Random actions,600027,7,39,-1.4400000000000002,False,True,False,False,8,7
+Random actions,600027,8,11,-1.1400000000000001,False,True,False,False,0,0
+Random actions,600027,9,8,-1.0979960870113938,False,True,False,False,1,1
+Random actions,600028,0,5,-1.07,False,True,False,False,1,0
+Random actions,600028,1,25,-1.149789548003907,False,True,False,False,7,6
+Random actions,600028,2,28,-1.3292074841800139,False,True,False,False,2,2
+Random actions,600028,3,4,-1.07,False,True,False,False,1,0
+Random actions,600028,4,10,-1.1400000000000001,False,True,False,False,0,0
+Random actions,600028,5,1,-1.01,False,True,False,False,1,0
+Random actions,600028,6,3,-1.03,False,True,False,False,2,1
+Random actions,600028,7,3,-1.04,False,True,False,False,1,0
+Random actions,600028,8,8,-1.0492074841800139,False,True,False,False,0,0
+Random actions,600028,9,89,-2.14214740901689,False,True,False,False,9,8
+Random actions,600029,0,6,-1.07,False,True,False,False,2,1
+Random actions,600029,1,10,-1.0859683097343666,False,True,False,False,0,0
+Random actions,600029,2,3,-1.03,False,True,False,False,2,1
+Random actions,600029,3,11,-1.1247303337537964,False,True,False,False,2,1
+Random actions,600029,4,33,-1.3525476974386865,False,True,False,False,7,6
+Random actions,600029,5,26,-1.28,False,True,False,False,5,4
+Random actions,600029,6,1,-1.01,False,True,False,False,1,0
+Random actions,600029,7,25,-1.2232859539568004,False,True,False,False,1,0
+Random actions,600029,8,5,-1.0547303337537965,False,True,False,False,3,2
+Random actions,600029,9,2,-1.02,False,True,False,False,1,0
+Random actions,600030,0,4,-1.04,False,True,False,False,2,1
+Random actions,600030,1,10,-1.1722213372174801,False,True,False,False,3,2
+Random actions,600030,2,2,-1.03,False,True,False,False,1,0
+Random actions,600030,3,71,-1.6983156267576924,False,True,False,False,10,10
+Random actions,600030,4,1,-1.01,False,True,False,False,1,0
+Random actions,600030,5,16,-1.1146649620651554,False,True,False,False,1,1
+Random actions,600030,6,10,-1.1722213372174801,False,True,False,False,3,2
+Random actions,600030,7,18,-1.22,False,True,False,False,4,3
+Random actions,600030,8,3,-1.03,False,True,False,False,0,0
+Random actions,600030,9,1,-1.01,False,True,False,False,1,0
+Random actions,600031,0,10,-1.1076276586291964,False,True,False,False,3,2
+Random actions,600031,1,1,-1.01,False,True,False,False,1,0
+Random actions,600031,2,1,-1.01,False,True,False,False,1,0
+Random actions,600031,3,8,-1.1373504116047948,False,True,False,False,0,0
+Random actions,600031,4,3,-1.03,False,True,False,False,1,0
+Random actions,600031,5,2,-1.03,False,True,False,False,1,0
+Random actions,600031,6,43,-1.4776276586291965,False,True,False,False,9,8
+Random actions,600031,7,4,-1.04,False,True,False,False,1,0
+Random actions,600031,8,4,-0.9926969115846487,False,True,False,False,1,1
+Random actions,600031,9,25,-1.489584850357431,False,True,False,False,7,6
+Random actions,600032,0,9,-1.091643495817904,False,True,False,False,2,1
+Random actions,600032,1,5,-1.051643495817904,False,True,False,False,1,0
+Random actions,600032,2,2,-1.02,False,True,False,False,1,0
+Random actions,600032,3,8,-1.034592564396843,False,True,False,False,2,1
+Random actions,600032,4,20,-1.211529731110629,False,True,False,False,5,4
+Random actions,600032,5,1,-1.01,False,True,False,False,1,0
+Random actions,600032,6,94,-1.8734664572491189,False,True,False,False,15,14
+Random actions,600032,7,7,-1.061643495817904,False,True,False,False,1,0
+Random actions,600032,8,6,-1.06,False,True,False,False,1,0
+Random actions,600032,9,4,-1.05,False,True,False,False,2,1
+Random actions,600033,0,7,-1.1732113734741478,False,True,False,False,0,0
+Random actions,600033,1,23,-1.2002427723146953,False,True,False,False,2,1
+Random actions,600033,2,35,-1.5384494259409953,False,True,False,False,8,8
+Random actions,600033,3,31,-1.2111511442614473,False,True,False,False,4,3
+Random actions,600033,4,5,-1.101709611939063,False,True,False,False,0,0
+Random actions,600033,5,25,-1.346419489898149,False,True,False,False,6,5
+Random actions,600033,6,19,-1.313211373474148,False,True,False,False,2,2
+Random actions,600033,7,2,-1.02,False,True,False,False,1,0
+Random actions,600033,8,79,-1.7611511442614476,False,True,False,False,15,15
+Random actions,600033,9,25,0.8785509857227346,True,False,False,False,7,7
+Random actions,600034,0,66,-1.822654075625592,False,True,False,False,14,13
+Random actions,600034,1,8,-1.1,False,True,False,False,1,0
+Random actions,600034,2,62,-1.7500000000000004,False,True,False,False,9,9
+Random actions,600034,3,2,-1.02,False,True,False,False,1,0
+Random actions,600034,4,4,-1.05,False,True,False,False,2,1
+Random actions,600034,5,7,-1.1254510958464252,False,True,False,False,1,0
+Random actions,600034,6,77,-1.8417072062382398,False,True,False,False,12,11
+Random actions,600034,7,12,-1.13,False,True,False,False,1,1
+Random actions,600034,8,5,-0.9917072062382395,False,True,False,False,0,0
+Random actions,600034,9,19,-1.165317749880079,False,True,False,False,5,4
+Random actions,600035,0,44,-1.4980225895002828,False,True,False,False,7,6
+Random actions,600035,1,11,-1.1400000000000001,False,True,False,False,3,2
+Random actions,600035,2,1,-1.01,False,True,False,False,1,0
+Random actions,600035,3,3,-1.0260633878803644,False,True,False,False,1,0
+Random actions,600035,4,11,-1.13,False,True,False,False,2,1
+Random actions,600035,5,1,-1.01,False,True,False,False,1,0
+Random actions,600035,6,8,-1.033208116424001,False,True,False,False,2,1
+Random actions,600035,7,3,-1.04,False,True,False,False,1,0
+Random actions,600035,8,5,-1.05,False,True,False,False,1,0
+Random actions,600035,9,10,-1.1570088883858243,False,True,False,False,1,1
+Random actions,600036,0,58,-1.5289860531566912,False,True,False,False,6,6
+Random actions,600036,1,31,-1.3449503434063093,False,True,False,False,7,6
+Random actions,600036,2,7,-1.0750641081135843,False,True,False,False,2,2
+Random actions,600036,3,3,-1.04,False,True,False,False,1,0
+Random actions,600036,4,28,-1.184185851381668,False,True,False,False,3,3
+Random actions,600036,5,31,-1.37,False,True,False,False,5,4
+Random actions,600036,6,14,-1.1750641081135842,False,True,False,False,0,0
+Random actions,600036,7,33,-1.2241858513816681,False,True,False,False,4,3
+Random actions,600036,8,12,-1.1450641081135842,False,True,False,False,0,0
+Random actions,600036,9,34,-1.3983034059335635,False,True,False,False,5,5
+Random actions,600037,0,10,-1.1635471934922124,False,True,False,False,1,1
+Random actions,600037,1,2,-1.03,False,True,False,False,1,0
+Random actions,600037,2,16,-1.1760514314926518,False,True,False,False,0,0
+Random actions,600037,3,6,-1.07,False,True,False,False,0,0
+Random actions,600037,4,2,-1.0160514314926516,False,True,False,False,0,0
+Random actions,600037,5,5,-1.08,False,True,False,False,0,0
+Random actions,600037,6,1,-1.01,False,True,False,False,1,0
+Random actions,600037,7,2,-1.02,False,True,False,False,1,0
+Random actions,600037,8,4,-1.0360514314926517,False,True,False,False,0,0
+Random actions,600037,9,3,-1.04,False,True,False,False,1,0
+Random actions,600038,0,9,-1.0545489041535747,False,True,False,False,1,1
+Random actions,600038,1,14,-1.15,False,True,False,False,1,0
+Random actions,600038,2,135,-2.5472029797791675,False,True,False,False,22,22
+Random actions,600038,3,9,-1.0645489041535747,False,True,False,False,1,0
+Random actions,600038,4,1,-1.01,False,True,False,False,1,0
+Random actions,600038,5,8,-1.1,False,True,False,False,1,0
+Random actions,600038,6,3,-1.04,False,True,False,False,1,0
+Random actions,600038,7,9,-1.082797207714119,False,True,False,False,2,1
+Random actions,600038,8,53,-1.6352161781619468,False,True,False,False,10,10
+Random actions,600038,9,8,-1.0700568823536376,False,True,False,False,1,0
+Random actions,600039,0,3,-1.03,False,True,False,False,1,0
+Random actions,600039,1,35,-1.4397492137463062,False,True,False,False,5,4
+Random actions,600039,2,4,-1.05,False,True,False,False,2,1
+Random actions,600039,3,1,-1.01,False,True,False,False,1,0
+Random actions,600039,4,4,-0.9467886265258522,False,True,False,False,1,0
+Random actions,600039,5,3,-1.03,False,True,False,False,0,0
+Random actions,600039,6,2,-1.02,False,True,False,False,1,0
+Random actions,600039,7,3,-1.04,False,True,False,False,1,0
+Random actions,600039,8,2,-1.03,False,True,False,False,1,0
+Random actions,600039,9,1,-1.01,False,True,False,False,1,0
+Random actions,600040,0,38,-1.3699785166991956,False,True,False,False,2,2
+Random actions,600040,1,17,-1.1625336356225806,False,True,False,False,4,3
+Random actions,600040,2,8,-1.09,False,True,False,False,1,0
+Random actions,600040,3,4,-1.05,False,True,False,False,1,0
+Random actions,600040,4,6,-1.06,False,True,False,False,1,1
+Random actions,600040,5,1,-1.01,False,True,False,False,1,0
+Random actions,600040,6,1,-1.01,False,True,False,False,1,0
+Random actions,600040,7,19,-1.23,False,True,False,False,2,2
+Random actions,600040,8,8,-1.0844376360259094,False,True,False,False,1,1
+Random actions,600040,9,1,-1.01,False,True,False,False,1,0
+Random actions,600041,0,10,-1.1676751938407128,False,True,False,False,2,1
+Random actions,600041,1,5,-1.014840704191691,False,True,False,False,1,1
+Random actions,600041,2,18,-1.2,False,True,False,False,2,2
+Random actions,600041,3,27,-1.383939937005052,False,True,False,False,1,1
+Random actions,600041,4,1,-1.01,False,True,False,False,1,0
+Random actions,600041,5,14,-1.16198680161722,False,True,False,False,2,2
+Random actions,600041,6,15,-1.17,False,True,False,False,3,2
+Random actions,600041,7,3,-1.03,False,True,False,False,2,1
+Random actions,600041,8,13,-1.1876751938407129,False,True,False,False,0,0
+Random actions,600041,9,1,-1.01,False,True,False,False,1,0
+Random actions,600042,0,3,-1.04,False,True,False,False,1,0
+Random actions,600042,1,4,-1.04,False,True,False,False,0,0
+Random actions,600042,2,27,-1.2030641112864322,False,True,False,False,6,5
+Random actions,600042,3,3,-1.04,False,True,False,False,0,0
+Random actions,600042,4,30,-1.5433706489973318,False,True,False,False,5,5
+Random actions,600042,5,1,-1.01,False,True,False,False,1,0
+Random actions,600042,6,4,-1.04,False,True,False,False,0,0
+Random actions,600042,7,39,-1.3741484870298943,False,True,False,False,3,3
+Random actions,600042,8,1,-1.01,False,True,False,False,1,0
+Random actions,600042,9,16,-1.18,False,True,False,False,4,3
+Random actions,600043,0,1,-1.01,False,True,False,False,1,0
+Random actions,600043,1,34,-1.3285830331035156,False,True,False,False,4,3
+Random actions,600043,2,7,-1.1012371087291073,False,True,False,False,3,2
+Random actions,600043,3,15,-1.1912371087291072,False,True,False,False,1,1
+Random actions,600043,4,92,-1.8580152119672202,False,True,False,False,16,16
+Random actions,600043,5,2,-1.02,False,True,False,False,0,0
+Random actions,600043,6,3,-1.0512371087291073,False,True,False,False,2,1
+Random actions,600043,7,2,-1.03,False,True,False,False,1,0
+Random actions,600043,8,2,-1.02,False,True,False,False,1,0
+Random actions,600043,9,11,-0.995580361382669,False,True,False,False,4,3
+Random actions,600044,0,2,-1.03,False,True,False,False,1,0
+Random actions,600044,1,1,-1.01,False,True,False,False,1,0
+Random actions,600044,2,6,-1.08,False,True,False,False,1,0
+Random actions,600044,3,6,-1.08,False,True,False,False,1,0
+Random actions,600044,4,10,-1.0298111559207797,False,True,False,False,1,0
+Random actions,600044,5,3,-1.05,False,True,False,False,1,0
+Random actions,600044,6,17,-1.1800270202637566,False,True,False,False,2,1
+Random actions,600044,7,11,-1.1200270202637566,False,True,False,False,1,0
+Random actions,600044,8,2,-1.02,False,True,False,False,1,0
+Random actions,600044,9,1,-1.01,False,True,False,False,1,0
+Random actions,600045,0,6,-1.097824854859472,False,True,False,False,2,1
+Random actions,600045,1,17,-1.22,False,True,False,False,2,1
+Random actions,600045,2,1,-1.01,False,True,False,False,1,0
+Random actions,600045,3,144,-2.7654671225025442,False,True,False,False,19,19
+Random actions,600045,4,13,-1.0831950223882825,False,True,False,False,1,1
+Random actions,600045,5,11,-1.157824854859472,False,True,False,False,1,0
+Random actions,600045,6,20,-1.2136291231821632,False,True,False,False,3,2
+Random actions,600045,7,23,-1.4278338666890125,False,True,False,False,4,3
+Random actions,600045,8,8,-1.0255690740668713,False,True,False,False,1,1
+Random actions,600045,9,26,-1.2231950223882826,False,True,False,False,3,2
+Random actions,600046,0,19,-1.221529442214889,False,True,False,False,1,0
+Random actions,600046,1,1,-1.01,False,True,False,False,1,0
+Random actions,600046,2,1,-1.01,False,True,False,False,1,0
+Random actions,600046,3,4,-1.0820813512821452,False,True,False,False,0,0
+Random actions,600046,4,29,-1.3290155361465519,False,True,False,False,3,2
+Random actions,600046,5,12,-1.1820813512821453,False,True,False,False,3,2
+Random actions,600046,6,10,-1.1520813512821453,False,True,False,False,1,0
+Random actions,600046,7,22,-1.221529442214889,False,True,False,False,2,2
+Random actions,600046,8,1,-1.01,False,True,False,False,1,0
+Random actions,600046,9,25,-1.2790155361465518,False,True,False,False,4,4
+Random actions,600047,0,9,-1.0919592016199182,False,True,False,False,3,3
+Random actions,600047,1,23,-1.2671447285436366,False,True,False,False,4,3
+Random actions,600047,2,13,-1.067326918413062,False,True,False,False,1,1
+Random actions,600047,3,7,-1.07,False,True,False,False,0,0
+Random actions,600047,4,1,-1.01,False,True,False,False,1,0
+Random actions,600047,5,24,-1.3,False,True,False,False,3,2
+Random actions,600047,6,7,-1.08,False,True,False,False,2,1
+Random actions,600047,7,2,-1.02,False,True,False,False,0,0
+Random actions,600047,8,5,-1.07,False,True,False,False,0,0
+Random actions,600047,9,49,-1.5754375223053971,False,True,False,False,6,5
+Random actions,600048,0,77,-1.9687937580374304,False,True,False,False,10,10
+Random actions,600048,1,2,-1.02,False,True,False,False,0,0
+Random actions,600048,2,3,0.97,True,False,False,False,0,0
+Random actions,600048,3,2,-1.02,False,True,False,False,0,0
+Random actions,600048,4,2,-1.02,False,True,False,False,1,0
+Random actions,600048,5,61,-2.008771247582707,False,True,False,False,13,13
+Random actions,600048,6,4,0.96,True,False,False,False,0,0
+Random actions,600048,7,1,0.99,True,False,False,False,0,0
+Random actions,600048,8,1,-1.01,False,True,False,False,1,0
+Random actions,600048,9,8,-1.08,False,True,False,False,1,1
+Random actions,600049,0,1,-1.01,False,True,False,False,1,0
+Random actions,600049,1,2,-1.03,False,True,False,False,1,0
+Random actions,600049,2,37,-1.3444681606315032,False,True,False,False,8,7
+Random actions,600049,3,11,-1.1400000000000001,False,True,False,False,3,2
+Random actions,600049,4,13,-1.1600000000000001,False,True,False,False,5,4
+Random actions,600049,5,60,-1.5705477127051233,False,True,False,False,11,10
+Random actions,600049,6,12,-1.2874606042740289,False,True,False,False,2,1
+Random actions,600049,7,5,-1.06,False,True,False,False,0,0
+Random actions,600049,8,71,-1.8500000000000005,False,True,False,False,10,9
+Random actions,600049,9,10,-1.0950746667442728,False,True,False,False,0,0
+Random actions,600050,0,34,-1.405448189629209,False,True,False,False,6,5
+Random actions,600050,1,1,-1.01,False,True,False,False,1,0
+Random actions,600050,2,15,-1.17,False,True,False,False,1,0
+Random actions,600050,3,7,-1.08,False,True,False,False,2,2
+Random actions,600050,4,21,-1.2106081200393506,False,True,False,False,2,1
+Random actions,600050,5,4,-1.04,False,True,False,False,0,0
+Random actions,600050,6,1,-1.01,False,True,False,False,1,0
+Random actions,600050,7,20,-1.2000000000000002,False,True,False,False,5,4
+Random actions,600050,8,16,-1.237435012936686,False,True,False,False,4,3
+Random actions,600050,9,18,-1.2,False,True,False,False,4,3
+Random actions,600051,0,28,-1.1945494644938728,False,True,False,False,7,7
+Random actions,600051,1,23,-1.3326730815869379,False,True,False,False,6,6
+Random actions,600051,2,28,-1.585306020619539,False,True,False,False,8,7
+Random actions,600051,3,8,-1.168110603892335,False,True,False,False,3,2
+Random actions,600051,4,2,-1.02,False,True,False,False,1,0
+Random actions,600051,5,17,-1.32356169973876,False,True,False,False,7,6
+Random actions,600051,6,68,-1.604847334509691,False,False,True,False,9,9
+Random actions,600051,7,1,-1.01,False,True,False,False,1,0
+Random actions,600051,8,2,-1.03,False,True,False,False,1,0
+Random actions,600051,9,8,-1.1,False,True,False,False,1,1
+Random actions,600052,0,4,1.0551302988308988,True,False,False,False,0,0
+Random actions,600052,1,9,-1.11,False,True,False,False,1,0
+Random actions,600052,2,3,-1.03,False,True,False,False,1,0
+Random actions,600052,3,2,-1.02,False,True,False,False,0,0
+Random actions,600052,4,6,-1.1,False,True,False,False,0,0
+Random actions,600052,5,4,-1.06,False,True,False,False,0,0
+Random actions,600052,6,2,-1.02,False,True,False,False,1,0
+Random actions,600052,7,3,-1.04,False,True,False,False,1,0
+Random actions,600052,8,1,-1.01,False,True,False,False,1,0
+Random actions,600052,9,10,-1.073663459206531,False,True,False,False,3,2
+Random actions,600053,0,1,-1.01,False,True,False,False,1,0
+Random actions,600053,1,1,-1.01,False,True,False,False,1,0
+Random actions,600053,2,2,-1.02,False,True,False,False,0,0
+Random actions,600053,3,1,-1.01,False,True,False,False,1,0
+Random actions,600053,4,3,-1.04,False,True,False,False,1,0
+Random actions,600053,5,50,-1.437807387344642,False,True,False,False,11,10
+Random actions,600053,6,12,-1.1400000000000001,False,True,False,False,3,2
+Random actions,600053,7,5,-1.05,False,True,False,False,0,0
+Random actions,600053,8,20,-1.23,False,True,False,False,1,1
+Random actions,600053,9,18,-1.1549534847701706,False,True,False,False,1,0
+Random actions,600054,0,33,-1.3863704600451938,False,True,False,False,8,8
+Random actions,600054,1,11,-1.0312401612142947,False,True,False,False,0,0
+Random actions,600054,2,2,-1.02,False,True,False,False,1,0
+Random actions,600054,3,2,-1.02,False,True,False,False,1,0
+Random actions,600054,4,2,-1.03,False,True,False,False,1,0
+Random actions,600054,5,73,-1.8626845410112913,False,True,False,False,13,12
+Random actions,600054,6,23,-1.314964265808686,False,True,False,False,3,2
+Random actions,600054,7,19,-1.2413029077925994,False,True,False,False,2,2
+Random actions,600054,8,5,-1.015399088334109,False,True,False,False,1,1
+Random actions,600054,9,27,-1.1945500564096394,False,True,False,False,6,5
+Random actions,600055,0,4,-1.05,False,True,False,False,1,0
+Random actions,600055,1,29,-1.274548904153575,False,True,False,False,4,3
+Random actions,600055,2,3,-1.04,False,True,False,False,1,0
+Random actions,600055,3,7,-1.0445489041535747,False,True,False,False,1,1
+Random actions,600055,4,73,-1.6798366204936657,False,True,False,False,11,10
+Random actions,600055,5,27,-1.34,False,True,False,False,2,2
+Random actions,600055,6,15,-1.17,False,True,False,False,2,1
+Random actions,600055,7,72,-1.6815462324327288,False,True,False,False,8,8
+Random actions,600055,8,73,-1.9022494950089963,False,True,False,False,9,9
+Random actions,600055,9,76,-1.600987764755113,False,True,False,False,14,13
+Random actions,600056,0,6,-1.0616965940664365,False,True,False,False,1,0
+Random actions,600056,1,17,-1.2016965940664366,False,True,False,False,2,2
+Random actions,600056,2,22,-1.2297097707589597,False,True,False,False,2,1
+Random actions,600056,3,16,-0.942174252922753,False,True,False,False,4,3
+Random actions,600056,4,10,-1.11,False,True,False,False,1,0
+Random actions,600056,5,6,-1.0124348505845506,False,True,False,False,0,0
+Random actions,600056,6,13,-1.1416965940664365,False,True,False,False,3,2
+Random actions,600056,7,27,-1.3297097707589596,False,True,False,False,1,1
+Random actions,600056,8,1,-1.01,False,True,False,False,1,0
+Random actions,600056,9,14,-1.1567607021800208,False,True,False,False,2,1
+Random actions,600057,0,14,-1.2191063899525456,False,True,False,False,4,3
+Random actions,600057,1,28,-1.36,False,True,False,False,2,2
+Random actions,600057,2,6,-1.0124348505845506,False,True,False,False,2,1
+Random actions,600057,3,7,-1.07,False,True,False,False,0,0
+Random actions,600057,4,3,-1.03,False,True,False,False,1,0
+Random actions,600057,5,7,-1.07,False,True,False,False,1,1
+Random actions,600057,6,1,-1.01,False,True,False,False,1,0
+Random actions,600057,7,6,-1.06,False,True,False,False,0,0
+Random actions,600057,8,3,-1.04,False,True,False,False,0,0
+Random actions,600057,9,12,-1.1024348505845507,False,True,False,False,1,0
+Random actions,600058,0,8,-1.1026344023709016,False,True,False,False,2,1
+Random actions,600058,1,10,-1.1226344023709016,False,True,False,False,2,1
+Random actions,600058,2,3,-1.05,False,True,False,False,1,0
+Random actions,600058,3,19,-1.1382500522591117,False,True,False,False,6,5
+Random actions,600058,4,35,-1.4004426649144701,False,True,False,False,7,6
+Random actions,600058,5,1,-1.01,False,True,False,False,1,0
+Random actions,600058,6,8,-1.0826344023709016,False,True,False,False,2,1
+Random actions,600058,7,7,-0.9882500522591116,False,True,False,False,1,0
+Random actions,600058,8,1,-1.01,False,True,False,False,1,0
+Random actions,600058,9,9,-1.1126344023709016,False,True,False,False,3,2
+Random actions,600059,0,55,-1.6872154629665648,False,True,False,False,6,5
+Random actions,600059,1,7,-1.09,False,True,False,False,1,0
+Random actions,600059,2,1,-1.01,False,True,False,False,1,0
+Random actions,600059,3,2,-1.02,False,True,False,False,1,0
+Random actions,600059,4,1,-1.01,False,True,False,False,1,0
+Random actions,600059,5,6,-1.07,False,True,False,False,1,1
+Random actions,600059,6,1,-1.01,False,True,False,False,1,0
+Random actions,600059,7,1,-1.01,False,True,False,False,1,0
+Random actions,600059,8,63,-1.7353677167931445,False,True,False,False,12,12
+Random actions,600059,9,5,-1.06,False,True,False,False,0,0
+Random actions,600060,0,8,-1.08,False,True,False,False,1,1
+Random actions,600060,1,45,-1.5198004482136493,False,True,False,False,5,4
+Random actions,600060,2,6,-1.06,False,True,False,False,0,0
+Random actions,600060,3,25,-1.269800448213649,False,True,False,False,1,1
+Random actions,600060,4,6,-1.06,False,True,False,False,1,1
+Random actions,600060,5,12,-1.082761747313739,False,True,False,False,2,1
+Random actions,600060,6,10,-1.1573030884153512,False,True,False,False,1,0
+Random actions,600060,7,2,-1.03,False,True,False,False,1,0
+Random actions,600060,8,13,-1.109800448213649,False,True,False,False,2,2
+Random actions,600060,9,1,-1.01,False,True,False,False,1,0
+Random actions,600061,0,28,-1.32,False,True,False,False,5,5
+Random actions,600061,1,1,-1.01,False,True,False,False,1,0
+Random actions,600061,2,62,-1.7300000000000004,False,True,False,False,14,13
+Random actions,600061,3,2,-1.02,False,True,False,False,1,0
+Random actions,600061,4,11,-1.095317749880079,False,True,False,False,3,2
+Random actions,600061,5,5,-1.1054510958464252,False,True,False,False,1,0
+Random actions,600061,6,23,-1.2484990898142385,False,True,False,False,5,4
+Random actions,600061,7,3,-1.04,False,True,False,False,1,0
+Random actions,600061,8,40,-1.323706140001169,False,True,False,False,11,10
+Random actions,600061,9,56,-1.5817072062382396,False,True,False,False,8,8
+Random actions,600062,0,1,-1.01,False,True,False,False,1,0
+Random actions,600062,1,49,0.43999999999999984,True,False,False,False,13,13
+Random actions,600062,2,3,-1.03,False,False,True,False,0,0
+Random actions,600062,3,2,0.98,True,False,False,False,0,0
+Random actions,600062,4,6,-1.06,False,True,False,False,2,1
+Random actions,600062,5,1,-1.01,False,True,False,False,1,0
+Random actions,600062,6,93,-2.375432020869569,False,True,False,False,12,12
+Random actions,600062,7,1,0.99,True,False,False,False,0,0
+Random actions,600062,8,1,-1.01,False,True,False,False,1,0
+Random actions,600062,9,26,-1.4128490599835974,False,True,False,False,3,3
+Random actions,600063,0,39,-1.5681646175523847,False,True,False,False,4,3
+Random actions,600063,1,11,-1.0266964317143012,False,True,False,False,2,1
+Random actions,600063,2,27,-1.3410351109384138,False,True,False,False,2,2
+Random actions,600063,3,1,-1.01,False,True,False,False,1,0
+Random actions,600063,4,24,-1.2525505501057406,False,True,False,False,2,1
+Random actions,600063,5,4,-1.04,False,True,False,False,1,0
+Random actions,600063,6,1,-1.01,False,True,False,False,1,0
+Random actions,600063,7,6,-1.08,False,True,False,False,1,0
+Random actions,600063,8,9,-1.0725170993382942,False,True,False,False,2,1
+Random actions,600063,9,1,-1.01,False,True,False,False,1,0
+Random actions,600064,0,19,-1.1348697011691011,False,True,False,False,2,1
+Random actions,600064,1,3,-1.03,False,True,False,False,0,0
+Random actions,600064,2,61,-1.7775651494154499,False,True,False,False,3,3
+Random actions,600064,3,18,-1.2987612274788622,False,True,False,False,4,3
+Random actions,600064,4,1,-1.01,False,True,False,False,1,0
+Random actions,600064,5,19,-1.0397394023382025,False,True,False,False,3,3
+Random actions,600064,6,45,-1.4007922993692812,False,True,False,False,10,9
+Random actions,600064,7,23,-1.3087612274788623,False,True,False,False,6,5
+Random actions,600064,8,49,-1.6018098363589066,False,True,False,False,7,6
+Random actions,600064,9,7,-1.08,False,True,False,False,1,0
+Random actions,600065,0,17,-1.266701670655903,False,True,False,False,3,2
+Random actions,600065,1,43,-1.5261700633736592,False,True,False,False,4,4
+Random actions,600065,2,2,-1.02,False,True,False,False,1,0
+Random actions,600065,3,90,-2.0888712815367896,False,True,False,False,17,17
+Random actions,600065,4,25,-1.3849821678196292,False,True,False,False,2,1
+Random actions,600065,5,10,-1.128871281536789,False,True,False,False,0,0
+Random actions,600065,6,18,-1.2567016706559029,False,True,False,False,1,1
+Random actions,600065,7,5,-1.0152464819066813,False,True,False,False,0,0
+Random actions,600065,8,22,-1.258871281536789,False,True,False,False,1,1
+Random actions,600065,9,10,-1.1,False,True,False,False,2,2
+Random actions,600066,0,1,-1.01,False,True,False,False,1,0
+Random actions,600066,1,92,-2.1818701128328315,False,True,False,False,17,16
+Random actions,600066,2,2,-1.03,False,True,False,False,1,0
+Random actions,600066,3,33,-1.4375651494154496,False,True,False,False,5,5
+Random actions,600066,4,1,-1.01,False,True,False,False,1,0
+Random actions,600066,5,4,-1.05,False,True,False,False,2,1
+Random actions,600066,6,1,-1.01,False,True,False,False,1,0
+Random actions,600066,7,3,-1.05,False,True,False,False,1,0
+Random actions,600066,8,16,-1.2288031368961607,False,True,False,False,1,1
+Random actions,600066,9,20,-1.193663459206531,False,True,False,False,3,3
+Random actions,600067,0,8,-1.11,False,True,False,False,1,0
+Random actions,600067,1,1,-1.01,False,True,False,False,1,0
+Random actions,600067,2,12,-1.1050746667442728,False,True,False,False,2,1
+Random actions,600067,3,3,-1.03,False,True,False,False,1,0
+Random actions,600067,4,1,-1.01,False,True,False,False,1,0
+Random actions,600067,5,11,-1.0878678050986732,False,True,False,False,1,0
+Random actions,600067,6,1,-1.01,False,True,False,False,1,0
+Random actions,600067,7,32,-1.3899333832604317,False,True,False,False,3,3
+Random actions,600067,8,101,-2.1800000000000006,False,True,False,False,15,15
+Random actions,600067,9,23,-1.3078678050986732,False,True,False,False,1,0
+Random actions,600068,0,23,-1.2340910113035783,False,True,False,False,4,3
+Random actions,600068,1,3,-1.03,False,True,False,False,1,0
+Random actions,600068,2,22,-1.26,False,True,False,False,1,1
+Random actions,600068,3,1,-1.01,False,True,False,False,1,0
+Random actions,600068,4,14,-1.1600000000000001,False,True,False,False,2,2
+Random actions,600068,5,3,-1.03,False,True,False,False,1,0
+Random actions,600068,6,1,-1.01,False,True,False,False,1,0
+Random actions,600068,7,12,-1.0685830331035155,False,True,False,False,3,2
+Random actions,600068,8,1,-1.01,False,True,False,False,1,0
+Random actions,600068,9,20,-1.1885830331035154,False,True,False,False,2,1
+Random actions,600069,0,4,-1.05,False,True,False,False,0,0
+Random actions,600069,1,4,-1.04,False,True,False,False,0,0
+Random actions,600069,2,2,-1.02,False,True,False,False,0,0
+Random actions,600069,3,2,-1.02,False,True,False,False,0,0
+Random actions,600069,4,5,-1.05,False,True,False,False,1,0
+Random actions,600069,5,1,-1.01,False,True,False,False,1,0
+Random actions,600069,6,30,-1.32,False,True,False,False,6,6
+Random actions,600069,7,8,-1.1,False,True,False,False,0,0
+Random actions,600069,8,2,-1.03,False,True,False,False,1,0
+Random actions,600069,9,5,-1.05,False,True,False,False,2,1
+Random actions,600070,0,72,-1.8300000000000003,False,True,False,False,18,17
+Random actions,600070,1,27,-1.3134589683828968,False,True,False,False,4,3
+Random actions,600070,2,7,-1.0327070966266403,False,True,False,False,2,1
+Random actions,600070,3,6,-1.0595103998755484,False,True,False,False,1,0
+Random actions,600070,4,97,-1.9266157188239061,False,True,False,False,12,12
+Random actions,600070,5,1,-1.01,False,True,False,False,1,0
+Random actions,600070,6,35,-1.4200000000000002,False,True,False,False,8,8
+Random actions,600070,7,1,-1.01,False,True,False,False,1,0
+Random actions,600070,8,1,-1.01,False,True,False,False,1,0
+Random actions,600070,9,50,-1.464088521158238,False,True,False,False,6,5
+Random actions,600071,0,1,-1.01,False,True,False,False,1,0
+Random actions,600071,1,6,-1.0609281856803485,False,True,False,False,0,0
+Random actions,600071,2,2,-1.03,False,True,False,False,1,0
+Random actions,600071,3,6,-1.0509281856803485,False,True,False,False,0,0
+Random actions,600071,4,8,-1.0709281856803485,False,True,False,False,1,0
+Random actions,600071,5,1,-1.01,False,True,False,False,1,0
+Random actions,600071,6,3,-1.03,False,True,False,False,0,0
+Random actions,600071,7,7,-1.1174494498942595,False,True,False,False,1,1
+Random actions,600071,8,23,-1.4046618311261545,False,True,False,False,5,5
+Random actions,600071,9,25,-1.2947683827664604,False,True,False,False,3,3
+Random actions,600072,0,1,-1.01,False,True,False,False,1,0
+Random actions,600072,1,31,-1.1835772530517044,False,True,False,False,4,3
+Random actions,600072,2,10,-1.0767192299054285,False,True,False,False,3,2
+Random actions,600072,3,34,-1.3064162328480022,False,True,False,False,8,8
+Random actions,600072,4,12,-1.0931395200397325,False,True,False,False,0,0
+Random actions,600072,5,7,-1.09,False,True,False,False,0,0
+Random actions,600072,6,5,-1.1440177767716486,False,True,False,False,3,2
+Random actions,600072,7,2,-1.02,False,True,False,False,1,0
+Random actions,600072,8,68,-2.0599525228379765,False,True,False,False,16,15
+Random actions,600072,9,23,-1.3115186557213785,False,True,False,False,8,7
+Random actions,600073,0,10,-1.082949068578939,False,True,False,False,0,0
+Random actions,600073,1,3,-1.03,False,True,False,False,1,0
+Random actions,600073,2,1,-1.01,False,True,False,False,1,0
+Random actions,600073,3,11,-1.14,False,True,False,False,1,0
+Random actions,600073,4,10,-1.0875008789497298,False,True,False,False,1,0
+Random actions,600073,5,7,-1.088356504182096,False,True,False,False,2,1
+Random actions,600073,6,10,-1.072949068578939,False,True,False,False,0,0
+Random actions,600073,7,4,-1.048356504182096,False,True,False,False,1,0
+Random actions,600073,8,11,-1.1149358918864158,False,True,False,False,0,0
+Random actions,600073,9,15,-1.1898862352927249,False,True,False,False,4,4
+Random actions,600074,0,5,-1.05,False,True,False,False,2,1
+Random actions,600074,1,1,-1.01,False,True,False,False,1,0
+Random actions,600074,2,40,-1.4847098779590862,False,True,False,False,4,3
+Random actions,600074,3,14,-1.2,False,True,False,False,1,0
+Random actions,600074,4,2,-1.03,False,True,False,False,1,0
+Random actions,600074,5,4,-1.06,False,True,False,False,1,0
+Random actions,600074,6,48,-1.554709877959086,False,True,False,False,6,5
+Random actions,600074,7,8,-1.09,False,True,False,False,1,0
+Random actions,600074,8,20,-1.25,False,True,False,False,3,2
+Random actions,600074,9,5,-1.054709877959086,False,True,False,False,0,0
+Random actions,600075,0,28,-1.3304329687643244,False,True,False,False,1,1
+Random actions,600075,1,2,-1.03,False,True,False,False,1,0
+Random actions,600075,2,11,-1.0958159409815011,False,True,False,False,4,3
+Random actions,600075,3,5,-1.0906225011578996,False,True,False,False,1,1
+Random actions,600075,4,4,-1.04,False,True,False,False,1,0
+Random actions,600075,5,1,-1.01,False,True,False,False,1,0
+Random actions,600075,6,7,-1.024558214181728,False,True,False,False,2,1
+Random actions,600075,7,21,-1.2104329687643243,False,True,False,False,3,3
+Random actions,600075,8,1,-1.01,False,True,False,False,1,0
+Random actions,600075,9,1,-1.01,False,True,False,False,1,0
+Random actions,600076,0,24,-1.1609330890494658,False,True,False,False,4,3
+Random actions,600076,1,18,-1.1668186600658406,False,True,False,False,1,1
+Random actions,600076,2,6,-1.07,False,True,False,False,1,1
+Random actions,600076,3,7,-1.0468186600658407,False,True,False,False,0,0
+Random actions,600076,4,6,-1.06,False,True,False,False,1,0
+Random actions,600076,5,10,-1.1260633878803645,False,True,False,False,1,1
+Random actions,600076,6,7,-1.08,False,True,False,False,1,0
+Random actions,600076,7,3,-1.03,False,True,False,False,0,0
+Random actions,600076,8,34,-1.4160633878803646,False,True,False,False,4,4
+Random actions,600076,9,12,-1.0567886265258521,False,True,False,False,3,2
+Random actions,600077,0,2,-1.02,False,True,False,False,1,0
+Random actions,600077,1,6,-1.1,False,True,False,False,1,0
+Random actions,600077,2,8,-1.1036105436418395,False,True,False,False,1,0
+Random actions,600077,3,5,-1.05,False,True,False,False,0,0
+Random actions,600077,4,24,-1.285290122040914,False,True,False,False,4,3
+Random actions,600077,5,2,-1.02,False,True,False,False,1,0
+Random actions,600077,6,4,-1.04,False,True,False,False,0,0
+Random actions,600077,7,2,-1.02,False,True,False,False,1,0
+Random actions,600077,8,12,-1.1400000000000001,False,True,False,False,1,1
+Random actions,600077,9,4,-1.04,False,True,False,False,1,0
+Random actions,600078,0,7,1.0251302988308988,True,False,False,False,1,1
+Random actions,600078,1,16,-1.2634206868918358,False,True,False,False,3,2
+Random actions,600078,2,13,-1.1934206868918358,False,True,False,False,3,2
+Random actions,600078,3,26,-1.2624348505845506,False,True,False,False,1,1
+Random actions,600078,4,1,-1.01,False,True,False,False,1,0
+Random actions,600078,5,28,-1.2448697011691012,False,True,False,False,3,3
+Random actions,600078,6,1,-1.01,False,True,False,False,1,0
+Random actions,600078,7,18,-1.22,False,True,False,False,1,0
+Random actions,600078,8,1,-1.01,False,True,False,False,1,0
+Random actions,600078,9,14,-1.1500000000000001,False,True,False,False,1,0
+Random actions,600079,0,56,-1.5678501625792554,False,True,False,False,4,4
+Random actions,600079,1,36,-1.527435012936686,False,True,False,False,5,5
+Random actions,600079,2,1,-1.01,False,True,False,False,1,0
+Random actions,600079,3,7,-1.0781732694548,False,True,False,False,0,0
+Random actions,600079,4,3,-1.0281732694548,False,True,False,False,1,0
+Random actions,600079,5,3,-1.04,False,True,False,False,1,0
+Random actions,600079,6,3,-1.0381732694548,False,True,False,False,0,0
+Random actions,600079,7,10,-1.11,False,True,False,False,2,2
+Random actions,600079,8,8,-1.1948873154979995,False,True,False,False,0,0
+Random actions,600079,9,2,-1.03,False,True,False,False,1,0
+Random actions,600080,0,1,-1.01,False,True,False,False,1,0
+Random actions,600080,1,3,-1.04,False,True,False,False,1,0
+Random actions,600080,2,6,-1.09,False,True,False,False,1,0
+Random actions,600080,3,1,-1.01,False,True,False,False,1,0
+Random actions,600080,4,9,-1.1,False,True,False,False,0,0
+Random actions,600080,5,1,-1.01,False,True,False,False,1,0
+Random actions,600080,6,15,-1.22,False,True,False,False,1,1
+Random actions,600080,7,7,-1.0269732368975708,False,True,False,False,2,1
+Random actions,600080,8,26,-1.32,False,True,False,False,5,5
+Random actions,600080,9,2,-1.02,False,True,False,False,1,0
+Random actions,600081,0,19,-1.214543567881299,False,True,False,False,2,1
+Random actions,600081,1,2,-1.03,False,True,False,False,1,0
+Random actions,600081,2,7,-1.074543567881299,False,True,False,False,1,1
+Random actions,600081,3,8,-1.0745496896788405,False,True,False,False,3,2
+Random actions,600081,4,9,-0.9843131516821723,False,True,False,False,0,0
+Random actions,600081,5,5,-1.06,False,True,False,False,1,0
+Random actions,600081,6,11,-1.15,False,True,False,False,1,1
+Random actions,600081,7,19,-1.1745496896788405,False,True,False,False,6,6
+Random actions,600081,8,1,-1.01,False,True,False,False,1,0
+Random actions,600081,9,1,-1.01,False,True,False,False,1,0
+Random actions,600082,0,13,-1.1600000000000001,False,True,False,False,5,4
+Random actions,600082,1,6,-1.07,False,True,False,False,0,0
+Random actions,600082,2,216,-3.258419166103746,False,True,False,False,36,36
+Random actions,600082,3,13,-1.15,False,True,False,False,4,3
+Random actions,600082,4,31,-1.3704896001244515,False,True,False,False,7,6
+Random actions,600082,5,2,-1.02,False,True,False,False,1,0
+Random actions,600082,6,1,-1.01,False,True,False,False,1,0
+Random actions,600082,7,16,-1.1800000000000002,False,True,False,False,3,3
+Random actions,600082,8,38,-1.346971614840192,False,True,False,False,6,6
+Random actions,600082,9,52,-1.6911426944954535,False,True,False,False,5,5
+Random actions,600083,0,3,-1.03,False,True,False,False,0,0
+Random actions,600083,1,19,-1.186796640464851,False,True,False,False,7,6
+Random actions,600083,2,1,-1.01,False,True,False,False,1,0
+Random actions,600083,3,26,-1.2937352568356613,False,True,False,False,6,5
+Random actions,600083,4,18,-1.1909611849406707,False,True,False,False,2,1
+Random actions,600083,5,6,-1.026796640464851,False,True,False,False,2,2
+Random actions,600083,6,43,-1.5100000000000002,False,True,False,False,6,6
+Random actions,600083,7,96,-2.1802158643429776,False,True,False,False,8,8
+Random actions,600083,8,10,-1.086796640464851,False,True,False,False,4,3
+Random actions,600083,9,3,-1.03,False,True,False,False,1,0
+Random actions,600084,0,17,-1.2122812388473014,False,True,False,False,3,2
+Random actions,600084,1,30,-1.3559446980538326,False,True,False,False,4,4
+Random actions,600084,2,81,-2.0021214156372866,False,True,False,False,9,8
+Random actions,600084,3,3,-1.03,False,True,False,False,1,0
+Random actions,600084,4,3,-1.04,False,True,False,False,0,0
+Random actions,600084,5,4,-1.04,False,True,False,False,1,0
+Random actions,600084,6,16,-1.0671509400164028,False,False,True,False,3,2
+Random actions,600084,7,1,-1.01,False,True,False,False,1,0
+Random actions,600084,8,38,-1.4300000000000002,False,True,False,False,5,5
+Random actions,600084,9,2,-1.02,False,True,False,False,0,0
+Random actions,600085,0,1,-1.01,False,True,False,False,1,0
+Random actions,600085,1,36,-1.4641645444758198,False,True,False,False,5,5
+Random actions,600085,2,5,-1.06,False,True,False,False,1,0
+Random actions,600085,3,5,-0.9470952383359639,False,True,False,False,2,1
+Random actions,600085,4,9,-1.12,False,True,False,False,1,0
+Random actions,600085,5,3,-1.05,False,True,False,False,1,0
+Random actions,600085,6,8,-1.1364964518524348,False,True,False,False,4,3
+Random actions,600085,7,12,-1.1641645444758195,False,True,False,False,2,1
+Random actions,600085,8,5,-1.0512502241473172,False,True,False,False,1,1
+Random actions,600085,9,7,-1.1041645444758197,False,True,False,False,2,1
+Random actions,600086,0,35,-1.418749775852683,False,True,False,False,4,4
+Random actions,600086,1,20,-1.2529143203285025,False,True,False,False,2,1
+Random actions,600086,2,6,-1.06,False,True,False,False,0,0
+Random actions,600086,3,65,-1.7200000000000002,False,True,False,False,9,8
+Random actions,600086,4,11,-1.12703870089991,False,True,False,False,2,2
+Random actions,600086,5,9,-1.072853902574471,False,True,False,False,1,0
+Random actions,600086,6,4,-1.05,False,True,False,False,1,0
+Random actions,600086,7,33,-1.38703870089991,False,True,False,False,6,6
+Random actions,600086,8,4,-1.05,False,True,False,False,1,0
+Random actions,600086,9,10,-1.1187497758526828,False,True,False,False,0,0
+Random actions,600087,0,13,-1.2346475835356636,False,True,False,False,3,2
+Random actions,600087,1,18,-1.208915624256538,False,True,False,False,1,0
+Random actions,600087,2,1,-1.01,False,True,False,False,1,0
+Random actions,600087,3,3,-1.04,False,True,False,False,1,0
+Random actions,600087,4,3,-1.03,False,True,False,False,0,0
+Random actions,600087,5,4,-1.0189156242565378,False,True,False,False,0,0
+Random actions,600087,6,1,-1.01,False,True,False,False,1,0
+Random actions,600087,7,61,-1.894837811855648,False,True,False,False,12,12
+Random actions,600087,8,5,-1.06,False,True,False,False,1,0
+Random actions,600087,9,28,-1.3030359736567538,False,True,False,False,1,1
+Random actions,600088,0,1,-1.01,False,True,False,False,1,0
+Random actions,600088,1,9,-1.15,False,True,False,False,0,0
+Random actions,600088,2,1,-1.01,False,True,False,False,1,0
+Random actions,600088,3,81,-1.8578785843627144,False,True,False,False,8,8
+Random actions,600088,4,14,-1.17,False,True,False,False,2,2
+Random actions,600088,5,28,-1.2478785843627138,False,True,False,False,4,3
+Random actions,600088,6,2,-1.03,False,True,False,False,1,0
+Random actions,600088,7,1,-1.01,False,True,False,False,1,0
+Random actions,600088,8,14,-1.19,False,True,False,False,2,1
+Random actions,600088,9,93,-2.1136105436418395,False,True,False,False,17,16
+Random actions,600089,0,5,-1.0325170993382942,False,True,False,False,0,0
+Random actions,600089,1,7,-1.0525505501057404,False,True,False,False,1,0
+Random actions,600089,2,1,-1.01,False,True,False,False,1,0
+Random actions,600089,3,24,-1.3785730531061027,False,True,False,False,6,5
+Random actions,600089,4,2,-1.03,False,True,False,False,1,0
+Random actions,600089,5,37,-1.3825170993382945,False,True,False,False,6,5
+Random actions,600089,6,34,-1.5085730531061028,False,True,False,False,6,5
+Random actions,600089,7,13,-1.15,False,True,False,False,3,3
+Random actions,600089,8,77,-1.9338599561539336,False,True,False,False,10,10
+Random actions,600089,9,3,-1.03,False,True,False,False,2,1
+Random actions,600090,0,22,-1.1877249726254648,False,True,False,False,3,3
+Random actions,600090,1,6,-1.0948144730762817,False,True,False,False,3,2
+Random actions,600090,2,4,-1.0536105436418395,False,True,False,False,0,0
+Random actions,600090,3,6,-1.07,False,True,False,False,0,0
+Random actions,600090,4,22,-1.1478785843627137,False,True,False,False,4,3
+Random actions,600090,5,1,-1.01,False,True,False,False,1,0
+Random actions,600090,6,4,-1.04,False,True,False,False,0,0
+Random actions,600090,7,28,-1.2789629601061758,False,True,False,False,4,4
+Random actions,600090,8,4,-1.05,False,True,False,False,0,0
+Random actions,600090,9,26,-1.305290122040914,False,True,False,False,4,3
+Random actions,600091,0,1,-1.01,False,True,False,False,1,0
+Random actions,600091,1,7,-0.9993777232591997,False,True,False,False,3,2
+Random actions,600091,2,3,-1.03,False,True,False,False,1,0
+Random actions,600091,3,3,-1.04,False,True,False,False,1,0
+Random actions,600091,4,4,-1.0209281856803485,False,True,False,False,0,0
+Random actions,600091,5,2,-1.03,False,True,False,False,1,0
+Random actions,600091,6,3,-1.05,False,True,False,False,1,0
+Random actions,600091,7,8,-1.09,False,True,False,False,1,0
+Random actions,600091,8,16,-1.17,False,True,False,False,2,2
+Random actions,600091,9,48,-1.5447683827664607,False,True,False,False,5,5
+Random actions,600092,0,3,-0.993750160753651,False,True,False,False,0,0
+Random actions,600092,1,4,-1.04,False,True,False,False,0,0
+Random actions,600092,2,4,-1.05,False,True,False,False,1,0
+Random actions,600092,3,2,-1.02,False,True,False,False,1,0
+Random actions,600092,4,7,-1.0610236179143502,False,True,False,False,1,0
+Random actions,600092,5,64,-1.6571962926034955,False,True,False,False,9,9
+Random actions,600092,6,19,-1.212357732356929,False,True,False,False,2,2
+Random actions,600092,7,7,-1.1179076248597555,False,True,False,False,1,0
+Random actions,600092,8,82,-1.9721375554554759,False,True,False,False,12,11
+Random actions,600092,9,1,-1.01,False,True,False,False,1,0
+Random actions,600093,0,4,-1.04,False,True,False,False,1,0
+Random actions,600093,1,8,0.91,True,False,False,False,1,1
+Random actions,600093,2,1,-1.01,False,True,False,False,1,0
+Random actions,600093,3,20,-1.239702129984182,False,True,False,False,1,1
+Random actions,600093,4,1,0.99,True,False,False,False,0,0
+Random actions,600093,5,1,0.99,True,False,False,False,0,0
+Random actions,600093,6,3,-1.03,False,False,True,False,1,0
+Random actions,600093,7,1,-1.01,False,True,False,False,1,0
+Random actions,600093,8,52,-1.685130298830899,False,True,False,False,4,4
+Random actions,600093,9,1,-1.01,False,True,False,False,1,0
+Random actions,600094,0,2,-1.02,False,True,False,False,1,0
+Random actions,600094,1,15,-1.15,False,True,False,False,4,3
+Random actions,600094,2,16,-1.17,False,True,False,False,2,2
+Random actions,600094,3,1,-1.01,False,True,False,False,1,0
+Random actions,600094,4,25,-1.2860633878803647,False,True,False,False,4,3
+Random actions,600094,5,2,-1.02,False,True,False,False,1,0
+Random actions,600094,6,9,-1.11,False,True,False,False,1,1
+Random actions,600094,7,4,-1.04,False,True,False,False,1,0
+Random actions,600094,8,1,-1.01,False,True,False,False,1,0
+Random actions,600094,9,11,-1.1260633878803645,False,True,False,False,2,1
+Random actions,600095,0,5,-1.07,False,True,False,False,1,0
+Random actions,600095,1,13,-1.15,False,True,False,False,1,1
+Random actions,600095,2,12,-1.1433803510900105,False,True,False,False,1,1
+Random actions,600095,3,1,-1.01,False,True,False,False,1,0
+Random actions,600095,4,1,-1.01,False,True,False,False,1,0
+Random actions,600095,5,21,-1.2892762243682223,False,True,False,False,1,1
+Random actions,600095,6,36,-1.4433803510900105,False,True,False,False,5,5
+Random actions,600095,7,2,-1.02,False,True,False,False,1,0
+Random actions,600095,8,5,-1.06,False,True,False,False,0,0
+Random actions,600095,9,1,-1.01,False,True,False,False,1,0
+Random actions,600096,0,22,-1.29,False,True,False,False,1,1
+Random actions,600096,1,1,-1.01,False,True,False,False,1,0
+Random actions,600096,2,6,-1.07,False,True,False,False,1,0
+Random actions,600096,3,12,-1.1358947718841428,False,True,False,False,6,5
+Random actions,600096,4,16,-1.18,False,True,False,False,0,0
+Random actions,600096,5,16,-0.9435761516576352,False,True,False,False,2,2
+Random actions,600096,6,5,-1.05,False,True,False,False,0,0
+Random actions,600096,7,31,-1.434848440542207,False,True,False,False,6,5
+Random actions,600096,8,5,-1.0974134276055212,False,True,False,False,1,1
+Random actions,600096,9,10,-1.12,False,True,False,False,1,0
+Random actions,600097,0,5,-1.05,False,True,False,False,1,0
+Random actions,600097,1,1,-1.01,False,True,False,False,1,0
+Random actions,600097,2,3,-1.04,False,True,False,False,1,0
+Random actions,600097,3,13,-1.1400000000000001,False,True,False,False,0,0
+Random actions,600097,4,4,-1.0082291640810228,False,True,False,False,1,0
+Random actions,600097,5,1,-1.01,False,True,False,False,1,0
+Random actions,600097,6,16,-1.0998097716800161,False,True,False,False,1,1
+Random actions,600097,7,10,-1.0782291640810229,False,True,False,False,3,2
+Random actions,600097,8,25,-1.3071460974255291,False,True,False,False,6,5
+Random actions,600097,9,76,-1.7598097716800167,False,True,False,False,10,10
+Random actions,600098,0,6,-1.06,False,True,False,False,1,0
+Random actions,600098,1,9,-1.0593774988421003,False,True,False,False,1,1
+Random actions,600098,2,3,-1.04,False,True,False,False,1,0
+Random actions,600098,3,4,-1.05,False,True,False,False,1,0
+Random actions,600098,4,5,-1.1014948408487326,False,True,False,False,1,0
+Random actions,600098,5,8,-1.11,False,True,False,False,1,0
+Random actions,600098,6,5,-1.07,False,True,False,False,1,0
+Random actions,600098,7,1,-1.01,False,True,False,False,1,0
+Random actions,600098,8,1,-1.01,False,True,False,False,1,0
+Random actions,600098,9,21,-1.2851159177123497,False,True,False,False,6,5
+Random actions,600099,0,5,-1.0327802352831938,False,True,False,False,1,0
+Random actions,600099,1,109,-2.1078740040842106,False,True,False,False,16,16
+Random actions,600099,2,105,-2.1722583541960008,False,True,False,False,11,10
+Random actions,600099,3,52,-1.4206143294446918,False,True,False,False,7,6
+Random actions,600099,4,1,-1.01,False,True,False,False,1,0
+Random actions,600099,5,76,-1.8500666167395687,False,True,False,False,14,13
+Random actions,600099,6,50,-1.621250793068305,False,True,False,False,3,3
+Random actions,600099,7,10,-1.092780235283194,False,True,False,False,1,1
+Random actions,600099,8,7,-1.09,False,True,False,False,0,0
+Random actions,600099,9,5,-1.0712507930683048,False,True,False,False,0,0

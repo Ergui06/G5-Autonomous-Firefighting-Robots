@@ -1,0 +1,4 @@
+Algorithm,Original (%),Trained 7D (%),Enhanced 25D (%),Overall improvement (pp),Observation improvement (pp)
+DQN,56.0,63.0,99.0,43.0,36.0
+QR-DQN,52.0,59.0,99.0,47.0,40.0
+PPO,95.0,97.0,94.0,-1.0,-3.0

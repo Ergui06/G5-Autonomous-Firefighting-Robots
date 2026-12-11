@@ -1,0 +1,275 @@
+[
+  {
+    "controller": "DQN | Original",
+    "algorithm": "DQN",
+    "version": "Original",
+    "dimensions": 7,
+    "configuration": {
+      "learning_rate": 0.0001,
+      "buffer_size": 1000000,
+      "learning_starts": 100,
+      "batch_size": 32,
+      "tau": 1.0,
+      "gamma": 0.99,
+      "train_freq": 4,
+      "gradient_steps": 1,
+      "target_update_interval": 10000,
+      "exploration_fraction": 0.5,
+      "exploration_initial_eps": 1.0,
+      "exploration_final_eps": 0.05,
+      "max_grad_norm": 10.0
+    },
+    "policy_kwargs": {
+      "net_arch": [
+        64,
+        64
+      ]
+    },
+    "weights_sha256": "4ddb114ae58c3eed99d90d2523e098845a84361051148c2d23c0c657f6e1157e",
+    "additional_dynamic_training": 0
+  },
+  {
+    "controller": "DQN | Trained 7D",
+    "algorithm": "DQN",
+    "version": "Trained 7D",
+    "dimensions": 7,
+    "configuration": {
+      "learning_rate": 3e-05,
+      "buffer_size": 1000000,
+      "learning_starts": 100,
+      "batch_size": 32,
+      "tau": 1.0,
+      "gamma": 0.99,
+      "train_freq": 4,
+      "gradient_steps": 1,
+      "target_update_interval": 500,
+      "exploration_fraction": 0.5,
+      "exploration_initial_eps": 0.05,
+      "exploration_final_eps": 0.05,
+      "max_grad_norm": 10.0
+    },
+    "policy_kwargs": {
+      "net_arch": [
+        64,
+        64
+      ]
+    },
+    "weights_sha256": "86b5d58e67de12769ec132e2e9981ac32e35216536b51c0eb25ffbd88832d0e6",
+    "additional_dynamic_training": 60000
+  },
+  {
+    "controller": "DQN | Enhanced 25D",
+    "algorithm": "DQN",
+    "version": "Enhanced 25D",
+    "dimensions": 25,
+    "configuration": {
+      "learning_rate": 3e-05,
+      "buffer_size": 1000000,
+      "learning_starts": 100,
+      "batch_size": 32,
+      "tau": 1.0,
+      "gamma": 0.99,
+      "train_freq": 4,
+      "gradient_steps": 1,
+      "target_update_interval": 500,
+      "exploration_fraction": 0.5,
+      "exploration_initial_eps": 0.05,
+      "exploration_final_eps": 0.05,
+      "max_grad_norm": 10.0
+    },
+    "policy_kwargs": {
+      "net_arch": [
+        64,
+        64
+      ]
+    },
+    "weights_sha256": "32923edcf2512f50c712593cd3ab7888c5833c3b6b7a8fb0d016aef584d84348",
+    "additional_dynamic_training": 60000
+  },
+  {
+    "controller": "QR-DQN | Original",
+    "algorithm": "QR-DQN",
+    "version": "Original",
+    "dimensions": 7,
+    "configuration": {
+      "learning_rate": 0.0001,
+      "buffer_size": 1000000,
+      "learning_starts": 100,
+      "batch_size": 32,
+      "tau": 1.0,
+      "gamma": 0.99,
+      "train_freq": 4,
+      "gradient_steps": 1,
+      "target_update_interval": 10000,
+      "exploration_fraction": 0.5,
+      "exploration_initial_eps": 1.0,
+      "exploration_final_eps": 0.05,
+      "max_grad_norm": 10.0
+    },
+    "policy_kwargs": {
+      "net_arch": [
+        64,
+        64
+      ],
+      "n_quantiles": 50
+    },
+    "weights_sha256": "91805ca754be81035a0b06fe89bc2da2a8b3ce231c593aa492818d24920be78b",
+    "additional_dynamic_training": 0
+  },
+  {
+    "controller": "QR-DQN | Trained 7D",
+    "algorithm": "QR-DQN",
+    "version": "Trained 7D",
+    "dimensions": 7,
+    "configuration": {
+      "learning_rate": 3e-05,
+      "buffer_size": 1000000,
+      "learning_starts": 100,
+      "batch_size": 32,
+      "tau": 1.0,
+      "gamma": 0.99,
+      "train_freq": 4,
+      "gradient_steps": 1,
+      "target_update_interval": 500,
+      "exploration_fraction": 0.5,
+      "exploration_initial_eps": 0.05,
+      "exploration_final_eps": 0.05,
+      "max_grad_norm": 10.0
+    },
+    "policy_kwargs": {
+      "net_arch": [
+        64,
+        64
+      ],
+      "n_quantiles": 50
+    },
+    "weights_sha256": "096fdcecf17599da8a9d12d859f605d835fd94d494792e028002e8e58e1a6ffa",
+    "additional_dynamic_training": 60000
+  },
+  {
+    "controller": "QR-DQN | Enhanced 25D",
+    "algorithm": "QR-DQN",
+    "version": "Enhanced 25D",
+    "dimensions": 25,
+    "configuration": {
+      "learning_rate": 3e-05,
+      "buffer_size": 1000000,
+      "learning_starts": 100,
+      "batch_size": 32,
+      "tau": 1.0,
+      "gamma": 0.99,
+      "train_freq": 4,
+      "gradient_steps": 1,
+      "target_update_interval": 500,
+      "exploration_fraction": 0.5,
+      "exploration_initial_eps": 0.05,
+      "exploration_final_eps": 0.05,
+      "max_grad_norm": 10.0
+    },
+    "policy_kwargs": {
+      "net_arch": [
+        64,
+        64
+      ],
+      "n_quantiles": 50
+    },
+    "weights_sha256": "92e20ae2e690c6467bc636ae38f85b1414663b539b4da41aa85a9f7b143b43e3",
+    "additional_dynamic_training": 60000
+  },
+  {
+    "controller": "PPO | Original",
+    "algorithm": "PPO",
+    "version": "Original",
+    "dimensions": 7,
+    "configuration": {
+      "learning_rate": 0.0003,
+      "n_steps": 1000,
+      "batch_size": 50,
+      "n_epochs": 10,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_range": 0.2,
+      "ent_coef": 0.0,
+      "vf_coef": 0.5,
+      "max_grad_norm": 0.5
+    },
+    "policy_kwargs": {
+      "net_arch": {
+        "pi": [
+          64,
+          64
+        ],
+        "vf": [
+          64,
+          64
+        ]
+      }
+    },
+    "weights_sha256": "5c54fa2d9495c0bbdc47d97a5ea225a197e23721deb762c88a8b9a3d00a35399",
+    "additional_dynamic_training": 0
+  },
+  {
+    "controller": "PPO | Trained 7D",
+    "algorithm": "PPO",
+    "version": "Trained 7D",
+    "dimensions": 7,
+    "configuration": {
+      "learning_rate": 0.0003,
+      "n_steps": 1000,
+      "batch_size": 50,
+      "n_epochs": 10,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_range": 0.2,
+      "ent_coef": 0.0,
+      "vf_coef": 0.5,
+      "max_grad_norm": 0.5
+    },
+    "policy_kwargs": {
+      "net_arch": {
+        "pi": [
+          64,
+          64
+        ],
+        "vf": [
+          64,
+          64
+        ]
+      }
+    },
+    "weights_sha256": "c1a9ee8765ca12b7635e2d4b3cc99a6a0039454a7ce8f05e5f2195e9a87f0558",
+    "additional_dynamic_training": 60000
+  },
+  {
+    "controller": "PPO | Enhanced 25D",
+    "algorithm": "PPO",
+    "version": "Enhanced 25D",
+    "dimensions": 25,
+    "configuration": {
+      "learning_rate": 0.0003,
+      "n_steps": 1000,
+      "batch_size": 50,
+      "n_epochs": 10,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_range": 0.2,
+      "ent_coef": 0.0,
+      "vf_coef": 0.5,
+      "max_grad_norm": 0.5
+    },
+    "policy_kwargs": {
+      "net_arch": {
+        "pi": [
+          64,
+          64
+        ],
+        "vf": [
+          64,
+          64
+        ]
+      }
+    },
+    "weights_sha256": "e817e420c24637f8ba3fe6bfcbd70c984ded5191704a283faa918d9c94276967",
+    "additional_dynamic_training": 60000
+  }
+]

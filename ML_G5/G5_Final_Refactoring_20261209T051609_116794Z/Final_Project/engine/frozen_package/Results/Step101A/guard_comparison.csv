@@ -1,0 +1,5 @@
+Dataset,Controller,Success (%),Timeout rooms,Mean actions,Mean actions (success),Mean return,Mean blocked moves,Mean ineffective extinguish,Spread onto robot,Rooms with reversal
+Step94,Original Guard,100.0,0,21.78,21.78,1.146797100024819,0.0,0.0,0,8
+Step94,Corrected Guard,100.0,0,21.78,21.78,1.146797100024819,0.0,0.0,0,8
+Step99B,Original Guard,100.0,0,24.87,24.87,1.13639217941562,0.0,0.0,3,12
+Step99B,Corrected Guard,100.0,0,24.87,24.87,1.13639217941562,0.0,0.0,3,12

@@ -1,0 +1,10 @@
+{
+  "replay_signature": "bcaf2356c98debab35d601233fe9a1bb8fa442feb2d81ba1b9a45a55be4fdbbd",
+  "file": "diagnostic_replay_even.mp4",
+  "fps": 4,
+  "sha256": "9f0605faa2faa7b29a3fb05db859415cecadecd48a149ad9b4ef6282a4ad1f48",
+  "bytes": 289912,
+  "html_sha256": "9a7b7a207bedefc4dd88cc41f1569e70dfe308fcda048aef235247b4c391ae6b",
+  "scope": "Recorded grid actions, no fire spread or physical-time simulation.",
+  "conversion_note": "Step68: saved GIF converted to even-sized MP4; original GIF retained."
+}

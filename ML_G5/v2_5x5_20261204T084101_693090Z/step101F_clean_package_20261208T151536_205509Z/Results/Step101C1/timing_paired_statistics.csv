@@ -1,0 +1,28 @@
+Controller,Condition,Matched rooms,Normal success (%),Stress success (%),Change (pp),Both success,Stress only success,Normal only success,Both timeout,Exact McNemar p,Holm adjusted p,Significant at 0.05
+DQN | Trained 7D,Early accurate,100,63.0,60.0,-3.0000000000000027,60,0,3,37,0.25,1.0,False
+DQN | Enhanced 25D,Early accurate,100,100.0,100.0,0.0,100,0,0,0,1.0,1.0,False
+QR-DQN | Trained 7D,Early accurate,100,65.0,61.0,-4.0000000000000036,61,0,4,35,0.125,1.0,False
+QR-DQN | Enhanced 25D,Early accurate,100,96.0,95.0,-1.0000000000000009,92,3,4,1,1.0,1.0,False
+PPO | Trained 7D,Early accurate,100,97.0,94.0,-3.0000000000000027,94,0,3,3,0.25,1.0,False
+PPO | Enhanced 25D,Early accurate,100,97.0,97.0,0.0,97,0,0,3,1.0,1.0,False
+Guard-only (corrected),Early accurate,100,100.0,100.0,0.0,100,0,0,0,1.0,1.0,False
+DQN | Enhanced 25D,Early outdated,100,100.0,100.0,0.0,100,0,0,0,1.0,1.0,False
+QR-DQN | Enhanced 25D,Early outdated,100,96.0,96.0,0.0,93,3,3,1,1.0,1.0,False
+PPO | Enhanced 25D,Early outdated,100,97.0,97.0,0.0,97,0,0,3,1.0,1.0,False
+DQN | Trained 7D,Late accurate,100,63.0,64.0,1.0000000000000009,63,1,0,36,1.0,1.0,False
+DQN | Enhanced 25D,Late accurate,100,100.0,100.0,0.0,100,0,0,0,1.0,1.0,False
+QR-DQN | Trained 7D,Late accurate,100,65.0,66.0,1.0000000000000009,64,2,1,33,1.0,1.0,False
+QR-DQN | Enhanced 25D,Late accurate,100,96.0,98.0,2.0000000000000018,95,3,1,1,0.625,1.0,False
+PPO | Trained 7D,Late accurate,100,97.0,98.0,1.0000000000000009,97,1,0,2,1.0,1.0,False
+PPO | Enhanced 25D,Late accurate,100,97.0,97.0,0.0,97,0,0,3,1.0,1.0,False
+Guard-only (corrected),Late accurate,100,100.0,100.0,0.0,100,0,0,0,1.0,1.0,False
+DQN | Enhanced 25D,Late outdated,100,100.0,100.0,0.0,100,0,0,0,1.0,1.0,False
+QR-DQN | Enhanced 25D,Late outdated,100,96.0,98.0,2.0000000000000018,95,3,1,1,0.625,1.0,False
+PPO | Enhanced 25D,Late outdated,100,97.0,97.0,0.0,97,0,0,3,1.0,1.0,False
+DQN | Trained 7D,No spread,100,63.0,57.99999999999999,-5.000000000000004,56,2,7,35,0.1796875,1.0,False
+DQN | Enhanced 25D,No spread,100,100.0,100.0,0.0,100,0,0,0,1.0,1.0,False
+QR-DQN | Trained 7D,No spread,100,65.0,59.0,-6.000000000000005,57,2,8,33,0.109375,1.0,False
+QR-DQN | Enhanced 25D,No spread,100,96.0,98.0,2.0000000000000018,95,3,1,1,0.625,1.0,False
+PPO | Trained 7D,No spread,100,97.0,98.0,1.0000000000000009,97,1,0,2,1.0,1.0,False
+PPO | Enhanced 25D,No spread,100,97.0,97.0,0.0,97,0,0,3,1.0,1.0,False
+Guard-only (corrected),No spread,100,100.0,100.0,0.0,100,0,0,0,1.0,1.0,False

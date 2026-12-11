@@ -1,0 +1,13 @@
+Controller,Episodes,Matched,Success (%)
+DQN | Original,100,100,56.00000000000001
+DQN | Trained 7D,100,100,63.0
+DQN | Enhanced 25D,100,100,99.0
+QR-DQN | Original,100,100,52.0
+QR-DQN | Trained 7D,100,100,59.0
+QR-DQN | Enhanced 25D,100,100,99.0
+PPO | Original,100,100,95.0
+PPO | Trained 7D,100,100,97.0
+PPO | Enhanced 25D,100,100,94.0
+Guard-only,100,100,100.0
+Guard-only (corrected),100,100,100.0
+DQN | Fire-Time 14D,50,50,84.0

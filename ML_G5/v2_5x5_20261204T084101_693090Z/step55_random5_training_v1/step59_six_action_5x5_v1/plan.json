@@ -1,0 +1,104 @@
+{
+  "environment": {
+    "rows": 5,
+    "cols": 5,
+    "cabinets": 3,
+    "max_actions": 100
+  },
+  "actions": 6,
+  "observations": 7,
+  "budget": 150000,
+  "seed": 42,
+  "check_every": 10000,
+  "specifications": {
+    "DQN": {
+      "learning_settings": {
+        "learning_rate": 0.0001,
+        "buffer_size": 1000000,
+        "learning_starts": 100,
+        "batch_size": 32,
+        "tau": 1.0,
+        "gamma": 0.99,
+        "train_freq": 4,
+        "gradient_steps": 1,
+        "target_update_interval": 10000,
+        "exploration_fraction": 0.5,
+        "exploration_initial_eps": 1.0,
+        "exploration_final_eps": 0.05,
+        "max_grad_norm": 10.0
+      },
+      "policy_kwargs": {
+        "net_arch": [
+          64,
+          64
+        ]
+      }
+    },
+    "QR-DQN": {
+      "learning_settings": {
+        "learning_rate": 0.0001,
+        "buffer_size": 1000000,
+        "learning_starts": 100,
+        "batch_size": 32,
+        "tau": 1.0,
+        "gamma": 0.99,
+        "train_freq": 4,
+        "gradient_steps": 1,
+        "target_update_interval": 10000,
+        "exploration_fraction": 0.5,
+        "exploration_initial_eps": 1.0,
+        "exploration_final_eps": 0.05,
+        "max_grad_norm": 10.0
+      },
+      "policy_kwargs": {
+        "net_arch": [
+          64,
+          64
+        ],
+        "n_quantiles": 50
+      }
+    },
+    "PPO": {
+      "learning_settings": {
+        "learning_rate": 0.0003,
+        "n_steps": 1000,
+        "batch_size": 50,
+        "n_epochs": 10,
+        "gamma": 0.99,
+        "gae_lambda": 0.95,
+        "clip_range": 0.2,
+        "ent_coef": 0.0,
+        "vf_coef": 0.5,
+        "max_grad_norm": 0.5
+      },
+      "policy_kwargs": {
+        "net_arch": {
+          "pi": [
+            64,
+            64
+          ],
+          "vf": [
+            64,
+            64
+          ]
+        }
+      }
+    }
+  },
+  "base_plan_signature": "e18ed18b0b14a8f20f3b58a028b5c27b042908722aaed9616a122e925ea9fe26",
+  "pilot_plan_signature": "bdb7dbf24eb242714c749df73e3a4a49308b367f7bb9cd567b4aeeef869d90c1",
+  "base_test_signature": "0bbc1930087fcc4a799bc8d132bf0e08b0e945a0887d2f2cd4ad574b41d2aa92",
+  "ppo_source": {
+    "folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step55_random5_training_v1/step58_backward_ppo_pilot_v1",
+    "weights_sha256": "39255f576fe4b98af33cc353a1a3ea69d29053d99c0d0981af586a957ac025dd",
+    "selected": {
+      "step": 150000,
+      "phase": "checkpoint",
+      "success_count": 47,
+      "mean_return": 1.1608881248325396
+    }
+  },
+  "helpers_sha256": "c641449ec3bc00adcf786257389053c976aa57bf863a7265052b443a6b6439ff",
+  "scope": "DQN/QR-DQN are fresh six-action runs; PPO six-action reused. One training seed per algorithm, no safety guard. Original test cases are development comparison cases now.",
+  "adoption": "Undecided; complete the small-map comparison before expansion or formal proposal revision."
+}

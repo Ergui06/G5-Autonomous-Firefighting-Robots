@@ -1,0 +1,103 @@
+{
+  "configuration": {
+    "environment": {
+      "rows": 10,
+      "cols": 30,
+      "cabinets": 36,
+      "max_actions": 600
+    },
+    "environment_class": "DynamicFireEnv94",
+    "action_names": [
+      "forward",
+      "turn_left",
+      "turn_right",
+      "stop",
+      "extinguish",
+      "backward"
+    ],
+    "action_space": 6,
+    "observation_shape": [
+      7
+    ],
+    "time_cost": 0.01,
+    "success_reward": 1.0,
+    "ineffective_cost": 0.01,
+    "max_distance": 30.364452901377952,
+    "max_steps": 600
+  },
+  "passed": 14,
+  "failed": 0,
+  "tests": [
+    {
+      "Test": "01 Normal extinguish success",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    },
+    {
+      "Test": "02 Success at action 600",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    },
+    {
+      "Test": "03 Timeout at action 600",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    },
+    {
+      "Test": "04 Wall blocks movement without termination",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    },
+    {
+      "Test": "05 Cabinet blocks movement without termination",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    },
+    {
+      "Test": "06 Forward into fire is blocked",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    },
+    {
+      "Test": "07 Backward into fire is blocked",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    },
+    {
+      "Test": "08 Simultaneous cross-spread",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    },
+    {
+      "Test": "09 Walls and cabinets block spread",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    },
+    {
+      "Test": "10 Spread onto robot is non-terminal",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    },
+    {
+      "Test": "11 Fire spreads only once",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    },
+    {
+      "Test": "12 Extinguish at action 25 prevents spread",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    },
+    {
+      "Test": "13 Distant extinguish is ineffective",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    },
+    {
+      "Test": "14 Leave burning cell and extinguish",
+      "Result": "PASS",
+      "Details": "Expected behaviour confirmed"
+    }
+  ],
+  "training_performed": false
+}

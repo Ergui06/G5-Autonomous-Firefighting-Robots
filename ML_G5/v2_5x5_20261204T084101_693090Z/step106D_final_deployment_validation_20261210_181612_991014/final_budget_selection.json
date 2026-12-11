@@ -1,0 +1,23 @@
+{
+  "selected_budget": 300,
+  "success_rate": 98.33333333333333,
+  "mean_actions": 37.736666666666665,
+  "mean_return": 1.0661630439873777,
+  "successful_missions": 295,
+  "unique_rooms": 100,
+  "total_episodes": 2400,
+  "progressive_fire": true,
+  "falling_objects": false,
+  "training_performed": false,
+  "model_weights_modified": false,
+  "streamlit_modified": false,
+  "selection_criteria": [
+    "Highest overall success count",
+    "Highest weakest-algorithm success count",
+    "Highest second-weakest-algorithm success count",
+    "Lowest total action cost",
+    "Lowest maximum action budget"
+  ],
+  "elapsed_seconds": 151.64,
+  "limitation": "Best observed budget among eight tested candidates using frozen policies and 100 matched deployment scenarios. Not proof of universal optimality."
+}

@@ -1,0 +1,4 @@
+Controller,Success count,Timeout count,Rooms with fan collapse,Success after fan collapse,Rooms with furniture fires,Success with furniture fires,Mean ignited cells,Mean extinguished fires,Mean blocked moves,Debris blocked moves,Rooms with final unreachable fire
+DQN | Enhanced 25D,28,2,25,23,11,9,3.8666666666666667,3.533333333333333,28.466666666666665,16,1
+QR-DQN | Enhanced 25D,29,1,22,21,13,12,4.033333333333333,3.8666666666666667,2.7,2,1
+PPO | Enhanced 25D,27,3,24,21,11,9,3.966666666666667,2.8666666666666667,60.266666666666666,560,1

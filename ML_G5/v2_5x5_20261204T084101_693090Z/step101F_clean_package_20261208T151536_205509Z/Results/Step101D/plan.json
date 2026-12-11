@@ -1,0 +1,33 @@
+{
+  "parent_plan_sha256": "3b70be51f0e3ee47f28b49c82294137122fb4eff1b87e3b39051f04e5fb27c28",
+  "source_hashes": {
+    "episode_results.csv": "0d8ca039d46cf204fb84af6af062f5ea44e23f864e783096646acd4de90087c6",
+    "planner_certificates.json": "dc064da46ba71f65cf76cd1df0e54d41281ffd9afefdac900c082460afb295fb",
+    "paired_comparison.csv": "9f5ebd6b9c2419a8395f9d6fcb0ac7c67656599eca22b5860f14cf9eb85ed2d6"
+  },
+  "difficulty": {
+    "Easy": "Static shortest actions <= 15",
+    "Medium": "Static shortest actions 16-25",
+    "Hard": "Static shortest actions > 25"
+  },
+  "difficulty_scope": "Pre-policy static route to an adjacent extinguishing cell, including the extinguishing action.",
+  "turn_groups": [
+    "0-1 turns",
+    "2-3 turns",
+    "4+ turns"
+  ],
+  "detour_groups": [
+    "No extra movement",
+    "Moderate detour",
+    "Large detour",
+    "Undefined"
+  ],
+  "bootstrap_resamples": 10000,
+  "bootstrap_seed": 20261208,
+  "bootstrap_unit": "Room geometry",
+  "paired_comparisons": "Same eight comparisons as Step 101B",
+  "difficulty_analysis": "Descriptive subgroup analysis",
+  "training_performed": false,
+  "new_evaluation_episodes": 0,
+  "model_selection_performed": false
+}

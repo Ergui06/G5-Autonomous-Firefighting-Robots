@@ -1,0 +1,4 @@
+Family,Baseline,Candidate,Rooms,Baseline success (%),Candidate success (%),Change (pp),Change CI low (pp),Change CI high (pp),Both success,Candidate only success,Baseline only success,Both timeout,Mean actions saved,Actions saved CI low,Actions saved CI high,Exact McNemar p,Holm adjusted p,Significant at 0.05
+Checkpoint,DQN | Enhanced 25D | Selected,DQN | Enhanced 25D | Final,300,99.33333333333333,99.33333333333333,0.0,0.0,0.0,298,0,0,2,0.0,0.0,0.0,1.0,1.0,False
+Checkpoint,QR-DQN | Enhanced 25D | Selected,QR-DQN | Enhanced 25D | Final,300,97.66666666666667,99.0,1.3333333333333335,-0.6666666666666667,3.3333333333333335,290,7,3,0,9.013333333333334,-2.3939166666666662,21.19,0.34375,1.0,False
+Checkpoint,PPO | Enhanced 25D | Selected,PPO | Enhanced 25D | Final,300,98.0,98.33333333333333,0.33333333333333337,-1.3333333333333335,2.0,291,4,3,2,2.6066666666666665,-6.37675,12.186833333333333,1.0,1.0,False

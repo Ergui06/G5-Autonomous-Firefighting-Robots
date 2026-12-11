@@ -1,0 +1,5 @@
+Test,Original reward,Modified reward,Reward difference,Result
+Partial extinguish,-0.01,0.19,0.2,PASS
+Ineffective extinguish,-0.02,-0.02,0.0,PASS
+Forward movement,0.02293324609693921,0.02293324609693921,0.0,PASS
+Final extinguish,0.99,0.99,0.0,PASS

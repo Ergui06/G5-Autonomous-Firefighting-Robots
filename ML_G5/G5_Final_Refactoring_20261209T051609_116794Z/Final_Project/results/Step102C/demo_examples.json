@@ -1,0 +1,152 @@
+[
+  {
+    "controller": "DQN | Enhanced 25D",
+    "category": "fixed_reference",
+    "seed": 1300000,
+    "success": true,
+    "steps": 8,
+    "fan_collapsed": false,
+    "furniture_fires": 0,
+    "total_ignited": 1
+  },
+  {
+    "controller": "DQN | Enhanced 25D",
+    "category": "fan_collapse",
+    "seed": 1300001,
+    "success": true,
+    "steps": 32,
+    "fan_collapsed": true,
+    "furniture_fires": 0,
+    "total_ignited": 4
+  },
+  {
+    "controller": "DQN | Enhanced 25D",
+    "category": "fan_collapse_and_success",
+    "seed": 1300001,
+    "success": true,
+    "steps": 32,
+    "fan_collapsed": true,
+    "furniture_fires": 0,
+    "total_ignited": 4
+  },
+  {
+    "controller": "DQN | Enhanced 25D",
+    "category": "furniture_fire",
+    "seed": 1300004,
+    "success": true,
+    "steps": 18,
+    "fan_collapsed": true,
+    "furniture_fires": 1,
+    "total_ignited": 2
+  },
+  {
+    "controller": "DQN | Enhanced 25D",
+    "category": "timeout",
+    "seed": 1300012,
+    "success": false,
+    "steps": 600,
+    "fan_collapsed": true,
+    "furniture_fires": 2,
+    "total_ignited": 12
+  },
+  {
+    "controller": "QR-DQN | Enhanced 25D",
+    "category": "fixed_reference",
+    "seed": 1300000,
+    "success": true,
+    "steps": 9,
+    "fan_collapsed": false,
+    "furniture_fires": 0,
+    "total_ignited": 1
+  },
+  {
+    "controller": "QR-DQN | Enhanced 25D",
+    "category": "fan_collapse",
+    "seed": 1300001,
+    "success": true,
+    "steps": 80,
+    "fan_collapsed": true,
+    "furniture_fires": 3,
+    "total_ignited": 12
+  },
+  {
+    "controller": "QR-DQN | Enhanced 25D",
+    "category": "fan_collapse_and_success",
+    "seed": 1300001,
+    "success": true,
+    "steps": 80,
+    "fan_collapsed": true,
+    "furniture_fires": 3,
+    "total_ignited": 12
+  },
+  {
+    "controller": "QR-DQN | Enhanced 25D",
+    "category": "furniture_fire",
+    "seed": 1300001,
+    "success": true,
+    "steps": 80,
+    "fan_collapsed": true,
+    "furniture_fires": 3,
+    "total_ignited": 12
+  },
+  {
+    "controller": "QR-DQN | Enhanced 25D",
+    "category": "timeout",
+    "seed": 1300014,
+    "success": false,
+    "steps": 600,
+    "fan_collapsed": true,
+    "furniture_fires": 3,
+    "total_ignited": 12
+  },
+  {
+    "controller": "PPO | Enhanced 25D",
+    "category": "fixed_reference",
+    "seed": 1300000,
+    "success": true,
+    "steps": 8,
+    "fan_collapsed": false,
+    "furniture_fires": 0,
+    "total_ignited": 1
+  },
+  {
+    "controller": "PPO | Enhanced 25D",
+    "category": "fan_collapse",
+    "seed": 1300001,
+    "success": true,
+    "steps": 20,
+    "fan_collapsed": true,
+    "furniture_fires": 0,
+    "total_ignited": 1
+  },
+  {
+    "controller": "PPO | Enhanced 25D",
+    "category": "fan_collapse_and_success",
+    "seed": 1300001,
+    "success": true,
+    "steps": 20,
+    "fan_collapsed": true,
+    "furniture_fires": 0,
+    "total_ignited": 1
+  },
+  {
+    "controller": "PPO | Enhanced 25D",
+    "category": "furniture_fire",
+    "seed": 1300004,
+    "success": true,
+    "steps": 11,
+    "fan_collapsed": false,
+    "furniture_fires": 1,
+    "total_ignited": 2
+  },
+  {
+    "controller": "PPO | Enhanced 25D",
+    "category": "timeout",
+    "seed": 1300014,
+    "success": false,
+    "steps": 600,
+    "fan_collapsed": true,
+    "furniture_fires": 3,
+    "total_ignited": 12
+  }
+]

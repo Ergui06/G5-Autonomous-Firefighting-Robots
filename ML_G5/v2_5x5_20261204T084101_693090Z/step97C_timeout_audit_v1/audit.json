@@ -1,0 +1,92 @@
+{
+  "sb3_version": "2.9.2",
+  "gymnasium_version": "1.4.0",
+  "setting_source": "Actual Step 97B DQN replay buffer",
+  "current_handle_timeout_termination": true,
+  "gamma": 0.99,
+  "same_observation_at_different_times": true,
+  "checks": {
+    "Ordinary transition can bootstrap": true,
+    "Success never bootstraps": true,
+    "Default timeout handling allows bootstrap": true,
+    "Alternative timeout handling stops bootstrap": true
+  },
+  "results": [
+    {
+      "Case": "Ordinary transition",
+      "Handle timeout termination": true,
+      "Actual current setting": true,
+      "TimeLimit.truncated": false,
+      "Raw done": 0.0,
+      "Stored timeout": 0.0,
+      "Sampled done": 0.0,
+      "Bootstrap multiplier": 1.0,
+      "Immediate reward": -0.0099999998,
+      "Future value included": true
+    },
+    {
+      "Case": "Ordinary transition",
+      "Handle timeout termination": false,
+      "Actual current setting": false,
+      "TimeLimit.truncated": false,
+      "Raw done": 0.0,
+      "Stored timeout": 0.0,
+      "Sampled done": 0.0,
+      "Bootstrap multiplier": 1.0,
+      "Immediate reward": -0.0099999998,
+      "Future value included": true
+    },
+    {
+      "Case": "Timeout at action 600",
+      "Handle timeout termination": true,
+      "Actual current setting": true,
+      "TimeLimit.truncated": true,
+      "Raw done": 1.0,
+      "Stored timeout": 1.0,
+      "Sampled done": 0.0,
+      "Bootstrap multiplier": 1.0,
+      "Immediate reward": -0.0099999998,
+      "Future value included": true
+    },
+    {
+      "Case": "Timeout at action 600",
+      "Handle timeout termination": false,
+      "Actual current setting": false,
+      "TimeLimit.truncated": true,
+      "Raw done": 1.0,
+      "Stored timeout": 0.0,
+      "Sampled done": 1.0,
+      "Bootstrap multiplier": 0.0,
+      "Immediate reward": -0.0099999998,
+      "Future value included": false
+    },
+    {
+      "Case": "Success at action 600",
+      "Handle timeout termination": true,
+      "Actual current setting": true,
+      "TimeLimit.truncated": false,
+      "Raw done": 1.0,
+      "Stored timeout": 0.0,
+      "Sampled done": 1.0,
+      "Bootstrap multiplier": 0.0,
+      "Immediate reward": 0.9900000095,
+      "Future value included": false
+    },
+    {
+      "Case": "Success at action 600",
+      "Handle timeout termination": false,
+      "Actual current setting": false,
+      "TimeLimit.truncated": false,
+      "Raw done": 1.0,
+      "Stored timeout": 0.0,
+      "Sampled done": 1.0,
+      "Bootstrap multiplier": 0.0,
+      "Immediate reward": 0.9900000095,
+      "Future value included": false
+    }
+  ],
+  "training_performed": false,
+  "model_weights_modified": false,
+  "environment_rules_modified": false,
+  "heldout_test_evaluated": false
+}

@@ -1,0 +1,4 @@
+Controller,Without Thermal,Without Time,Without Memory
+DQN | Enhanced 25D,5.0,0.0,27.0
+QR-DQN | Enhanced 25D,4.0,1.0,23.0
+PPO | Enhanced 25D,25.0,-1.0,4.0

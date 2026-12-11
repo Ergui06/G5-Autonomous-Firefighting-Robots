@@ -1,0 +1,12 @@
+{
+  "best_observed_budget": 100,
+  "success_rate": 85.0,
+  "action_cost_saving_vs_600_pct": 63.74699117411073,
+  "total_episodes": 480,
+  "unique_rooms": 20,
+  "training_performed": false,
+  "environment_modified": false,
+  "streamlit_modified": false,
+  "elapsed_seconds": 19.32,
+  "limitation": "Exploratory pilot using 20 matched rooms. Historical advanced environment includes falling-object hazards. Independent confirmation is recommended."
+}

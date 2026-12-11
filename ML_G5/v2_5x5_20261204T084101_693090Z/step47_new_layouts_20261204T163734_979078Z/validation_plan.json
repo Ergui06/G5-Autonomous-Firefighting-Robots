@@ -1,0 +1,89 @@
+{
+  "layouts": {
+    "Train A": {
+      "layout_id": "indoor5_a",
+      "size": 5,
+      "start": [
+        4,
+        0
+      ],
+      "obstacles": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "max_actions": 100
+    },
+    "New B": {
+      "layout_id": "indoor5_b",
+      "size": 5,
+      "start": [
+        4,
+        0
+      ],
+      "obstacles": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "max_actions": 100
+    },
+    "New C": {
+      "layout_id": "indoor5_c",
+      "size": 5,
+      "start": [
+        4,
+        0
+      ],
+      "obstacles": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "max_actions": 100
+    }
+  },
+  "training": false,
+  "learned_episodes_per_layout": 20,
+  "random_episodes_per_layout": 400,
+  "scope": "Development validation on two unseen layouts; one training seed."
+}

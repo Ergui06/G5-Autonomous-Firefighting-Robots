@@ -1,0 +1,7 @@
+{
+  "QR-DQN exploration 0.5": {
+    "algorithm": "QR-DQN",
+    "folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step46_qrdqn_explore05_20261204T162731_280208Z",
+    "model_variable": "qrdqn_explore05_model"
+  }
+}

@@ -1,0 +1,10 @@
+Controller,Observation,Learning rate,Gamma,Batch size,Target interval,Initial epsilon,Final epsilon,PPO rollout,PPO epochs,New training budget
+DQN | Original,7,0.0001,0.99,32,10000.0,1.0,0.05,,,0
+DQN | Trained 7D,7,3e-05,0.99,32,500.0,0.05,0.05,,,60000
+DQN | Enhanced 25D,25,3e-05,0.99,32,500.0,0.05,0.05,,,60000
+QR-DQN | Original,7,0.0001,0.99,32,10000.0,1.0,0.05,,,0
+QR-DQN | Trained 7D,7,3e-05,0.99,32,500.0,0.05,0.05,,,60000
+QR-DQN | Enhanced 25D,25,3e-05,0.99,32,500.0,0.05,0.05,,,60000
+PPO | Original,7,0.0003,0.99,50,,,,1000.0,10.0,0
+PPO | Trained 7D,7,0.0003,0.99,50,,,,1000.0,10.0,60000
+PPO | Enhanced 25D,25,0.0003,0.99,50,,,,1000.0,10.0,60000

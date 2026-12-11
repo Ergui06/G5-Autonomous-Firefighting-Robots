@@ -1,0 +1,16 @@
+{
+  "id": "reactive_distance_v1",
+  "source": "Project-defined non-learning control baseline",
+  "inputs": "Same seven normalized observations used by the learned policies",
+  "rules": [
+    "Extinguish when cardinal-adjacent to active fire",
+    "Use ranges to identify free neighboring cells",
+    "Prefer the neighbor with the smallest estimated Euclidean fire distance",
+    "Break ties by fewer turns, then front/right/back/left order",
+    "Move or turn toward that neighbor; recompute next step"
+  ],
+  "uses_full_map": false,
+  "uses_planner": false,
+  "training_performed": false,
+  "scope": "Local greedy rule; can loop at obstacles. No guarantee of task completion."
+}

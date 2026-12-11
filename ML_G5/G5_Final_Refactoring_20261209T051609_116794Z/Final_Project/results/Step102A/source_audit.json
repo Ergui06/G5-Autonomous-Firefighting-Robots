@@ -1,0 +1,103 @@
+{
+  "source_patches": [
+    {
+      "step": "97D",
+      "status": "ALREADY CORRECT",
+      "original": "print(\"\\nControl best validation: 72%\")",
+      "corrected": "print(f\"Control best validation: {control97D['selected']['Validation success (%)']:.1f}%\")"
+    },
+    {
+      "step": "97D",
+      "status": "ALREADY CORRECT",
+      "original": "print(\"Control final validation: 68%\")",
+      "corrected": "print(f\"Control final validation: {control97D['final']['Validation success (%)']:.1f}%\")"
+    },
+    {
+      "step": "98A",
+      "status": "ALREADY CORRECT",
+      "original": "print(\"Control best validation: 72%\")",
+      "corrected": "print(f\"Control best validation: {control98A['selected']['Validation success (%)']:.1f}%\")"
+    },
+    {
+      "step": "98A",
+      "status": "ALREADY CORRECT",
+      "original": "print(\"Control final validation: 68%\")",
+      "corrected": "print(f\"Control final validation: {control98A['final']['Validation success (%)']:.1f}%\")"
+    },
+    {
+      "step": "98B",
+      "status": "ALREADY CORRECT",
+      "original": "print(\"Control best validation: 72%\")",
+      "corrected": "print(f\"Control best validation: {control98B['selected']['Validation success (%)']:.1f}%\")"
+    },
+    {
+      "step": "98B",
+      "status": "ALREADY CORRECT",
+      "original": "print(\"Control final validation: 68%\")",
+      "corrected": "print(f\"Control final validation: {control98B['final']['Validation success (%)']:.1f}%\")"
+    },
+    {
+      "step": "98C",
+      "status": "ALREADY CORRECT",
+      "original": "print(\"Control best validation: 84%\")",
+      "corrected": "print(f\"Control best validation: {control98C['selected']['Validation success (%)']:.1f}%\")"
+    },
+    {
+      "step": "98C",
+      "status": "ALREADY CORRECT",
+      "original": "print(\"Control final validation: 70%\")",
+      "corrected": "print(f\"Control final validation: {control98C['final']['Validation success (%)']:.1f}%\")"
+    },
+    {
+      "step": "97B",
+      "status": "CORRECTED",
+      "original": "print(\"Control best validation: 66%\")",
+      "corrected": "print(f\"Control best validation: {control97B['selected']['Validation success (%)']:.1f}%\")"
+    },
+    {
+      "step": "97B",
+      "status": "CORRECTED",
+      "original": "print(\"Control final validation: 42%\")",
+      "corrected": "print(f\"Control final validation: {control97B['final']['Validation success (%)']:.1f}%\")"
+    }
+  ],
+  "remaining_scan_candidates": [
+    {
+      "cell": 92,
+      "line": 210,
+      "source": "print(\"\\nMode | Controller | Success (95% CI) | Timeout | Unsafe | Mean steps (ok) | Interventions/ep | Episodes touched\")"
+    }
+  ],
+  "duplicate_groups": [
+    [
+      124,
+      125
+    ]
+  ],
+  "duplicate_cells_removed_from_copy": [
+    125
+  ],
+  "verification": {
+    "independent_python_process": true,
+    "fresh_colab_runtime": false,
+    "historical_matched": 1000,
+    "corrected_guard_matched": 100,
+    "dqn14_validation_matched": 50,
+    "total_matched": 1150,
+    "package_files_verified": 168,
+    "model_archives_verified": 10,
+    "runtime_versions": {
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "torch": "2.14.1+cpu",
+      "gymnasium": "1.4.0",
+      "stable-baselines3": "2.9.2",
+      "sb3-contrib": "2.9.2",
+      "scipy": "1.16.3",
+      "matplotlib": "3.10.0"
+    },
+    "training_performed": false
+  },
+  "original_package_modified": false,
+  "training_performed": false
+}

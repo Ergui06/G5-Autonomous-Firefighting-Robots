@@ -1,0 +1,71 @@
+{
+  "recommended_demo_controller": "PPO",
+  "part_b_evaluation_rooms": 100,
+  "part_b_summary": [
+    {
+      "policy": "PPO",
+      "episodes": 100,
+      "success": 97.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 3.0,
+      "successful_actions": 17.061855670103093,
+      "mean_return": 0.9471131314173478
+    },
+    {
+      "policy": "Three-model vote",
+      "episodes": 100,
+      "success": 68.0,
+      "collision": 2.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 30.0,
+      "successful_actions": 15.75,
+      "mean_return": -1.318924502268818
+    }
+  ],
+  "part_b_paired_counts": {
+    "both_succeed": 67,
+    "ppo_only": 30,
+    "vote_only": 1,
+    "both_fail": 2
+  },
+  "timeout_demo_seed": 800069,
+  "verified_copies": {
+    "01_classroom_demo.html": {
+      "source": "step79_classroom_demo_v1/firefighting_demo.html",
+      "sha256": "70e014ced20fde0fea7aa4b944f512f3fad90aae2f12b8d0dab0d3cbb2d8364d"
+    },
+    "02_test_success_by_map.png": {
+      "source": "step76_map_comparison_v1/reserved_success_by_size.png",
+      "sha256": "7e7db7deaad5106482173031c0916a2f75bc56bfaf52329607dc2516a6da5df5"
+    },
+    "02_test_metrics_by_map.csv": {
+      "source": "step76_map_comparison_v1/map_comparison.csv",
+      "sha256": "b0c1a22fb7d58f2438227832274004b6580ef9bb594acc17ec825bb7f296bd49"
+    },
+    "03_timeout_by_route_length.png": {
+      "source": "step77_random10x30_timeout_analysis_v1/timeouts_by_route_length.png",
+      "sha256": "c46084ea91155d18f7d84f4b90cd5ff52d5633891d12ab4aebdb79d7c549164d"
+    },
+    "03_room_timeout_data.csv": {
+      "source": "step77_random10x30_timeout_analysis_v1/room_timeouts.csv",
+      "sha256": "45d23c35f0520a592459a9768d08ddc70ec7021553665efa310b06e306093df8"
+    },
+    "04_timeout_case_paths.png": {
+      "source": "step78_random10x30_trace_v1/paths_800069.png",
+      "sha256": "6c0a195ee4e16444085ab8c31c69d8600f0dbe91fe95f3024c5dd1648a0f0fc5"
+    },
+    "04_timeout_case_actions.json": {
+      "source": "step78_random10x30_trace_v1/actual_traces.json",
+      "sha256": "65d3c02c06125d5e6e13fa07b1e2a1e80a32697224d39109422083ec28e62bc8"
+    },
+    "05_vote_paired_results.csv": {
+      "source": "step80_fixed_vote_comparison_v1/paired_results.csv",
+      "sha256": "953fd8a5ceda483c113c473ca5c4ed2ec9da43aab50fe5b96802e0b79ab59e16"
+    }
+  },
+  "generated_files": [
+    "05_ppo_vs_vote.png",
+    "05_vote_summary.csv"
+  ]
+}

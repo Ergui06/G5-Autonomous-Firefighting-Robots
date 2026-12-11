@@ -1,0 +1,31 @@
+﻿algorithm,action_number,score_type,action,score,chosen,immediate_reward,position_after,collision,fire_entry_attempt,success,terminated,timeout
+DQN,1,Estimated Q-value (NOT probability),forward,0.6921369433403015,True,0.016372192960111588,"[1, 2]",False,False,False,False,False
+DQN,1,Estimated Q-value (NOT probability),turn_left,0.6830582618713379,False,-0.01,"[0, 2]",False,False,False,False,False
+DQN,1,Estimated Q-value (NOT probability),turn_right,0.6918725967407227,False,-0.01,"[0, 2]",False,False,False,False,False
+DQN,1,Estimated Q-value (NOT probability),stop,0.6712221503257751,False,-0.01,"[0, 2]",False,False,False,False,False
+DQN,1,Estimated Q-value (NOT probability),extinguish,0.6552926301956177,False,-0.02,"[0, 2]",False,False,False,False,False
+DQN,1,Estimated Q-value (NOT probability),backward,-1.0459651947021484,False,-1.01,"[0, 2]",True,False,False,True,False
+DQN,2,Estimated Q-value (NOT probability),forward,-0.9934239983558655,False,-1.01,"[1, 2]",True,False,False,True,False
+DQN,2,Estimated Q-value (NOT probability),turn_left,0.6322413682937622,False,-0.01,"[1, 2]",False,False,False,False,False
+DQN,2,Estimated Q-value (NOT probability),turn_right,0.6398191452026367,False,-0.01,"[1, 2]",False,False,False,False,False
+DQN,2,Estimated Q-value (NOT probability),stop,0.6339978575706482,False,-0.01,"[1, 2]",False,False,False,False,False
+DQN,2,Estimated Q-value (NOT probability),extinguish,0.6162465810775757,False,-0.02,"[1, 2]",False,False,False,False,False
+DQN,2,Estimated Q-value (NOT probability),backward,0.6548883318901062,True,-0.036372192960111585,"[0, 2]",False,False,False,False,False
+QR-DQN,1,Mean estimated Q-value (NOT probability),forward,0.5565868616104126,True,0.016372192960111588,"[1, 2]",False,False,False,False,False
+QR-DQN,1,Mean estimated Q-value (NOT probability),turn_left,0.5476104617118835,False,-0.01,"[0, 2]",False,False,False,False,False
+QR-DQN,1,Mean estimated Q-value (NOT probability),turn_right,0.5396564602851868,False,-0.01,"[0, 2]",False,False,False,False,False
+QR-DQN,1,Mean estimated Q-value (NOT probability),stop,0.5433862805366516,False,-0.01,"[0, 2]",False,False,False,False,False
+QR-DQN,1,Mean estimated Q-value (NOT probability),extinguish,0.5346684455871582,False,-0.02,"[0, 2]",False,False,False,False,False
+QR-DQN,1,Mean estimated Q-value (NOT probability),backward,-1.0395798683166504,False,-1.01,"[0, 2]",True,False,False,True,False
+QR-DQN,2,Mean estimated Q-value (NOT probability),forward,-0.9625486135482788,False,-1.01,"[1, 2]",True,False,False,True,False
+QR-DQN,2,Mean estimated Q-value (NOT probability),turn_left,0.4775489568710327,False,-0.01,"[1, 2]",False,False,False,False,False
+QR-DQN,2,Mean estimated Q-value (NOT probability),turn_right,0.4695046544075012,False,-0.01,"[1, 2]",False,False,False,False,False
+QR-DQN,2,Mean estimated Q-value (NOT probability),stop,0.4744988679885864,False,-0.01,"[1, 2]",False,False,False,False,False
+QR-DQN,2,Mean estimated Q-value (NOT probability),extinguish,0.4684481918811798,False,-0.02,"[1, 2]",False,False,False,False,False
+QR-DQN,2,Mean estimated Q-value (NOT probability),backward,0.5121309161186218,True,-0.036372192960111585,"[0, 2]",False,False,False,False,False
+PPO,14,Action probability,forward,0.48067575693130493,True,-1.01,"[4, 8]",True,False,False,True,False
+PPO,14,Action probability,turn_left,0.47295624017715454,False,-0.01,"[4, 8]",False,False,False,False,False
+PPO,14,Action probability,turn_right,0.025113407522439957,False,-0.01,"[4, 8]",False,False,False,False,False
+PPO,14,Action probability,stop,0.015659399330615997,False,-0.01,"[4, 8]",False,False,False,False,False
+PPO,14,Action probability,extinguish,0.003929155878722668,False,-0.02,"[4, 8]",False,False,False,False,False
+PPO,14,Action probability,backward,0.0016659429529681802,False,-0.07457098112046552,"[4, 7]",False,False,False,False,False

@@ -1,0 +1,6 @@
+{
+  "both_success": 42,
+  "memory_only_success": 8,
+  "control_only_success": 0,
+  "both_timeout": 0
+}

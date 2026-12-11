@@ -1,0 +1,195 @@
+{
+  "source_notebook": "/content/drive/MyDrive/Colab Notebooks/Machine Learning.ipynb",
+  "backup_notebook": "/content/drive/MyDrive/ML_G5/G5_Final_Refactoring_20261209T051609_116794Z/Research_Archive/G5_Complete_Research_Original.ipynb",
+  "source_sha256": "3f8ee625a9dba90c1e2e4974ca256c2fd0203dd9497133e7866e87e18a941bfe",
+  "backup_verified": true,
+  "total_cells": 147,
+  "code_cells": 146,
+  "code_lines": 74977,
+  "empty_cells": [
+    51
+  ],
+  "duplicate_cell_groups": [
+    [
+      126,
+      127
+    ],
+    [
+      140,
+      141
+    ]
+  ],
+  "training_cells": [
+    22,
+    25,
+    30,
+    34,
+    35,
+    39,
+    41,
+    43,
+    44,
+    47,
+    49,
+    52,
+    55,
+    61,
+    64,
+    65,
+    68,
+    72,
+    77,
+    80,
+    96,
+    106,
+    107,
+    108,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    117,
+    143,
+    145
+  ],
+  "artifacts_found": 11,
+  "artifacts_expected": 11,
+  "artifact_inventory": [
+    {
+      "artifact": "Frozen ML package",
+      "status": "FOUND",
+      "selected_folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101F_clean_package_20261208T151536_205509Z",
+      "complete_versions": [
+        "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101F_clean_package_20261208T151536_205509Z"
+      ],
+      "required_files": [
+        "firefighting_core.py",
+        "manifest.json",
+        "integrity.json",
+        "requirements.txt"
+      ]
+    },
+    {
+      "artifact": "Independent technical audit",
+      "status": "FOUND",
+      "selected_folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step102A_final_audit_20261208T170902_673720Z",
+      "complete_versions": [
+        "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step102A_final_audit_20261208T170902_673720Z"
+      ],
+      "required_files": [
+        "verification_results.json"
+      ]
+    },
+    {
+      "artifact": "Advanced environment",
+      "status": "FOUND",
+      "selected_folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step102B_advanced_environment_20261208T171449_884658Z",
+      "complete_versions": [
+        "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step102B_advanced_environment_20261208T171449_884658Z"
+      ],
+      "required_files": [
+        "advanced_fire_env.py",
+        "advanced_rules.json"
+      ]
+    },
+    {
+      "artifact": "Advanced evaluation",
+      "status": "FOUND",
+      "selected_folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step102C_advanced_evaluation_v1",
+      "complete_versions": [
+        "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step102C_advanced_evaluation_v1"
+      ],
+      "required_files": [
+        "results.json",
+        "replay_index.json"
+      ]
+    },
+    {
+      "artifact": "Refined 3D renderer",
+      "status": "FOUND",
+      "selected_folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step103B_visual_refinement_20261208T173511_475560Z",
+      "complete_versions": [
+        "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step103B_visual_refinement_20261208T173511_475560Z"
+      ],
+      "required_files": [
+        "G5_Fire_Response_3D_Refined.html"
+      ]
+    },
+    {
+      "artifact": "Interactive simulation",
+      "status": "FOUND",
+      "selected_folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step103C_interactive_system_20261208T174300_497997Z",
+      "complete_versions": [
+        "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step103C_interactive_system_20261208T174300_497997Z"
+      ],
+      "required_files": [
+        "live_dashboard_refined.html"
+      ]
+    },
+    {
+      "artifact": "QR-DQN reward pilot",
+      "status": "FOUND",
+      "selected_folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step105A_loop_reward_20261208T181949_239955Z",
+      "complete_versions": [
+        "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step105A_loop_reward_20261208T181949_239955Z"
+      ],
+      "required_files": [
+        "results.json",
+        "comparison_summary.csv"
+      ]
+    },
+    {
+      "artifact": "Behaviour audit",
+      "status": "FOUND",
+      "selected_folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step105B_behaviour_audit_20261208T183732_547734Z",
+      "complete_versions": [
+        "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step105B_behaviour_audit_20261208T183732_547734Z"
+      ],
+      "required_files": [
+        "results.json",
+        "controller_summary.csv"
+      ]
+    },
+    {
+      "artifact": "All-controller reward optimization",
+      "status": "FOUND",
+      "selected_folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step105C_all_controller_reward_20261208T185136_625608Z",
+      "complete_versions": [
+        "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step105C_all_controller_reward_20261208T185136_625608Z"
+      ],
+      "required_files": [
+        "results.json",
+        "screening_summary.csv"
+      ]
+    },
+    {
+      "artifact": "Final independent evaluation",
+      "status": "FOUND",
+      "selected_folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step105D_final_independent_evaluation_20261208T190116_545778Z",
+      "complete_versions": [
+        "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step105D_final_independent_evaluation_20261208T190116_545778Z"
+      ],
+      "required_files": [
+        "results.json",
+        "final_model_qualification.csv"
+      ]
+    },
+    {
+      "artifact": "Final live dashboard",
+      "status": "FOUND",
+      "selected_folder": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step105E_final_ui_20261208T190722_980543Z",
+      "complete_versions": [
+        "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step105E_final_ui_20261208T190722_980543Z"
+      ],
+      "required_files": [
+        "G5_Final_Live_Dashboard.html",
+        "final_ui_configuration.json"
+      ]
+    }
+  ],
+  "original_notebook_modified": false,
+  "files_deleted": false,
+  "training_performed": false
+}

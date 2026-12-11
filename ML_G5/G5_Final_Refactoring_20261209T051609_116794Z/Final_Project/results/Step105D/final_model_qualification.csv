@@ -1,0 +1,4 @@
+Algorithm,Preselected_Candidate,Baseline_Success,Candidate_Success,Success_Change_pp,Baseline_Mean_Actions,Candidate_Mean_Actions,Baseline_Mean_Reversals,Candidate_Mean_Reversals,Baseline_Mean_Repeated_Blocks,Candidate_Mean_Repeated_Blocks,Success_Pass,Actions_Pass,Repeated_Blockage_Pass,Loop_Pass,Return_Pass,Strict_Improvement,Qualified,Recommended_Model
+DQN,Fine-tuning Control,94,96,2.0,72.23,57.23,4.48,5.79,21.25,5.6,True,True,True,False,True,True,False,Frozen Baseline
+QR-DQN,Behaviour-aware Reward,93,93,0.0,70.02,71.41,20.39,0.08,10.51,3.02,True,False,True,True,False,True,False,Frozen Baseline
+PPO,Behaviour-aware Reward,88,95,7.0,91.65,55.34,0.0,0.01,54.73,20.11,True,True,True,True,True,True,True,Behaviour-aware Reward

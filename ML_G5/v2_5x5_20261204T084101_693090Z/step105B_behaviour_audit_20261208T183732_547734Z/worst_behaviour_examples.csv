@@ -1,0 +1,11 @@
+Controller,Behaviour,Seed,Count,Actions,Success
+DQN | Enhanced 25D,Immediate_Reversals,1300014,374,600,False
+DQN | Enhanced 25D,Two_Cell_Loops,1300014,345,600,False
+DQN | Enhanced 25D,Four_Step_Loops,1300014,5,600,False
+DQN | Enhanced 25D,Repeated_Blockages,1300012,551,600,False
+DQN | Enhanced 25D,Turning_Loops,1300012,7,600,False
+QR-DQN | Enhanced 25D,Immediate_Reversals,1300014,226,600,False
+QR-DQN | Enhanced 25D,Two_Cell_Loops,1300001,6,80,True
+QR-DQN | Enhanced 25D,Four_Step_Loops,1300014,405,600,False
+QR-DQN | Enhanced 25D,Repeated_Blockages,1300014,47,600,False
+PPO | Enhanced 25D,Repeated_Blockages,1300020,598,600,False

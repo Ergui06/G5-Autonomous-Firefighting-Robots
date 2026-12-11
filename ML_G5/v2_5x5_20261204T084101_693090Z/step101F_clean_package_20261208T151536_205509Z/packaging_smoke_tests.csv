@@ -1,0 +1,11 @@
+Controller,Weights,Validation smoke test
+DQN | Original,PASS,PASS
+DQN | Trained 7D,PASS,PASS
+DQN | Enhanced 25D,PASS,PASS
+QR-DQN | Original,PASS,PASS
+QR-DQN | Trained 7D,PASS,PASS
+QR-DQN | Enhanced 25D,PASS,PASS
+PPO | Original,PASS,PASS
+PPO | Trained 7D,PASS,PASS
+PPO | Enhanced 25D,PASS,PASS
+DQN | Fire-Time 14D,PASS,PASS

@@ -1,0 +1,7494 @@
+{
+  "algorithm": "QR-DQN",
+  "seed": 43,
+  "plan_signature": "ebdc713dac4820eb75a332b20ca4856020a049fe0328fe0b0de658df01482781",
+  "environment": {
+    "layout": {
+      "layout_id": "indoor5_a",
+      "size": 5,
+      "start": [
+        4,
+        0
+      ],
+      "obstacles": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          3
+        ],
+        [
+          3,
+          1
+        ]
+      ],
+      "max_actions": 100
+    }
+  },
+  "learning_settings": {
+    "learning_rate": 0.0001,
+    "buffer_size": 1000000,
+    "learning_starts": 100,
+    "batch_size": 32,
+    "tau": 1.0,
+    "gamma": 0.99,
+    "train_freq": 4,
+    "gradient_steps": 1,
+    "target_update_interval": 10000,
+    "exploration_fraction": 0.5,
+    "exploration_initial_eps": 1.0,
+    "exploration_final_eps": 0.05,
+    "max_grad_norm": 10.0
+  },
+  "policy_kwargs": {
+    "net_arch": [
+      64,
+      64
+    ],
+    "n_quantiles": 50
+  },
+  "versions": {
+    "gymnasium": "1.4.0",
+    "stable-baselines3": "2.9.2",
+    "sb3-contrib": "2.9.2",
+    "numpy": "2.4.6",
+    "torch": "2.14.1+cpu"
+  },
+  "device": "cpu",
+  "actual_training_steps": 75000,
+  "optimizer_class": "Adam",
+  "optimizer_eps": 0.0003125,
+  "training_and_checkpoint_check_seconds": 126.77377252099996,
+  "history": [
+    {
+      "training_step": 5000,
+      "phase": "checkpoint",
+      "successful_positions": 2,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 18,
+      "mean_return": -1.6467508419616432,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.896537366144454
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8249855103724795
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.770569415042096
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.733493962715915
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6894305849579063
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        }
+      ]
+    },
+    {
+      "training_step": 10000,
+      "phase": "checkpoint",
+      "successful_positions": 4,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 16,
+      "mean_return": -1.2540131702983945,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.063462633855549
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.9800000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.896537366144454
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8249855103724795
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.770569415042096
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0870473533091887
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.872952646690814
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.733493962715915
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.833553390593275
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6894305849579063
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8447152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.646415720665386
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 2,
+          "return": 1.156776695296637
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6264466094067274
+        }
+      ]
+    },
+    {
+      "training_step": 15000,
+      "phase": "checkpoint",
+      "successful_positions": 3,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 17,
+      "mean_return": -1.4118520050632266,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.063462633855549
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.9800000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.896537366144454
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8249855103724795
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.770569415042096
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0870473533091887
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.872952646690814
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.733493962715915
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.833553390593275
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6894305849579063
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8447152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.646415720665386
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6264466094067274
+        }
+      ]
+    },
+    {
+      "training_step": 20000,
+      "phase": "checkpoint",
+      "successful_positions": 3,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 17,
+      "mean_return": -1.4196162404392791,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.063462633855549
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.9800000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.896537366144454
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8249855103724795
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.770569415042096
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0870473533091887
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.872952646690814
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.733493962715915
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.833553390593275
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6894305849579063
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.646415720665386
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6264466094067274
+        }
+      ]
+    },
+    {
+      "training_step": 25000,
+      "phase": "checkpoint",
+      "successful_positions": 3,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 17,
+      "mean_return": -1.254626249606877,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.7428932188134538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.616415720665386
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.51298397555118
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.8449855103724787
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.7905694150420953
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.814954621631138
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.872952646690814
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.733493962715915
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.833553390593275
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6894305849579063
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.646415720665386
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6264466094067274
+        }
+      ]
+    },
+    {
+      "training_step": 30000,
+      "phase": "checkpoint",
+      "successful_positions": 3,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 17,
+      "mean_return": -1.3048139283041391,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.7428932188134538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.616415720665386
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.51298397555118
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4614012310378641
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.450000000000001
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.814954621631138
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.872952646690814
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4614012310378641
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.833553390593275
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6894305849579063
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.646415720665386
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6264466094067274
+        }
+      ]
+    },
+    {
+      "training_step": 35000,
+      "phase": "checkpoint",
+      "successful_positions": 4,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 16,
+      "mean_return": -1.0790781636801914,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.7928932188134531
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.616415720665386
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.51298397555118
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4614012310378641
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.3352847075210483
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.814954621631138
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 6,
+          "return": 1.4006007439024613
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4614012310378641
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.833553390593275
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.51298397555118
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.646415720665386
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6264466094067274
+        }
+      ]
+    },
+    {
+      "training_step": 40000,
+      "phase": "checkpoint",
+      "successful_positions": 4,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 16,
+      "mean_return": -0.9675496929280865,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.7928932188134531
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.616415720665386
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.51298397555118
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4614012310378641
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.3952847075210479
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.8649546216311375
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 6,
+          "return": 1.4006007439024613
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4614012310378641
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8147152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.833553390593275
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.51298397555118
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8447152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.646415720665386
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -2.0000000000000013
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6264466094067274
+        }
+      ]
+    },
+    {
+      "training_step": 45000,
+      "phase": "checkpoint",
+      "successful_positions": 6,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 14,
+      "mean_return": -0.4881704209535404,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.7928932188134528
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4611310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.51298397555118
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.3061165235168168
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.3952847075210479
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.8649546216311375
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 6,
+          "return": 1.4006007439024613
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.46966991411008996
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.0000000000000007
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8147152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 5,
+          "return": 1.2732233047033632
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.51298397555118
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8447152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.6246844037376118
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 2,
+          "return": 1.156776695296637
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6264466094067274
+        }
+      ]
+    },
+    {
+      "training_step": 50000,
+      "phase": "checkpoint",
+      "successful_positions": 6,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 14,
+      "mean_return": -0.49549275142387667,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.7928932188134528
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4611310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.51298397555118
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.3061165235168168
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.4999999999999999
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.8649546216311373
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 6,
+          "return": 1.4006007439024613
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.5114012310378636
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.0000000000000007
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8147152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 5,
+          "return": 1.2732233047033632
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.51298397555118
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8447152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.6246844037376118
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 2,
+          "return": 1.156776695296637
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6264466094067274
+        }
+      ]
+    },
+    {
+      "training_step": 55000,
+      "phase": "checkpoint",
+      "successful_positions": 8,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 12,
+      "mean_return": -0.28650628432450426,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.5664466094067273
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4611310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 7,
+          "return": 1.543792719745458
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.3061165235168168
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.6373774391990981
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.8649546216311373
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 6,
+          "return": 1.4006007439024613
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.6161165235168158
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 8,
+          "return": 1.096776695296637
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8147152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 5,
+          "return": 1.2732233047033632
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.6047152924789532
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8447152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4911310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 2,
+          "return": 1.156776695296637
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6264466094067274
+        }
+      ]
+    },
+    {
+      "training_step": 60000,
+      "phase": "checkpoint",
+      "successful_positions": 10,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 10,
+      "mean_return": -0.007608941612444564,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 10,
+          "return": 1.4303300858899106
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4611310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 7,
+          "return": 1.543792719745458
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.3061165235168168
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.5000000000000004
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6296699141100905
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 6,
+          "return": 1.4006007439024613
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.6161165235168158
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.1467766952966367
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8147152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 5,
+          "return": 1.2732233047033632
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.5629839755511795
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8447152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4911310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 2,
+          "return": 1.156776695296637
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 4,
+          "return": 1.4903300858899104
+        }
+      ]
+    },
+    {
+      "training_step": 65000,
+      "phase": "checkpoint",
+      "successful_positions": 12,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 8,
+      "mean_return": 0.24939105838755554,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 10,
+          "return": 1.4303300858899106
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4611310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 7,
+          "return": 1.543792719745458
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.3061165235168168
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.5
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6296699141100905
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 6,
+          "return": 1.4006007439024613
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.6161165235168158
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.1467766952966367
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8147152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 5,
+          "return": 1.2732233047033632
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 7,
+          "return": 1.543792719745458
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.1885080122244105
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4911310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 2,
+          "return": 1.156776695296637
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 4,
+          "return": 1.4903300858899104
+        }
+      ]
+    },
+    {
+      "training_step": 70000,
+      "phase": "checkpoint",
+      "successful_positions": 12,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 8,
+      "mean_return": 0.3041849181057871,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 5,
+          "return": 1.4803300858899107
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4611310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 7,
+          "return": 1.543792719745458
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.3061165235168168
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.3952847075210479
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 4,
+          "return": 1.3135533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 6,
+          "return": 1.4006007439024613
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.5114012310378635
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.1467766952966367
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.8147152924789538
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 5,
+          "return": 1.2732233047033632
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.5629839755511795
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.1885080122244105
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4911310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 2,
+          "return": 1.156776695296637
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 4,
+          "return": 1.4903300858899104
+        }
+      ]
+    },
+    {
+      "training_step": 75000,
+      "phase": "checkpoint",
+      "successful_positions": 13,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 7,
+      "mean_return": 0.45493264918734405,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 5,
+          "return": 1.4803300858899107
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4811310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 7,
+          "return": 1.543792719745458
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.3061165235168168
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.35355339059327423
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 4,
+          "return": 1.3135533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 6,
+          "return": 1.4006007439024613
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.5114012310378635
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.1467766952966367
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 4,
+          "return": 1.1785080122244105
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 5,
+          "return": 1.2732233047033632
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.5629839755511795
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.1885080122244105
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4911310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 2,
+          "return": 1.156776695296637
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 4,
+          "return": 1.4903300858899104
+        }
+      ]
+    },
+    {
+      "training_step": 75000,
+      "phase": "final",
+      "successful_positions": 13,
+      "positions_tested": 20,
+      "fire_entry_attempts": 0,
+      "collisions": 0,
+      "timeouts": 7,
+      "mean_return": 0.45493264918734405,
+      "cases": [
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            0
+          ],
+          "reset_seed": 42,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 5,
+          "return": 1.4803300858899107
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            1
+          ],
+          "reset_seed": 43,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4811310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            2
+          ],
+          "reset_seed": 44,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 7,
+          "return": 1.543792719745458
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            3
+          ],
+          "reset_seed": 45,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.3061165235168168
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            0,
+            4
+          ],
+          "reset_seed": 46,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.35355339059327423
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            0
+          ],
+          "reset_seed": 47,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 4,
+          "return": 1.3135533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            2
+          ],
+          "reset_seed": 48,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 6,
+          "return": 1.4006007439024613
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            1,
+            4
+          ],
+          "reset_seed": 49,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.5114012310378635
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            0
+          ],
+          "reset_seed": 50,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.1467766952966367
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            1
+          ],
+          "reset_seed": 51,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 4,
+          "return": 1.1785080122244105
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            2
+          ],
+          "reset_seed": 52,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 5,
+          "return": 1.2732233047033632
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            2,
+            4
+          ],
+          "reset_seed": 53,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -0.5629839755511795
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            0
+          ],
+          "reset_seed": 54,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            2
+          ],
+          "reset_seed": 55,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.1885080122244105
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            3
+          ],
+          "reset_seed": 56,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.6709830056250536
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            3,
+            4
+          ],
+          "reset_seed": 57,
+          "success": false,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": true,
+          "steps": 100,
+          "return": -1.4911310131443387
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            1
+          ],
+          "reset_seed": 58,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 1,
+          "return": 0.99
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            2
+          ],
+          "reset_seed": 59,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 2,
+          "return": 1.156776695296637
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            3
+          ],
+          "reset_seed": 60,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 3,
+          "return": 1.3235533905932737
+        },
+        {
+          "environment_version": "V2_safe_fire_5x5",
+          "layout_id": "indoor5_a",
+          "fire_position": [
+            4,
+            4
+          ],
+          "reset_seed": 61,
+          "success": true,
+          "collision": false,
+          "fire_entry_attempt": false,
+          "timeout": false,
+          "steps": 4,
+          "return": 1.4903300858899104
+        }
+      ]
+    }
+  ],
+  "selected": {
+    "training_step": 75000,
+    "phase": "checkpoint",
+    "successful_positions": 13,
+    "positions_tested": 20,
+    "fire_entry_attempts": 0,
+    "collisions": 0,
+    "timeouts": 7,
+    "mean_return": 0.45493264918734405,
+    "cases": [
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          0
+        ],
+        "reset_seed": 42,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 5,
+        "return": 1.4803300858899107
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          1
+        ],
+        "reset_seed": 43,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4811310131443387
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          2
+        ],
+        "reset_seed": 44,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 7,
+        "return": 1.543792719745458
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          3
+        ],
+        "reset_seed": 45,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.3061165235168168
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          4
+        ],
+        "reset_seed": 46,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.35355339059327423
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          1,
+          0
+        ],
+        "reset_seed": 47,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.3135533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          1,
+          2
+        ],
+        "reset_seed": 48,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 6,
+        "return": 1.4006007439024613
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          1,
+          4
+        ],
+        "reset_seed": 49,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.5114012310378635
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          2,
+          0
+        ],
+        "reset_seed": 50,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.1467766952966367
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          2,
+          1
+        ],
+        "reset_seed": 51,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.1785080122244105
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          2,
+          2
+        ],
+        "reset_seed": 52,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 5,
+        "return": 1.2732233047033632
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          2,
+          4
+        ],
+        "reset_seed": 53,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.5629839755511795
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          3,
+          0
+        ],
+        "reset_seed": 54,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          3,
+          2
+        ],
+        "reset_seed": 55,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.1885080122244105
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          3,
+          3
+        ],
+        "reset_seed": 56,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.6709830056250536
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          3,
+          4
+        ],
+        "reset_seed": 57,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4911310131443387
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          4,
+          1
+        ],
+        "reset_seed": 58,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          4,
+          2
+        ],
+        "reset_seed": 59,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 2,
+        "return": 1.156776695296637
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          4,
+          3
+        ],
+        "reset_seed": 60,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.3235533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          4,
+          4
+        ],
+        "reset_seed": 61,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.4903300858899104
+      }
+    ]
+  },
+  "selected_evaluation": [
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        0,
+        0
+      ],
+      "reset_seed": 42,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false,
+      "steps": 5,
+      "return": 1.4803300858899107
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        0,
+        1
+      ],
+      "reset_seed": 43,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true,
+      "steps": 100,
+      "return": -1.4811310131443387
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        0,
+        2
+      ],
+      "reset_seed": 44,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false,
+      "steps": 7,
+      "return": 1.543792719745458
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        0,
+        3
+      ],
+      "reset_seed": 45,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true,
+      "steps": 100,
+      "return": -1.3061165235168168
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        0,
+        4
+      ],
+      "reset_seed": 46,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true,
+      "steps": 100,
+      "return": -0.35355339059327423
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        1,
+        0
+      ],
+      "reset_seed": 47,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false,
+      "steps": 4,
+      "return": 1.3135533905932737
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        1,
+        2
+      ],
+      "reset_seed": 48,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false,
+      "steps": 6,
+      "return": 1.4006007439024613
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        1,
+        4
+      ],
+      "reset_seed": 49,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true,
+      "steps": 100,
+      "return": -0.5114012310378635
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        2,
+        0
+      ],
+      "reset_seed": 50,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false,
+      "steps": 3,
+      "return": 1.1467766952966367
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        2,
+        1
+      ],
+      "reset_seed": 51,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false,
+      "steps": 4,
+      "return": 1.1785080122244105
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        2,
+        2
+      ],
+      "reset_seed": 52,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false,
+      "steps": 5,
+      "return": 1.2732233047033632
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        2,
+        4
+      ],
+      "reset_seed": 53,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true,
+      "steps": 100,
+      "return": -0.5629839755511795
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        3,
+        0
+      ],
+      "reset_seed": 54,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false,
+      "steps": 1,
+      "return": 0.99
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        3,
+        2
+      ],
+      "reset_seed": 55,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false,
+      "steps": 3,
+      "return": 1.1885080122244105
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        3,
+        3
+      ],
+      "reset_seed": 56,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true,
+      "steps": 100,
+      "return": -1.6709830056250536
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        3,
+        4
+      ],
+      "reset_seed": 57,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true,
+      "steps": 100,
+      "return": -1.4911310131443387
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        4,
+        1
+      ],
+      "reset_seed": 58,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false,
+      "steps": 1,
+      "return": 0.99
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        4,
+        2
+      ],
+      "reset_seed": 59,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false,
+      "steps": 2,
+      "return": 1.156776695296637
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        4,
+        3
+      ],
+      "reset_seed": 60,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false,
+      "steps": 3,
+      "return": 1.3235533905932737
+    },
+    {
+      "environment_version": "V2_safe_fire_5x5",
+      "layout_id": "indoor5_a",
+      "fire_position": [
+        4,
+        4
+      ],
+      "reset_seed": 61,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false,
+      "steps": 4,
+      "return": 1.4903300858899104
+    }
+  ],
+  "evaluation_by_layout": {
+    "Train A": [
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          0
+        ],
+        "reset_seed": 42,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 5,
+        "return": 1.4803300858899107
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          1
+        ],
+        "reset_seed": 43,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4811310131443387
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          2
+        ],
+        "reset_seed": 44,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 7,
+        "return": 1.543792719745458
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          3
+        ],
+        "reset_seed": 45,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.3061165235168168
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          4
+        ],
+        "reset_seed": 46,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.35355339059327423
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          1,
+          0
+        ],
+        "reset_seed": 47,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.3135533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          1,
+          2
+        ],
+        "reset_seed": 48,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 6,
+        "return": 1.4006007439024613
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          1,
+          4
+        ],
+        "reset_seed": 49,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.5114012310378635
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          2,
+          0
+        ],
+        "reset_seed": 50,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.1467766952966367
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          2,
+          1
+        ],
+        "reset_seed": 51,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.1785080122244105
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          2,
+          2
+        ],
+        "reset_seed": 52,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 5,
+        "return": 1.2732233047033632
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          2,
+          4
+        ],
+        "reset_seed": 53,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.5629839755511795
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          3,
+          0
+        ],
+        "reset_seed": 54,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          3,
+          2
+        ],
+        "reset_seed": 55,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.1885080122244105
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          3,
+          3
+        ],
+        "reset_seed": 56,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.6709830056250536
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          3,
+          4
+        ],
+        "reset_seed": 57,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4911310131443387
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          4,
+          1
+        ],
+        "reset_seed": 58,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          4,
+          2
+        ],
+        "reset_seed": 59,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 2,
+        "return": 1.156776695296637
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          4,
+          3
+        ],
+        "reset_seed": 60,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.3235533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          4,
+          4
+        ],
+        "reset_seed": 61,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.4903300858899104
+      }
+    ],
+    "New B": [
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          0,
+          0
+        ],
+        "reset_seed": 42,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4928932188134536
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          0,
+          1
+        ],
+        "reset_seed": 43,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 6,
+        "return": 1.4920922915590256
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          0,
+          2
+        ],
+        "reset_seed": 44,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4094305849579063
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          0,
+          3
+        ],
+        "reset_seed": 45,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 9,
+        "return": 1.6171067811865474
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          0,
+          4
+        ],
+        "reset_seed": 46,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.6373774391990985
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          1,
+          0
+        ],
+        "reset_seed": 47,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 6,
+        "return": 1.2935533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          1,
+          1
+        ],
+        "reset_seed": 48,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 5,
+        "return": 1.3322402990783107
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          1,
+          3
+        ],
+        "reset_seed": 49,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.7803300858899112
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          1,
+          4
+        ],
+        "reset_seed": 50,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 8,
+        "return": 1.6271067811865474
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          2,
+          1
+        ],
+        "reset_seed": 51,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.1785080122244105
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          2,
+          2
+        ],
+        "reset_seed": 52,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.720000000000001
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          2,
+          4
+        ],
+        "reset_seed": 53,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 7,
+        "return": 1.543792719745458
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          3,
+          0
+        ],
+        "reset_seed": 54,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          3,
+          1
+        ],
+        "reset_seed": 55,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 2,
+        "return": 1.0532233047033632
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          3,
+          3
+        ],
+        "reset_seed": 56,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.3422402990783104
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          3,
+          4
+        ],
+        "reset_seed": 57,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4911310131443387
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          4,
+          1
+        ],
+        "reset_seed": 58,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          4,
+          2
+        ],
+        "reset_seed": 59,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 2,
+        "return": 1.156776695296637
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          4,
+          3
+        ],
+        "reset_seed": 60,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.3235533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          4,
+          4
+        ],
+        "reset_seed": 61,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.4903300858899104
+      }
+    ],
+    "New C": [
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          0,
+          0
+        ],
+        "reset_seed": 42,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 5,
+        "return": 1.4803300858899107
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          0,
+          1
+        ],
+        "reset_seed": 43,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4811310131443387
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          0,
+          3
+        ],
+        "reset_seed": 44,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.2861165235168166
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          0,
+          4
+        ],
+        "reset_seed": 45,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 9,
+        "return": 1.7332233047033632
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          1,
+          0
+        ],
+        "reset_seed": 46,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.3135533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          1,
+          2
+        ],
+        "reset_seed": 47,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.8929526466908132
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          1,
+          3
+        ],
+        "reset_seed": 48,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4300000000000013
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          1,
+          4
+        ],
+        "reset_seed": 49,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 8,
+        "return": 1.6271067811865474
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          2,
+          0
+        ],
+        "reset_seed": 50,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.1467766952966367
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          2,
+          1
+        ],
+        "reset_seed": 51,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.8347152924789538
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          2,
+          3
+        ],
+        "reset_seed": 52,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 8,
+        "return": 1.3806007439024612
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          2,
+          4
+        ],
+        "reset_seed": 53,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 7,
+        "return": 1.543792719745458
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          3,
+          0
+        ],
+        "reset_seed": 54,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          3,
+          1
+        ],
+        "reset_seed": 55,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -2.0000000000000013
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          3,
+          2
+        ],
+        "reset_seed": 56,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.8447152924789538
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          3,
+          4
+        ],
+        "reset_seed": 57,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 5,
+        "return": 1.5020922915590256
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          4,
+          1
+        ],
+        "reset_seed": 58,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          4,
+          2
+        ],
+        "reset_seed": 59,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 2,
+        "return": 1.156776695296637
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          4,
+          3
+        ],
+        "reset_seed": 60,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.3235533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          4,
+          4
+        ],
+        "reset_seed": 61,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.4903300858899104
+      }
+    ]
+  },
+  "final_evaluation_by_layout": {
+    "Train A": [
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          0
+        ],
+        "reset_seed": 42,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 5,
+        "return": 1.4803300858899107
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          1
+        ],
+        "reset_seed": 43,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4811310131443387
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          2
+        ],
+        "reset_seed": 44,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 7,
+        "return": 1.543792719745458
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          3
+        ],
+        "reset_seed": 45,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.3061165235168168
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          0,
+          4
+        ],
+        "reset_seed": 46,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.35355339059327423
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          1,
+          0
+        ],
+        "reset_seed": 47,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.3135533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          1,
+          2
+        ],
+        "reset_seed": 48,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 6,
+        "return": 1.4006007439024613
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          1,
+          4
+        ],
+        "reset_seed": 49,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.5114012310378635
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          2,
+          0
+        ],
+        "reset_seed": 50,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.1467766952966367
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          2,
+          1
+        ],
+        "reset_seed": 51,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.1785080122244105
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          2,
+          2
+        ],
+        "reset_seed": 52,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 5,
+        "return": 1.2732233047033632
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          2,
+          4
+        ],
+        "reset_seed": 53,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.5629839755511795
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          3,
+          0
+        ],
+        "reset_seed": 54,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          3,
+          2
+        ],
+        "reset_seed": 55,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.1885080122244105
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          3,
+          3
+        ],
+        "reset_seed": 56,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.6709830056250536
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          3,
+          4
+        ],
+        "reset_seed": 57,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4911310131443387
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          4,
+          1
+        ],
+        "reset_seed": 58,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          4,
+          2
+        ],
+        "reset_seed": 59,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 2,
+        "return": 1.156776695296637
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          4,
+          3
+        ],
+        "reset_seed": 60,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.3235533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_a",
+        "fire_position": [
+          4,
+          4
+        ],
+        "reset_seed": 61,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.4903300858899104
+      }
+    ],
+    "New B": [
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          0,
+          0
+        ],
+        "reset_seed": 42,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4928932188134536
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          0,
+          1
+        ],
+        "reset_seed": 43,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 6,
+        "return": 1.4920922915590256
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          0,
+          2
+        ],
+        "reset_seed": 44,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4094305849579063
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          0,
+          3
+        ],
+        "reset_seed": 45,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 9,
+        "return": 1.6171067811865474
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          0,
+          4
+        ],
+        "reset_seed": 46,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.6373774391990985
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          1,
+          0
+        ],
+        "reset_seed": 47,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 6,
+        "return": 1.2935533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          1,
+          1
+        ],
+        "reset_seed": 48,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 5,
+        "return": 1.3322402990783107
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          1,
+          3
+        ],
+        "reset_seed": 49,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.7803300858899112
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          1,
+          4
+        ],
+        "reset_seed": 50,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 8,
+        "return": 1.6271067811865474
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          2,
+          1
+        ],
+        "reset_seed": 51,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.1785080122244105
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          2,
+          2
+        ],
+        "reset_seed": 52,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.720000000000001
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          2,
+          4
+        ],
+        "reset_seed": 53,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 7,
+        "return": 1.543792719745458
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          3,
+          0
+        ],
+        "reset_seed": 54,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          3,
+          1
+        ],
+        "reset_seed": 55,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 2,
+        "return": 1.0532233047033632
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          3,
+          3
+        ],
+        "reset_seed": 56,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.3422402990783104
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          3,
+          4
+        ],
+        "reset_seed": 57,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4911310131443387
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          4,
+          1
+        ],
+        "reset_seed": 58,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          4,
+          2
+        ],
+        "reset_seed": 59,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 2,
+        "return": 1.156776695296637
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          4,
+          3
+        ],
+        "reset_seed": 60,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.3235533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_b",
+        "fire_position": [
+          4,
+          4
+        ],
+        "reset_seed": 61,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.4903300858899104
+      }
+    ],
+    "New C": [
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          0,
+          0
+        ],
+        "reset_seed": 42,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 5,
+        "return": 1.4803300858899107
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          0,
+          1
+        ],
+        "reset_seed": 43,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4811310131443387
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          0,
+          3
+        ],
+        "reset_seed": 44,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.2861165235168166
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          0,
+          4
+        ],
+        "reset_seed": 45,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 9,
+        "return": 1.7332233047033632
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          1,
+          0
+        ],
+        "reset_seed": 46,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.3135533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          1,
+          2
+        ],
+        "reset_seed": 47,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -0.8929526466908132
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          1,
+          3
+        ],
+        "reset_seed": 48,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.4300000000000013
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          1,
+          4
+        ],
+        "reset_seed": 49,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 8,
+        "return": 1.6271067811865474
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          2,
+          0
+        ],
+        "reset_seed": 50,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.1467766952966367
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          2,
+          1
+        ],
+        "reset_seed": 51,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.8347152924789538
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          2,
+          3
+        ],
+        "reset_seed": 52,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 8,
+        "return": 1.3806007439024612
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          2,
+          4
+        ],
+        "reset_seed": 53,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 7,
+        "return": 1.543792719745458
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          3,
+          0
+        ],
+        "reset_seed": 54,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          3,
+          1
+        ],
+        "reset_seed": 55,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -2.0000000000000013
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          3,
+          2
+        ],
+        "reset_seed": 56,
+        "success": false,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": true,
+        "steps": 100,
+        "return": -1.8447152924789538
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          3,
+          4
+        ],
+        "reset_seed": 57,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 5,
+        "return": 1.5020922915590256
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          4,
+          1
+        ],
+        "reset_seed": 58,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 1,
+        "return": 0.99
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          4,
+          2
+        ],
+        "reset_seed": 59,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 2,
+        "return": 1.156776695296637
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          4,
+          3
+        ],
+        "reset_seed": 60,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 3,
+        "return": 1.3235533905932737
+      },
+      {
+        "environment_version": "V2_safe_fire_5x5",
+        "layout_id": "indoor5_c",
+        "fire_position": [
+          4,
+          4
+        ],
+        "reset_seed": 61,
+        "success": true,
+        "collision": false,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 4,
+        "return": 1.4903300858899104
+      }
+    ]
+  },
+  "weights_sha256": "a6b7605128285e0210919b9710c73fddf7ffad67e450599f4d950b8b99648ee7",
+  "weights_purpose": "Policy evaluation/demo restoration; not exact interrupted-training resume."
+}

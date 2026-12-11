@@ -1,0 +1,13 @@
+Algorithm,Action_Budget,Successes_Gained_vs_600,Successes_Lost_vs_600,Mean_Action_Difference
+DQN,400,0,0,-20.25
+DQN,500,0,0,-10.25
+DQN,700,0,0,9.95
+DQN,800,0,0,20.05
+QR-DQN,400,0,0,-30.0
+QR-DQN,500,0,0,-15.0
+QR-DQN,700,0,0,15.0
+QR-DQN,800,0,0,30.0
+PPO,400,0,0,-43.1
+PPO,500,0,0,-21.55
+PPO,700,0,0,21.6
+PPO,800,0,0,43.2

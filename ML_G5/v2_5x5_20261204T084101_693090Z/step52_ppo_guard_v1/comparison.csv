@@ -1,0 +1,7 @@
+﻿layout,controller,cases,success_percent,collision_percent,fire_entry_attempt_percent,timeout_percent,mean_return,intervention_actions,episodes_with_intervention,unsafe_proposals
+Train A,Pure PPO,60,100.0,0.0,0.0,0.0,1.3660137136022346,0,0,0
+Train A,PPO + guard,60,100.0,0.0,0.0,0.0,1.3660137136022346,0,0,0
+New B,Pure PPO,60,100.0,0.0,0.0,0.0,1.3674871197886445,0,0,0
+New B,PPO + guard,60,100.0,0.0,0.0,0.0,1.3674871197886445,0,0,0
+New C,Pure PPO,60,95.0,3.3333333333333335,0.0,1.6666666666666667,1.2413206880641519,0,0,2
+New C,PPO + guard,60,95.0,0.0,0.0,5.0,1.2489873547308183,78,2,78

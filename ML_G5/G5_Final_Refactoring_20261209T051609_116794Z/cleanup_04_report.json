@@ -1,0 +1,23 @@
+{
+  "simulation_module": "/content/drive/MyDrive/ML_G5/G5_Final_Refactoring_20261209T051609_116794Z/Final_Project/engine/simulation.py",
+  "simulation_sha256": "0cf3606214fa9e1e4361b9eba4bab98fcd645e313f8a4947b2aa5b80282232be",
+  "test_module": "/content/drive/MyDrive/ML_G5/G5_Final_Refactoring_20261209T051609_116794Z/Final_Project/tests/test_simulation.py",
+  "test_sha256": "6032c1ff5476d7452b2d1a2e9e7940c9ea46310a3cd1983015fea5c6cbbd5e30",
+  "verification": {
+    "original_episodes": 90,
+    "historical_frames": 6247,
+    "diagnostic_episodes": 45,
+    "comparison_presets": 5,
+    "synchronized_demo_checks": 6,
+    "individual_algorithm_selection": true,
+    "original_integrity": 271,
+    "training_performed": false
+  },
+  "advanced_only_application": true,
+  "standard_research_preserved": true,
+  "historical_runtime_required": false,
+  "original_environment_modified": false,
+  "original_reward_modified": false,
+  "original_models_modified": false,
+  "training_performed": false
+}

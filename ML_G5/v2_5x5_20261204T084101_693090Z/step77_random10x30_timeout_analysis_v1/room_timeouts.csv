@@ -1,0 +1,101 @@
+﻿seed,planner_actions,DQN_timeout,QR-DQN_timeout,PPO_timeout,timeout_count,timed_out_models
+800000,27,False,True,False,1,QR-DQN
+800001,7,False,False,False,0,
+800002,37,True,False,False,1,DQN
+800003,11,False,True,False,1,QR-DQN
+800004,32,True,True,False,2,"DQN, QR-DQN"
+800005,15,False,True,False,1,QR-DQN
+800006,11,True,False,False,1,DQN
+800007,13,True,True,False,2,"DQN, QR-DQN"
+800008,26,True,True,False,2,"DQN, QR-DQN"
+800009,5,False,False,False,0,
+800010,27,True,True,False,2,"DQN, QR-DQN"
+800011,17,True,True,False,2,"DQN, QR-DQN"
+800012,25,True,False,False,1,DQN
+800013,15,False,False,False,0,
+800014,16,False,False,False,0,
+800015,16,True,True,False,2,"DQN, QR-DQN"
+800016,29,True,True,False,2,"DQN, QR-DQN"
+800017,26,True,False,False,1,DQN
+800018,27,True,False,False,1,DQN
+800019,4,True,True,False,2,"DQN, QR-DQN"
+800020,13,True,False,False,1,DQN
+800021,26,False,True,False,1,QR-DQN
+800022,14,False,False,False,0,
+800023,38,True,True,False,2,"DQN, QR-DQN"
+800024,22,True,False,True,2,"DQN, PPO"
+800025,25,False,False,False,0,
+800026,6,True,True,False,2,"DQN, QR-DQN"
+800027,15,False,False,False,0,
+800028,30,False,False,False,0,
+800029,29,True,False,False,1,DQN
+800030,11,True,True,False,2,"DQN, QR-DQN"
+800031,18,False,False,False,0,
+800032,27,False,True,False,1,QR-DQN
+800033,32,False,False,False,0,
+800034,4,True,False,True,2,"DQN, PPO"
+800035,22,False,False,False,0,
+800036,22,True,True,False,2,"DQN, QR-DQN"
+800037,4,False,False,False,0,
+800038,17,True,True,False,2,"DQN, QR-DQN"
+800039,26,True,True,False,2,"DQN, QR-DQN"
+800040,15,False,True,False,1,QR-DQN
+800041,27,False,True,False,1,QR-DQN
+800042,22,True,True,False,2,"DQN, QR-DQN"
+800043,9,False,False,False,0,
+800044,9,False,True,False,1,QR-DQN
+800045,18,False,False,False,0,
+800046,8,False,False,False,0,
+800047,41,True,True,False,2,"DQN, QR-DQN"
+800048,30,False,True,False,1,QR-DQN
+800049,15,False,True,False,1,QR-DQN
+800050,25,False,True,False,1,QR-DQN
+800051,30,True,True,False,2,"DQN, QR-DQN"
+800052,13,True,True,False,2,"DQN, QR-DQN"
+800053,6,False,False,False,0,
+800054,17,True,False,False,1,DQN
+800055,3,True,False,False,1,DQN
+800056,4,True,False,False,1,DQN
+800057,16,False,True,False,1,QR-DQN
+800058,25,False,False,False,0,
+800059,17,True,True,False,2,"DQN, QR-DQN"
+800060,16,False,True,False,1,QR-DQN
+800061,10,False,False,False,0,
+800062,7,False,False,False,0,
+800063,14,False,False,False,0,
+800064,32,True,True,False,2,"DQN, QR-DQN"
+800065,13,False,True,False,1,QR-DQN
+800066,27,False,True,False,1,QR-DQN
+800067,17,False,True,False,1,QR-DQN
+800068,31,True,True,False,2,"DQN, QR-DQN"
+800069,22,True,True,True,3,"DQN, QR-DQN, PPO"
+800070,21,False,True,False,1,QR-DQN
+800071,12,True,False,False,1,DQN
+800072,21,True,True,False,2,"DQN, QR-DQN"
+800073,23,False,False,False,0,
+800074,8,False,False,False,0,
+800075,29,True,False,False,1,DQN
+800076,17,False,True,False,1,QR-DQN
+800077,25,False,True,False,1,QR-DQN
+800078,10,False,True,False,1,QR-DQN
+800079,11,True,True,False,2,"DQN, QR-DQN"
+800080,13,False,True,False,1,QR-DQN
+800081,17,False,True,False,1,QR-DQN
+800082,19,True,True,False,2,"DQN, QR-DQN"
+800083,28,True,False,False,1,DQN
+800084,21,True,False,False,1,DQN
+800085,13,True,True,False,2,"DQN, QR-DQN"
+800086,9,False,True,False,1,QR-DQN
+800087,22,True,True,False,2,"DQN, QR-DQN"
+800088,38,True,True,False,2,"DQN, QR-DQN"
+800089,21,False,True,False,1,QR-DQN
+800090,5,False,False,False,0,
+800091,33,True,True,False,2,"DQN, QR-DQN"
+800092,23,False,True,False,1,QR-DQN
+800093,21,True,True,True,3,"DQN, QR-DQN, PPO"
+800094,1,False,False,False,0,
+800095,17,True,True,False,2,"DQN, QR-DQN"
+800096,8,False,True,False,1,QR-DQN
+800097,23,True,True,False,2,"DQN, QR-DQN"
+800098,14,False,True,False,1,QR-DQN
+800099,5,False,False,False,0,

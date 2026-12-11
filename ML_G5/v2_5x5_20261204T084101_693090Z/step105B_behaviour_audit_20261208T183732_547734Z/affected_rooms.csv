@@ -1,0 +1,4 @@
+Controller,Immediate_Reversals,Two_Cell_Loops,Four_Step_Loops,Blocked_Moves,Repeated_Blockages,Turning_Loops,Stop_Actions
+DQN | Enhanced 25D,5,2,2,8,6,1,4
+QR-DQN | Enhanced 25D,7,3,3,4,3,0,0
+PPO | Enhanced 25D,0,0,0,7,4,0,0

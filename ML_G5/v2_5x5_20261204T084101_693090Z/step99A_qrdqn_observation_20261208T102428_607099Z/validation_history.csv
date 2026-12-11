@@ -1,0 +1,17 @@
+Group,Phase,Training steps,Validation success (%),Mean return,Mean actions,Mean blocked moves,Mean ineffective extinguish,Failed rooms with cycle
+QR_Control_7D,initial_transfer,0,60.0,-2.380387100034652,249.68,0.0,80.78,20
+QR_Control_7D,checkpoint,10000,66.0,-1.2035590219958037,215.24,23.32,0.0,17
+QR_Control_7D,checkpoint,20000,64.0,-1.569763925223529,226.66,0.48,23.34,18
+QR_Control_7D,checkpoint,30000,52.0,-3.1112554185940478,295.94,11.5,82.48,24
+QR_Control_7D,checkpoint,40000,66.0,-1.3251209931775494,213.3,0.0,12.04,17
+QR_Control_7D,checkpoint,50000,52.0,-3.0272122841868105,296.7,0.0,83.04,24
+QR_Control_7D,checkpoint,60000,60.0,-2.3412362389407217,249.48,0.0,70.18,20
+QR_Control_7D,final,60000,60.0,-2.3412362389407217,249.48,0.0,70.18,20
+QR_Enhanced_25D,initial_transfer,0,60.0,-2.380387100034652,249.68,0.0,80.78,20
+QR_Enhanced_25D,checkpoint,10000,92.0,0.599265397496643,66.5,0.0,0.34,4
+QR_Enhanced_25D,checkpoint,20000,94.0,0.7290811538624216,55.84,0.0,0.36,3
+QR_Enhanced_25D,checkpoint,30000,92.0,0.5771241658963665,68.14,0.92,1.36,4
+QR_Enhanced_25D,checkpoint,40000,96.0,0.8619953225293798,44.98,11.48,0.1,2
+QR_Enhanced_25D,checkpoint,50000,96.0,0.8683027339821419,44.2,0.12,0.02,2
+QR_Enhanced_25D,checkpoint,60000,94.0,0.7348991918508843,55.54,23.02,0.0,3
+QR_Enhanced_25D,final,60000,94.0,0.7358991918508841,55.44,23.02,0.0,3

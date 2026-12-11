@@ -1,0 +1,1523 @@
+{
+  "ppo_new_c_counts": {
+    "success": 57,
+    "collision": 2,
+    "fire_entry_attempt": 0,
+    "timeout": 1
+  },
+  "cases": [
+    {
+      "fire_position": [
+        1,
+        2
+      ],
+      "outcome": {
+        "success": false,
+        "collision": true,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 23,
+        "return": -0.842622560800902
+      },
+      "trace": [
+        {
+          "step": 1,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              0
+            ],
+            "heading": 0,
+            "observation": [
+              1.0,
+              0.1111111119389534,
+              0.1111111119389534,
+              1.0,
+              0.6373774409294128,
+              0.31283295154571533,
+              1.0
+            ],
+            "front_range_grid_units": 4.5,
+            "front_cell": [
+              4,
+              1
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            1
+          ],
+          "reward": 0.06836044482415062,
+          "collision": false
+        },
+        {
+          "step": 2,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              1
+            ],
+            "heading": 0,
+            "observation": [
+              0.7777777910232544,
+              0.1111111119389534,
+              0.3333333432674408,
+              0.5555555820465088,
+              0.55901700258255,
+              0.39758360385894775,
+              1.0
+            ],
+            "front_range_grid_units": 3.5,
+            "front_cell": [
+              4,
+              2
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            2
+          ],
+          "reward": 0.01868690848503681,
+          "collision": false
+        },
+        {
+          "step": 3,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              2
+            ],
+            "heading": 0,
+            "observation": [
+              0.5555555820465088,
+              0.1111111119389534,
+              0.5555555820465088,
+              0.3333333432674408,
+              0.5303301215171814,
+              0.5,
+              1.0
+            ],
+            "front_range_grid_units": 2.5,
+            "front_cell": [
+              4,
+              3
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            3
+          ],
+          "reward": -0.038686908485036815,
+          "collision": false
+        },
+        {
+          "step": 4,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              3
+            ],
+            "heading": 0,
+            "observation": [
+              0.3333333432674408,
+              0.1111111119389534,
+              0.7777777910232544,
+              0.1111111119389534,
+              0.55901700258255,
+              0.6024163961410522,
+              1.0
+            ],
+            "front_range_grid_units": 1.5,
+            "front_cell": [
+              4,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            4
+          ],
+          "reward": -0.0883604448241506,
+          "collision": false
+        },
+        {
+          "step": 5,
+          "action": "turn_left",
+          "before": {
+            "position": [
+              4,
+              4
+            ],
+            "heading": 0,
+            "observation": [
+              0.1111111119389534,
+              0.1111111119389534,
+              1.0,
+              1.0,
+              0.6373774409294128,
+              0.6871670484542847,
+              1.0
+            ],
+            "front_range_grid_units": 0.5,
+            "front_cell": [
+              4,
+              5
+            ],
+            "front_kind": "boundary"
+          },
+          "position_after": [
+            4,
+            4
+          ],
+          "reward": -0.01,
+          "collision": false
+        },
+        {
+          "step": 6,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              4
+            ],
+            "heading": 3,
+            "observation": [
+              1.0,
+              0.1111111119389534,
+              0.1111111119389534,
+              1.0,
+              0.6373774409294128,
+              0.18716703355312347,
+              1.0
+            ],
+            "front_range_grid_units": 4.5,
+            "front_cell": [
+              3,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            3,
+            4
+          ],
+          "reward": 0.12737743919909802,
+          "collision": false
+        },
+        {
+          "step": 7,
+          "action": "forward",
+          "before": {
+            "position": [
+              3,
+              4
+            ],
+            "heading": 3,
+            "observation": [
+              0.7777777910232544,
+              0.1111111119389534,
+              0.3333333432674408,
+              0.1111111119389534,
+              0.5,
+              0.25,
+              1.0
+            ],
+            "front_range_grid_units": 3.5,
+            "front_cell": [
+              2,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            2,
+            4
+          ],
+          "reward": 0.09471529247895259,
+          "collision": false
+        },
+        {
+          "step": 8,
+          "action": "forward",
+          "before": {
+            "position": [
+              2,
+              4
+            ],
+            "heading": 3,
+            "observation": [
+              0.5555555820465088,
+              0.1111111119389534,
+              0.5555555820465088,
+              0.3333333432674408,
+              0.3952847123146057,
+              0.35241636633872986,
+              1.0
+            ],
+            "front_range_grid_units": 2.5,
+            "front_cell": [
+              1,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            1,
+            4
+          ],
+          "reward": 0.031731316927773666,
+          "collision": false
+        },
+        {
+          "step": 9,
+          "action": "forward",
+          "before": {
+            "position": [
+              1,
+              4
+            ],
+            "heading": 3,
+            "observation": [
+              0.3333333432674408,
+              0.1111111119389534,
+              0.7777777910232544,
+              0.5555555820465088,
+              0.3535533845424652,
+              0.5,
+              1.0
+            ],
+            "front_range_grid_units": 1.5,
+            "front_cell": [
+              0,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            0,
+            4
+          ],
+          "reward": -0.05173131692777367,
+          "collision": false
+        },
+        {
+          "step": 10,
+          "action": "turn_left",
+          "before": {
+            "position": [
+              0,
+              4
+            ],
+            "heading": 3,
+            "observation": [
+              0.1111111119389534,
+              0.1111111119389534,
+              1.0,
+              0.3333333432674408,
+              0.3952847123146057,
+              0.6475836038589478,
+              1.0
+            ],
+            "front_range_grid_units": 0.5,
+            "front_cell": [
+              -1,
+              4
+            ],
+            "front_kind": "boundary"
+          },
+          "position_after": [
+            0,
+            4
+          ],
+          "reward": -0.01,
+          "collision": false
+        },
+        {
+          "step": 11,
+          "action": "turn_left",
+          "before": {
+            "position": [
+              0,
+              4
+            ],
+            "heading": 2,
+            "observation": [
+              0.3333333432674408,
+              0.1111111119389534,
+              0.1111111119389534,
+              1.0,
+              0.3952847123146057,
+              0.14758361876010895,
+              1.0
+            ],
+            "front_range_grid_units": 1.5,
+            "front_cell": [
+              0,
+              3
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            0,
+            4
+          ],
+          "reward": -0.01,
+          "collision": false
+        },
+        {
+          "step": 12,
+          "action": "forward",
+          "before": {
+            "position": [
+              0,
+              4
+            ],
+            "heading": 1,
+            "observation": [
+              1.0,
+              0.3333333432674408,
+              0.1111111119389534,
+              0.1111111119389534,
+              0.3952847123146057,
+              -0.35241636633872986,
+              1.0
+            ],
+            "front_range_grid_units": 4.5,
+            "front_cell": [
+              1,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            1,
+            4
+          ],
+          "reward": 0.031731316927773666,
+          "collision": false
+        },
+        {
+          "step": 13,
+          "action": "forward",
+          "before": {
+            "position": [
+              1,
+              4
+            ],
+            "heading": 1,
+            "observation": [
+              0.7777777910232544,
+              0.5555555820465088,
+              0.3333333432674408,
+              0.1111111119389534,
+              0.3535533845424652,
+              -0.5,
+              1.0
+            ],
+            "front_range_grid_units": 3.5,
+            "front_cell": [
+              2,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            2,
+            4
+          ],
+          "reward": -0.05173131692777367,
+          "collision": false
+        },
+        {
+          "step": 14,
+          "action": "forward",
+          "before": {
+            "position": [
+              2,
+              4
+            ],
+            "heading": 1,
+            "observation": [
+              0.5555555820465088,
+              0.3333333432674408,
+              0.5555555820465088,
+              0.1111111119389534,
+              0.3952847123146057,
+              -0.6475836038589478,
+              1.0
+            ],
+            "front_range_grid_units": 2.5,
+            "front_cell": [
+              3,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            3,
+            4
+          ],
+          "reward": -0.11471529247895258,
+          "collision": false
+        },
+        {
+          "step": 15,
+          "action": "forward",
+          "before": {
+            "position": [
+              3,
+              4
+            ],
+            "heading": 1,
+            "observation": [
+              0.3333333432674408,
+              0.1111111119389534,
+              0.7777777910232544,
+              0.1111111119389534,
+              0.5,
+              -0.75,
+              1.0
+            ],
+            "front_range_grid_units": 1.5,
+            "front_cell": [
+              4,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            4
+          ],
+          "reward": -0.14737743919909804,
+          "collision": false
+        },
+        {
+          "step": 16,
+          "action": "turn_right",
+          "before": {
+            "position": [
+              4,
+              4
+            ],
+            "heading": 1,
+            "observation": [
+              0.1111111119389534,
+              1.0,
+              1.0,
+              0.1111111119389534,
+              0.6373774409294128,
+              -0.8128329515457153,
+              1.0
+            ],
+            "front_range_grid_units": 0.5,
+            "front_cell": [
+              5,
+              4
+            ],
+            "front_kind": "boundary"
+          },
+          "position_after": [
+            4,
+            4
+          ],
+          "reward": -0.01,
+          "collision": false
+        },
+        {
+          "step": 17,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              4
+            ],
+            "heading": 2,
+            "observation": [
+              1.0,
+              1.0,
+              0.1111111119389534,
+              0.1111111119389534,
+              0.6373774409294128,
+              -0.31283295154571533,
+              1.0
+            ],
+            "front_range_grid_units": 4.5,
+            "front_cell": [
+              4,
+              3
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            3
+          ],
+          "reward": 0.06836044482415062,
+          "collision": false
+        },
+        {
+          "step": 18,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              3
+            ],
+            "heading": 2,
+            "observation": [
+              0.7777777910232544,
+              0.1111111119389534,
+              0.3333333432674408,
+              0.1111111119389534,
+              0.55901700258255,
+              -0.39758360385894775,
+              1.0
+            ],
+            "front_range_grid_units": 3.5,
+            "front_cell": [
+              4,
+              2
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            2
+          ],
+          "reward": 0.01868690848503681,
+          "collision": false
+        },
+        {
+          "step": 19,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              2
+            ],
+            "heading": 2,
+            "observation": [
+              0.5555555820465088,
+              0.3333333432674408,
+              0.5555555820465088,
+              0.1111111119389534,
+              0.5303301215171814,
+              -0.5,
+              1.0
+            ],
+            "front_range_grid_units": 2.5,
+            "front_cell": [
+              4,
+              1
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            1
+          ],
+          "reward": -0.038686908485036815,
+          "collision": false
+        },
+        {
+          "step": 20,
+          "action": "turn_right",
+          "before": {
+            "position": [
+              4,
+              1
+            ],
+            "heading": 2,
+            "observation": [
+              0.3333333432674408,
+              0.5555555820465088,
+              0.7777777910232544,
+              0.1111111119389534,
+              0.55901700258255,
+              -0.6024163961410522,
+              1.0
+            ],
+            "front_range_grid_units": 1.5,
+            "front_cell": [
+              4,
+              0
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            1
+          ],
+          "reward": -0.01,
+          "collision": false
+        },
+        {
+          "step": 21,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              1
+            ],
+            "heading": 3,
+            "observation": [
+              0.5555555820465088,
+              0.7777777910232544,
+              0.1111111119389534,
+              0.3333333432674408,
+              0.55901700258255,
+              -0.10241638123989105,
+              1.0
+            ],
+            "front_range_grid_units": 2.5,
+            "front_cell": [
+              3,
+              1
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            3,
+            1
+          ],
+          "reward": 0.1537322868539,
+          "collision": false
+        },
+        {
+          "step": 22,
+          "action": "forward",
+          "before": {
+            "position": [
+              3,
+              1
+            ],
+            "heading": 3,
+            "observation": [
+              0.3333333432674408,
+              0.3333333432674408,
+              0.3333333432674408,
+              0.3333333432674408,
+              0.3952847123146057,
+              -0.14758361876010895,
+              1.0
+            ],
+            "front_range_grid_units": 1.5,
+            "front_cell": [
+              2,
+              1
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            2,
+            1
+          ],
+          "reward": 0.1352847075210474,
+          "collision": false
+        },
+        {
+          "step": 23,
+          "action": "forward",
+          "before": {
+            "position": [
+              2,
+              1
+            ],
+            "heading": 3,
+            "observation": [
+              0.1111111119389534,
+              0.1111111119389534,
+              0.5555555820465088,
+              0.3333333432674408,
+              0.25,
+              -0.25,
+              1.0
+            ],
+            "front_range_grid_units": 0.5,
+            "front_cell": [
+              1,
+              1
+            ],
+            "front_kind": "cabinet"
+          },
+          "position_after": [
+            2,
+            1
+          ],
+          "reward": -1.01,
+          "collision": true
+        }
+      ],
+      "algorithm": "PPO",
+      "seed": 43,
+      "layout": "New C"
+    },
+    {
+      "fire_position": [
+        1,
+        2
+      ],
+      "outcome": {
+        "success": false,
+        "collision": true,
+        "fire_entry_attempt": false,
+        "timeout": false,
+        "steps": 23,
+        "return": -0.842622560800902
+      },
+      "trace": [
+        {
+          "step": 1,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              0
+            ],
+            "heading": 0,
+            "observation": [
+              1.0,
+              0.1111111119389534,
+              0.1111111119389534,
+              1.0,
+              0.6373774409294128,
+              0.31283295154571533,
+              1.0
+            ],
+            "front_range_grid_units": 4.5,
+            "front_cell": [
+              4,
+              1
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            1
+          ],
+          "reward": 0.06836044482415062,
+          "collision": false
+        },
+        {
+          "step": 2,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              1
+            ],
+            "heading": 0,
+            "observation": [
+              0.7777777910232544,
+              0.1111111119389534,
+              0.3333333432674408,
+              0.5555555820465088,
+              0.55901700258255,
+              0.39758360385894775,
+              1.0
+            ],
+            "front_range_grid_units": 3.5,
+            "front_cell": [
+              4,
+              2
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            2
+          ],
+          "reward": 0.01868690848503681,
+          "collision": false
+        },
+        {
+          "step": 3,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              2
+            ],
+            "heading": 0,
+            "observation": [
+              0.5555555820465088,
+              0.1111111119389534,
+              0.5555555820465088,
+              0.3333333432674408,
+              0.5303301215171814,
+              0.5,
+              1.0
+            ],
+            "front_range_grid_units": 2.5,
+            "front_cell": [
+              4,
+              3
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            3
+          ],
+          "reward": -0.038686908485036815,
+          "collision": false
+        },
+        {
+          "step": 4,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              3
+            ],
+            "heading": 0,
+            "observation": [
+              0.3333333432674408,
+              0.1111111119389534,
+              0.7777777910232544,
+              0.1111111119389534,
+              0.55901700258255,
+              0.6024163961410522,
+              1.0
+            ],
+            "front_range_grid_units": 1.5,
+            "front_cell": [
+              4,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            4
+          ],
+          "reward": -0.0883604448241506,
+          "collision": false
+        },
+        {
+          "step": 5,
+          "action": "turn_left",
+          "before": {
+            "position": [
+              4,
+              4
+            ],
+            "heading": 0,
+            "observation": [
+              0.1111111119389534,
+              0.1111111119389534,
+              1.0,
+              1.0,
+              0.6373774409294128,
+              0.6871670484542847,
+              1.0
+            ],
+            "front_range_grid_units": 0.5,
+            "front_cell": [
+              4,
+              5
+            ],
+            "front_kind": "boundary"
+          },
+          "position_after": [
+            4,
+            4
+          ],
+          "reward": -0.01,
+          "collision": false
+        },
+        {
+          "step": 6,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              4
+            ],
+            "heading": 3,
+            "observation": [
+              1.0,
+              0.1111111119389534,
+              0.1111111119389534,
+              1.0,
+              0.6373774409294128,
+              0.18716703355312347,
+              1.0
+            ],
+            "front_range_grid_units": 4.5,
+            "front_cell": [
+              3,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            3,
+            4
+          ],
+          "reward": 0.12737743919909802,
+          "collision": false
+        },
+        {
+          "step": 7,
+          "action": "forward",
+          "before": {
+            "position": [
+              3,
+              4
+            ],
+            "heading": 3,
+            "observation": [
+              0.7777777910232544,
+              0.1111111119389534,
+              0.3333333432674408,
+              0.1111111119389534,
+              0.5,
+              0.25,
+              1.0
+            ],
+            "front_range_grid_units": 3.5,
+            "front_cell": [
+              2,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            2,
+            4
+          ],
+          "reward": 0.09471529247895259,
+          "collision": false
+        },
+        {
+          "step": 8,
+          "action": "forward",
+          "before": {
+            "position": [
+              2,
+              4
+            ],
+            "heading": 3,
+            "observation": [
+              0.5555555820465088,
+              0.1111111119389534,
+              0.5555555820465088,
+              0.3333333432674408,
+              0.3952847123146057,
+              0.35241636633872986,
+              1.0
+            ],
+            "front_range_grid_units": 2.5,
+            "front_cell": [
+              1,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            1,
+            4
+          ],
+          "reward": 0.031731316927773666,
+          "collision": false
+        },
+        {
+          "step": 9,
+          "action": "forward",
+          "before": {
+            "position": [
+              1,
+              4
+            ],
+            "heading": 3,
+            "observation": [
+              0.3333333432674408,
+              0.1111111119389534,
+              0.7777777910232544,
+              0.5555555820465088,
+              0.3535533845424652,
+              0.5,
+              1.0
+            ],
+            "front_range_grid_units": 1.5,
+            "front_cell": [
+              0,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            0,
+            4
+          ],
+          "reward": -0.05173131692777367,
+          "collision": false
+        },
+        {
+          "step": 10,
+          "action": "turn_left",
+          "before": {
+            "position": [
+              0,
+              4
+            ],
+            "heading": 3,
+            "observation": [
+              0.1111111119389534,
+              0.1111111119389534,
+              1.0,
+              0.3333333432674408,
+              0.3952847123146057,
+              0.6475836038589478,
+              1.0
+            ],
+            "front_range_grid_units": 0.5,
+            "front_cell": [
+              -1,
+              4
+            ],
+            "front_kind": "boundary"
+          },
+          "position_after": [
+            0,
+            4
+          ],
+          "reward": -0.01,
+          "collision": false
+        },
+        {
+          "step": 11,
+          "action": "turn_left",
+          "before": {
+            "position": [
+              0,
+              4
+            ],
+            "heading": 2,
+            "observation": [
+              0.3333333432674408,
+              0.1111111119389534,
+              0.1111111119389534,
+              1.0,
+              0.3952847123146057,
+              0.14758361876010895,
+              1.0
+            ],
+            "front_range_grid_units": 1.5,
+            "front_cell": [
+              0,
+              3
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            0,
+            4
+          ],
+          "reward": -0.01,
+          "collision": false
+        },
+        {
+          "step": 12,
+          "action": "forward",
+          "before": {
+            "position": [
+              0,
+              4
+            ],
+            "heading": 1,
+            "observation": [
+              1.0,
+              0.3333333432674408,
+              0.1111111119389534,
+              0.1111111119389534,
+              0.3952847123146057,
+              -0.35241636633872986,
+              1.0
+            ],
+            "front_range_grid_units": 4.5,
+            "front_cell": [
+              1,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            1,
+            4
+          ],
+          "reward": 0.031731316927773666,
+          "collision": false
+        },
+        {
+          "step": 13,
+          "action": "forward",
+          "before": {
+            "position": [
+              1,
+              4
+            ],
+            "heading": 1,
+            "observation": [
+              0.7777777910232544,
+              0.5555555820465088,
+              0.3333333432674408,
+              0.1111111119389534,
+              0.3535533845424652,
+              -0.5,
+              1.0
+            ],
+            "front_range_grid_units": 3.5,
+            "front_cell": [
+              2,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            2,
+            4
+          ],
+          "reward": -0.05173131692777367,
+          "collision": false
+        },
+        {
+          "step": 14,
+          "action": "forward",
+          "before": {
+            "position": [
+              2,
+              4
+            ],
+            "heading": 1,
+            "observation": [
+              0.5555555820465088,
+              0.3333333432674408,
+              0.5555555820465088,
+              0.1111111119389534,
+              0.3952847123146057,
+              -0.6475836038589478,
+              1.0
+            ],
+            "front_range_grid_units": 2.5,
+            "front_cell": [
+              3,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            3,
+            4
+          ],
+          "reward": -0.11471529247895258,
+          "collision": false
+        },
+        {
+          "step": 15,
+          "action": "forward",
+          "before": {
+            "position": [
+              3,
+              4
+            ],
+            "heading": 1,
+            "observation": [
+              0.3333333432674408,
+              0.1111111119389534,
+              0.7777777910232544,
+              0.1111111119389534,
+              0.5,
+              -0.75,
+              1.0
+            ],
+            "front_range_grid_units": 1.5,
+            "front_cell": [
+              4,
+              4
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            4
+          ],
+          "reward": -0.14737743919909804,
+          "collision": false
+        },
+        {
+          "step": 16,
+          "action": "turn_right",
+          "before": {
+            "position": [
+              4,
+              4
+            ],
+            "heading": 1,
+            "observation": [
+              0.1111111119389534,
+              1.0,
+              1.0,
+              0.1111111119389534,
+              0.6373774409294128,
+              -0.8128329515457153,
+              1.0
+            ],
+            "front_range_grid_units": 0.5,
+            "front_cell": [
+              5,
+              4
+            ],
+            "front_kind": "boundary"
+          },
+          "position_after": [
+            4,
+            4
+          ],
+          "reward": -0.01,
+          "collision": false
+        },
+        {
+          "step": 17,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              4
+            ],
+            "heading": 2,
+            "observation": [
+              1.0,
+              1.0,
+              0.1111111119389534,
+              0.1111111119389534,
+              0.6373774409294128,
+              -0.31283295154571533,
+              1.0
+            ],
+            "front_range_grid_units": 4.5,
+            "front_cell": [
+              4,
+              3
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            3
+          ],
+          "reward": 0.06836044482415062,
+          "collision": false
+        },
+        {
+          "step": 18,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              3
+            ],
+            "heading": 2,
+            "observation": [
+              0.7777777910232544,
+              0.1111111119389534,
+              0.3333333432674408,
+              0.1111111119389534,
+              0.55901700258255,
+              -0.39758360385894775,
+              1.0
+            ],
+            "front_range_grid_units": 3.5,
+            "front_cell": [
+              4,
+              2
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            2
+          ],
+          "reward": 0.01868690848503681,
+          "collision": false
+        },
+        {
+          "step": 19,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              2
+            ],
+            "heading": 2,
+            "observation": [
+              0.5555555820465088,
+              0.3333333432674408,
+              0.5555555820465088,
+              0.1111111119389534,
+              0.5303301215171814,
+              -0.5,
+              1.0
+            ],
+            "front_range_grid_units": 2.5,
+            "front_cell": [
+              4,
+              1
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            1
+          ],
+          "reward": -0.038686908485036815,
+          "collision": false
+        },
+        {
+          "step": 20,
+          "action": "turn_right",
+          "before": {
+            "position": [
+              4,
+              1
+            ],
+            "heading": 2,
+            "observation": [
+              0.3333333432674408,
+              0.5555555820465088,
+              0.7777777910232544,
+              0.1111111119389534,
+              0.55901700258255,
+              -0.6024163961410522,
+              1.0
+            ],
+            "front_range_grid_units": 1.5,
+            "front_cell": [
+              4,
+              0
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            4,
+            1
+          ],
+          "reward": -0.01,
+          "collision": false
+        },
+        {
+          "step": 21,
+          "action": "forward",
+          "before": {
+            "position": [
+              4,
+              1
+            ],
+            "heading": 3,
+            "observation": [
+              0.5555555820465088,
+              0.7777777910232544,
+              0.1111111119389534,
+              0.3333333432674408,
+              0.55901700258255,
+              -0.10241638123989105,
+              1.0
+            ],
+            "front_range_grid_units": 2.5,
+            "front_cell": [
+              3,
+              1
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            3,
+            1
+          ],
+          "reward": 0.1537322868539,
+          "collision": false
+        },
+        {
+          "step": 22,
+          "action": "forward",
+          "before": {
+            "position": [
+              3,
+              1
+            ],
+            "heading": 3,
+            "observation": [
+              0.3333333432674408,
+              0.3333333432674408,
+              0.3333333432674408,
+              0.3333333432674408,
+              0.3952847123146057,
+              -0.14758361876010895,
+              1.0
+            ],
+            "front_range_grid_units": 1.5,
+            "front_cell": [
+              2,
+              1
+            ],
+            "front_kind": "free"
+          },
+          "position_after": [
+            2,
+            1
+          ],
+          "reward": 0.1352847075210474,
+          "collision": false
+        },
+        {
+          "step": 23,
+          "action": "forward",
+          "before": {
+            "position": [
+              2,
+              1
+            ],
+            "heading": 3,
+            "observation": [
+              0.1111111119389534,
+              0.1111111119389534,
+              0.5555555820465088,
+              0.3333333432674408,
+              0.25,
+              -0.25,
+              1.0
+            ],
+            "front_range_grid_units": 0.5,
+            "front_cell": [
+              1,
+              1
+            ],
+            "front_kind": "cabinet"
+          },
+          "position_after": [
+            2,
+            1
+          ],
+          "reward": -1.01,
+          "collision": true
+        }
+      ],
+      "algorithm": "PPO",
+      "seed": 44,
+      "layout": "New C"
+    }
+  ],
+  "training_performed": false,
+  "actions_corrected": false,
+  "scope": "Audit state is logged for explanation only; model decisions use observations alone."
+}

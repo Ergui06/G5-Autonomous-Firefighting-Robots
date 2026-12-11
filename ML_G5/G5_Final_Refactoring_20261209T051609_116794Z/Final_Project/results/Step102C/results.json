@@ -1,0 +1,312 @@
+{
+  "plan_sha256": "c19de30a6c406a3943af8225ae0228043b93cb575b2fc8cdd88b803782af2a78",
+  "rooms": 30,
+  "controllers": 3,
+  "standard_records_reused": 90,
+  "advanced_evaluation_episodes": 90,
+  "comparison": [
+    {
+      "Algorithm": "DQN",
+      "Rooms": 30,
+      "Standard success (%)": 100.0,
+      "Advanced success (%)": 93.3333333333,
+      "Change (pp)": -6.6666666667,
+      "Both success": 28,
+      "Standard only success": 2,
+      "Advanced only success": 0,
+      "Both failed": 0,
+      "Standard mean actions": 22.3333333333,
+      "Advanced mean actions": 74.2
+    },
+    {
+      "Algorithm": "QR-DQN",
+      "Rooms": 30,
+      "Standard success (%)": 100.0,
+      "Advanced success (%)": 96.6666666667,
+      "Change (pp)": -3.3333333333,
+      "Both success": 29,
+      "Standard only success": 1,
+      "Advanced only success": 0,
+      "Both failed": 0,
+      "Standard mean actions": 21.2,
+      "Advanced mean actions": 48.5
+    },
+    {
+      "Algorithm": "PPO",
+      "Rooms": 30,
+      "Standard success (%)": 86.6666666667,
+      "Advanced success (%)": 90.0,
+      "Change (pp)": 3.3333333333,
+      "Both success": 25,
+      "Standard only success": 1,
+      "Advanced only success": 2,
+      "Both failed": 2,
+      "Standard mean actions": 95.7333333333,
+      "Advanced mean actions": 82.5333333333
+    }
+  ],
+  "emergency_metrics": [
+    {
+      "Controller": "DQN | Enhanced 25D",
+      "Success count": 28,
+      "Timeout count": 2,
+      "Rooms with fan collapse": 25,
+      "Success after fan collapse": 23,
+      "Rooms with furniture fires": 11,
+      "Success with furniture fires": 9,
+      "Mean ignited cells": 3.8666666667,
+      "Mean extinguished fires": 3.5333333333,
+      "Mean blocked moves": 28.4666666667,
+      "Debris blocked moves": 16,
+      "Rooms with final unreachable fire": 1
+    },
+    {
+      "Controller": "QR-DQN | Enhanced 25D",
+      "Success count": 29,
+      "Timeout count": 1,
+      "Rooms with fan collapse": 22,
+      "Success after fan collapse": 21,
+      "Rooms with furniture fires": 13,
+      "Success with furniture fires": 12,
+      "Mean ignited cells": 4.0333333333,
+      "Mean extinguished fires": 3.8666666667,
+      "Mean blocked moves": 2.7,
+      "Debris blocked moves": 2,
+      "Rooms with final unreachable fire": 1
+    },
+    {
+      "Controller": "PPO | Enhanced 25D",
+      "Success count": 27,
+      "Timeout count": 3,
+      "Rooms with fan collapse": 24,
+      "Success after fan collapse": 21,
+      "Rooms with furniture fires": 11,
+      "Success with furniture fires": 9,
+      "Mean ignited cells": 3.9666666667,
+      "Mean extinguished fires": 2.8666666667,
+      "Mean blocked moves": 60.2666666667,
+      "Debris blocked moves": 560,
+      "Rooms with final unreachable fire": 1
+    }
+  ],
+  "action_distribution": [
+    {
+      "Controller": "DQN | Enhanced 25D",
+      "forward": 347,
+      "turn_left": 124,
+      "turn_right": 105,
+      "stop": 10,
+      "extinguish": 126,
+      "backward": 1514,
+      "Total actions": 2226,
+      "Stop frequency (%)": 0.4492362983,
+      "Rooms using Stop": 4,
+      "Successful rooms using Stop": 3
+    },
+    {
+      "Controller": "QR-DQN | Enhanced 25D",
+      "forward": 575,
+      "turn_left": 180,
+      "turn_right": 4,
+      "stop": 0,
+      "extinguish": 118,
+      "backward": 578,
+      "Total actions": 1455,
+      "Stop frequency (%)": 0.0,
+      "Rooms using Stop": 0,
+      "Successful rooms using Stop": 0
+    },
+    {
+      "Controller": "PPO | Enhanced 25D",
+      "forward": 2267,
+      "turn_left": 54,
+      "turn_right": 64,
+      "stop": 0,
+      "extinguish": 91,
+      "backward": 0,
+      "Total actions": 2476,
+      "Stop frequency (%)": 0.0,
+      "Rooms using Stop": 0,
+      "Successful rooms using Stop": 0
+    }
+  ],
+  "replay_archives": [
+    {
+      "controller": "DQN | Enhanced 25D",
+      "archive": "DQN_advanced_replays.json.gz",
+      "sha256": "7b1e516346a00391f4dd374f65d51a0d7990ed13642ae3c5e6165d5559a5ad60",
+      "episodes": 30
+    },
+    {
+      "controller": "QR-DQN | Enhanced 25D",
+      "archive": "QR-DQN_advanced_replays.json.gz",
+      "sha256": "cdd059b00d763f5794c3a34d2c8f481193d05db86bb9eba19ac72d2073339490",
+      "episodes": 30
+    },
+    {
+      "controller": "PPO | Enhanced 25D",
+      "archive": "PPO_advanced_replays.json.gz",
+      "sha256": "192ef2d5c158aba83f51a67a2426bee42d02e37bf9960f17dc4f17caccf6afe9",
+      "episodes": 30
+    }
+  ],
+  "demo_examples": [
+    {
+      "controller": "DQN | Enhanced 25D",
+      "category": "fixed_reference",
+      "seed": 1300000,
+      "success": true,
+      "steps": 8,
+      "fan_collapsed": false,
+      "furniture_fires": 0,
+      "total_ignited": 1
+    },
+    {
+      "controller": "DQN | Enhanced 25D",
+      "category": "fan_collapse",
+      "seed": 1300001,
+      "success": true,
+      "steps": 32,
+      "fan_collapsed": true,
+      "furniture_fires": 0,
+      "total_ignited": 4
+    },
+    {
+      "controller": "DQN | Enhanced 25D",
+      "category": "fan_collapse_and_success",
+      "seed": 1300001,
+      "success": true,
+      "steps": 32,
+      "fan_collapsed": true,
+      "furniture_fires": 0,
+      "total_ignited": 4
+    },
+    {
+      "controller": "DQN | Enhanced 25D",
+      "category": "furniture_fire",
+      "seed": 1300004,
+      "success": true,
+      "steps": 18,
+      "fan_collapsed": true,
+      "furniture_fires": 1,
+      "total_ignited": 2
+    },
+    {
+      "controller": "DQN | Enhanced 25D",
+      "category": "timeout",
+      "seed": 1300012,
+      "success": false,
+      "steps": 600,
+      "fan_collapsed": true,
+      "furniture_fires": 2,
+      "total_ignited": 12
+    },
+    {
+      "controller": "QR-DQN | Enhanced 25D",
+      "category": "fixed_reference",
+      "seed": 1300000,
+      "success": true,
+      "steps": 9,
+      "fan_collapsed": false,
+      "furniture_fires": 0,
+      "total_ignited": 1
+    },
+    {
+      "controller": "QR-DQN | Enhanced 25D",
+      "category": "fan_collapse",
+      "seed": 1300001,
+      "success": true,
+      "steps": 80,
+      "fan_collapsed": true,
+      "furniture_fires": 3,
+      "total_ignited": 12
+    },
+    {
+      "controller": "QR-DQN | Enhanced 25D",
+      "category": "fan_collapse_and_success",
+      "seed": 1300001,
+      "success": true,
+      "steps": 80,
+      "fan_collapsed": true,
+      "furniture_fires": 3,
+      "total_ignited": 12
+    },
+    {
+      "controller": "QR-DQN | Enhanced 25D",
+      "category": "furniture_fire",
+      "seed": 1300001,
+      "success": true,
+      "steps": 80,
+      "fan_collapsed": true,
+      "furniture_fires": 3,
+      "total_ignited": 12
+    },
+    {
+      "controller": "QR-DQN | Enhanced 25D",
+      "category": "timeout",
+      "seed": 1300014,
+      "success": false,
+      "steps": 600,
+      "fan_collapsed": true,
+      "furniture_fires": 3,
+      "total_ignited": 12
+    },
+    {
+      "controller": "PPO | Enhanced 25D",
+      "category": "fixed_reference",
+      "seed": 1300000,
+      "success": true,
+      "steps": 8,
+      "fan_collapsed": false,
+      "furniture_fires": 0,
+      "total_ignited": 1
+    },
+    {
+      "controller": "PPO | Enhanced 25D",
+      "category": "fan_collapse",
+      "seed": 1300001,
+      "success": true,
+      "steps": 20,
+      "fan_collapsed": true,
+      "furniture_fires": 0,
+      "total_ignited": 1
+    },
+    {
+      "controller": "PPO | Enhanced 25D",
+      "category": "fan_collapse_and_success",
+      "seed": 1300001,
+      "success": true,
+      "steps": 20,
+      "fan_collapsed": true,
+      "furniture_fires": 0,
+      "total_ignited": 1
+    },
+    {
+      "controller": "PPO | Enhanced 25D",
+      "category": "furniture_fire",
+      "seed": 1300004,
+      "success": true,
+      "steps": 11,
+      "fan_collapsed": false,
+      "furniture_fires": 1,
+      "total_ignited": 2
+    },
+    {
+      "controller": "PPO | Enhanced 25D",
+      "category": "timeout",
+      "seed": 1300014,
+      "success": false,
+      "steps": 600,
+      "fan_collapsed": true,
+      "furniture_fires": 3,
+      "total_ignited": 12
+    }
+  ],
+  "training_performed": false,
+  "weights_modified": false,
+  "model_selection_changed": false,
+  "original_package_modified": false,
+  "evaluation_type": "Exploratory adaptation on historical rooms",
+  "full_dynamic_solvability_certified": false,
+  "physical_fire_model_calibrated": false
+}

@@ -1,0 +1,44 @@
+{
+  "signature": "668516f153c52a2847a9d17337ef8bfbf7f2a67a33e672595986dcd288fbae97",
+  "method": {
+    "version": "saved_gif_even_mp4_v1",
+    "replay_signature": "bcaf2356c98debab35d601233fe9a1bb8fa442feb2d81ba1b9a45a55be4fdbbd",
+    "gif_file": "diagnostic_replay.gif",
+    "gif_sha256": "b310aea16b2762bba98c2a96ab9fcfba877fa5663ec5bb548325835d74426922",
+    "html_sha256": "9a7b7a207bedefc4dd88cc41f1569e70dfe308fcda048aef235247b4c391ae6b",
+    "source_size": [
+      943,
+      383
+    ],
+    "gif_frames": 201,
+    "source_seconds": 52.25,
+    "output_size": [
+      944,
+      384
+    ],
+    "fps": 4,
+    "codec": "libx264",
+    "pixel_format": "yuv420p",
+    "scope": "Same recorded actions/timing. Pad right/bottom by at most1pixel; no cropping, scaling, training or new rollout."
+  },
+  "file": "diagnostic_replay_even.mp4",
+  "sha256": "9f0605faa2faa7b29a3fb05db859415cecadecd48a149ad9b4ef6282a4ad1f48",
+  "bytes": 289912,
+  "properties": {
+    "programs": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 944,
+        "height": 384,
+        "pix_fmt": "yuv420p"
+      }
+    ],
+    "format": {
+      "duration": "52.250000"
+    }
+  },
+  "decode_check_passed": true,
+  "training_performed": false,
+  "new_rollout": false
+}

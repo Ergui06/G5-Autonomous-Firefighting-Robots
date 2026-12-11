@@ -1,0 +1,682 @@
+[
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step94_dynamic_benchmark_v1/dynamic_benchmark.png",
+    "copy": "Results/Step94/dynamic_benchmark.png",
+    "sha256": "4ed9157a5e5092ca7cfd8a1ff2db65e0a58f0ee478b6effa49f3a2d1e47d81d3"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step94_dynamic_benchmark_v1/episode_results.csv",
+    "copy": "Results/Step94/episode_results.csv",
+    "sha256": "79fcbd821de4acd214cd2da394e7719739653f335c0acbce477af694cd650c88"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step94_dynamic_benchmark_v1/results.json",
+    "copy": "Results/Step94/results.json",
+    "sha256": "9dd97349468df2cb946a9d48b7e65a9b5745298f1536a0239e65bab7fda23a52"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step94_dynamic_benchmark_v1/summary.csv",
+    "copy": "Results/Step94/summary.csv",
+    "sha256": "63b18ac3a8aa6fc51071a50056ac488bb978228848e2dd06625c4fecb2d4cb0b"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step95_failure_analysis_v1/failure_behaviour_patterns.png",
+    "copy": "Results/Step95/failure_behaviour_patterns.png",
+    "sha256": "09351143381bc5b41bb7afd9508d1ab61b85e533c20db05dd3ea32fa1770cb18"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step95_failure_analysis_v1/failure_diagnostics.csv",
+    "copy": "Results/Step95/failure_diagnostics.csv",
+    "sha256": "7ae4af0ed7e6660254d4ad45a63bbb4fdc3e904f0bdda3b4d8df59bbe669358d"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step95_failure_analysis_v1/failure_pattern_summary.csv",
+    "copy": "Results/Step95/failure_pattern_summary.csv",
+    "sha256": "5e7cb484473e38a6fe2dfdd7a44c6a50635c477cdeb93d6777c385329071e49b"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step95_failure_analysis_v1/paired_comparison.csv",
+    "copy": "Results/Step95/paired_comparison.csv",
+    "sha256": "8be29fa7d966c20f0cdaca778907014159fac677111833683578d76e7ab98447"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step95_failure_analysis_v1/ppo_four_failures.csv",
+    "copy": "Results/Step95/ppo_four_failures.csv",
+    "sha256": "0905c13957f96c49d0ea2051d0b7847d33b718cc3b5cae477ac50c3c5b91ce1c"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step95_failure_analysis_v1/spread_outcome_summary.csv",
+    "copy": "Results/Step95/spread_outcome_summary.csv",
+    "sha256": "0a2207f9a3c3bb7f50aa1a78ee3f885d22315357687f701087c774b248ec0f8f"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99B_final_evaluation_20261208T104342_398182Z/episode_results.csv",
+    "copy": "Results/Step99B/episode_results.csv",
+    "sha256": "c20ab57c22ffe0667b6567ed053d4c5b33cdfc102a047692b1e24748e7e840cc"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99B_final_evaluation_20261208T104342_398182Z/final_success_table.csv",
+    "copy": "Results/Step99B/final_success_table.csv",
+    "sha256": "02604d8e20574477e540e54173bf08bcae5110c1d761956d7a9eee2b557f14b5"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99B_final_evaluation_20261208T104342_398182Z/final_test_comparison.png",
+    "copy": "Results/Step99B/final_test_comparison.png",
+    "sha256": "3b0b9a825520d7af095f3a8ea0b35ca8aed90876f64796a92cc8649d991f94e7"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99B_final_evaluation_20261208T104342_398182Z/frozen_manifest.json",
+    "copy": "Results/Step99B/frozen_manifest.json",
+    "sha256": "705c327200a52f558e1757393a48e4c3e238a82d29a87089ca334b7ac9ac5dfe"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99B_final_evaluation_20261208T104342_398182Z/paired_comparison.csv",
+    "copy": "Results/Step99B/paired_comparison.csv",
+    "sha256": "73720a1804a6705955faa834be678f2ff593bb53d519d27916153a644d214084"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99B_final_evaluation_20261208T104342_398182Z/results.json",
+    "copy": "Results/Step99B/results.json",
+    "sha256": "58e1cecfc271296de7070c58d8f7e43f7689aeee256b572bc0fe9c809f982733"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99B_final_evaluation_20261208T104342_398182Z/summary.csv",
+    "copy": "Results/Step99B/summary.csv",
+    "sha256": "e49117afa12bf6cbd3ef2aab5a73c42af1f67454630bfc8e5e3f3832e53a5362"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/DQN_seed_123/experiment.json",
+    "copy": "Results/Step99C/DQN_seed_123/experiment.json",
+    "sha256": "608c453a4a7460446012a29c8b68ac84c3ca0f55b2f418ba35c6c06aefd70bad"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/DQN_seed_456/experiment.json",
+    "copy": "Results/Step99C/DQN_seed_456/experiment.json",
+    "sha256": "9e78c64ffbffc38ed142f9aee71291603f4c6036a930ec4035765aac9493ed9b"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/PPO_seed_123/experiment.json",
+    "copy": "Results/Step99C/PPO_seed_123/experiment.json",
+    "sha256": "25365a0b53d80e2034cd916a786546e4a7c7794de43f8462a74a4a59f5cef65b"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/PPO_seed_456/experiment.json",
+    "copy": "Results/Step99C/PPO_seed_456/experiment.json",
+    "sha256": "2347d636978addfd8e88da9f9807a31a7a9827b7303cc60ef43ca6b387f50d74"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/QR-DQN_seed_123/experiment.json",
+    "copy": "Results/Step99C/QR-DQN_seed_123/experiment.json",
+    "sha256": "e6dcc44a8e7e4ef869ba904635cae3667a8109d30a0f8382c66eddf597703311"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/QR-DQN_seed_456/experiment.json",
+    "copy": "Results/Step99C/QR-DQN_seed_456/experiment.json",
+    "sha256": "333e22806a7c21cbd8e9252e02e9afda7e125c523d3e06079ee1df1db1b8629a"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/episode_results.csv",
+    "copy": "Results/Step99C/episode_results.csv",
+    "sha256": "eaf2399bf8df209539c0b7094c996229c9237b3ba85f4da40cb9c541bd94069b"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/experiment_plan.json",
+    "copy": "Results/Step99C/experiment_plan.json",
+    "sha256": "e641cc211c0dfe432ac7ea15a5ffcc62511cb11fc496ddf6ec7eac9ace809db1"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/frozen_seed_manifest.json",
+    "copy": "Results/Step99C/frozen_seed_manifest.json",
+    "sha256": "844a621635763afaff912d0fb760196b20ce1515e30d2af3a1b5ddbd84a39892"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/multiseed_comparison.png",
+    "copy": "Results/Step99C/multiseed_comparison.png",
+    "sha256": "77f8f3ab48947174ef63caca804a5848de91a1739c2f3e2e6217489f5222b28d"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/per_seed_results.csv",
+    "copy": "Results/Step99C/per_seed_results.csv",
+    "sha256": "6d85355a66f86ad59497dd60a4dfff71a8d811adc6148009d00ce8c3731c8d07"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/robustness_summary.csv",
+    "copy": "Results/Step99C/robustness_summary.csv",
+    "sha256": "5e517ad568cef46f18adece39a4d5a2feef3554484d6f8142d04d463464326d3"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step99C_multiseed_v1/training_summary.csv",
+    "copy": "Results/Step99C/training_summary.csv",
+    "sha256": "33141d9768111ee9c4f8388d7878f4ceed3fb4faa6b0fd571a4ee27d33f47be1"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step94/changed_rooms.csv",
+    "copy": "Results/Step101A/Step94/changed_rooms.csv",
+    "sha256": "c441fadc5630ecd7bc315a4e620f5f607a56b7f5f63169a197ff608a314bc601"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step94/corrected_guard_results.csv",
+    "copy": "Results/Step101A/Step94/corrected_guard_results.csv",
+    "sha256": "0615c2c4b7e28d2d96f9000632fb127b76b0bb68c0e6efb66599dba3e5b6a755"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step94/episode_results_corrected.csv",
+    "copy": "Results/Step101A/Step94/episode_results_corrected.csv",
+    "sha256": "2d90ff2520f670e8a6afd7cc48ce6d9b9251ea521166d32bb474556f2f05295a"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step94/original_guard_reproduced.csv",
+    "copy": "Results/Step101A/Step94/original_guard_reproduced.csv",
+    "sha256": "0615c2c4b7e28d2d96f9000632fb127b76b0bb68c0e6efb66599dba3e5b6a755"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step94/summary_corrected.csv",
+    "copy": "Results/Step101A/Step94/summary_corrected.csv",
+    "sha256": "c837c14036e22bb543c034dabffb69b7c45e18cc722b813c911058611865d2a3"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step95/failure_diagnostics.csv",
+    "copy": "Results/Step101A/Step95/failure_diagnostics.csv",
+    "sha256": "7ae4af0ed7e6660254d4ad45a63bbb4fdc3e904f0bdda3b4d8df59bbe669358d"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step95/failure_pattern_summary.csv",
+    "copy": "Results/Step101A/Step95/failure_pattern_summary.csv",
+    "sha256": "f17f1dcae086fb8dd5fefaaa9e9442b8af1b77e3e4c1a4d06261da808a406d0d"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step95/paired_comparison.csv",
+    "copy": "Results/Step101A/Step95/paired_comparison.csv",
+    "sha256": "8be29fa7d966c20f0cdaca778907014159fac677111833683578d76e7ab98447"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step95/spread_outcome_summary.csv",
+    "copy": "Results/Step101A/Step95/spread_outcome_summary.csv",
+    "sha256": "0a2207f9a3c3bb7f50aa1a78ee3f885d22315357687f701087c774b248ec0f8f"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step99B/changed_rooms.csv",
+    "copy": "Results/Step101A/Step99B/changed_rooms.csv",
+    "sha256": "c441fadc5630ecd7bc315a4e620f5f607a56b7f5f63169a197ff608a314bc601"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step99B/corrected_guard_results.csv",
+    "copy": "Results/Step101A/Step99B/corrected_guard_results.csv",
+    "sha256": "bb85c31bdfee45f8c8d335bbe047b215824aad5ee2cbaa6c68b85098d6330f33"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step99B/episode_results_corrected.csv",
+    "copy": "Results/Step101A/Step99B/episode_results_corrected.csv",
+    "sha256": "7e5137409317a1b2598dfeeb9176a9ed2077401c58d99c52aaaa75304ad6728a"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step99B/original_guard_reproduced.csv",
+    "copy": "Results/Step101A/Step99B/original_guard_reproduced.csv",
+    "sha256": "bb85c31bdfee45f8c8d335bbe047b215824aad5ee2cbaa6c68b85098d6330f33"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/Step99B/summary_corrected.csv",
+    "copy": "Results/Step101A/Step99B/summary_corrected.csv",
+    "sha256": "b2ee179a87f5c1f1e5e9d0dca830f0a57ff980a089cfe896b33f304b7fc29860"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/corrected_guard.py",
+    "copy": "Results/Step101A/corrected_guard.py",
+    "sha256": "722595807089ba0cd07ffda283ea4d89517467259d821daf940f5130f59a9140"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/experiment_plan.json",
+    "copy": "Results/Step101A/experiment_plan.json",
+    "sha256": "b121b41a5778d8c5cbc703d982e3b5daee294e806887bf12e2ff67b36ef573ea"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/guard_comparison.csv",
+    "copy": "Results/Step101A/guard_comparison.csv",
+    "sha256": "090635480b0b374b7fa1d70da952b49c688ee980a690742b6947c8e644095a7d"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A_guard_correction_20261208T134121_787405Z/results.json",
+    "copy": "Results/Step101A/results.json",
+    "sha256": "c4eae172153cb7b53e5972463dc00a807cdd5d78d428c21ee22076f5d6c2d7d8"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A2_code_corrections_20261208T140007_509618Z/configuration_audit.csv",
+    "copy": "Results/Step101A2/configuration_audit.csv",
+    "sha256": "33df8dfa01ff8e359432a93ebc124fb1cc1eb7a8886a987ba8dbdb4463610ffe"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A2_code_corrections_20261208T140007_509618Z/configuration_audit.json",
+    "copy": "Results/Step101A2/configuration_audit.json",
+    "sha256": "8b2123c1c8ed7e93b0836771f09e3d8dc701849c1ab6e174edb7f7a3a2155e92"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A2_code_corrections_20261208T140007_509618Z/fire_timing_tests.csv",
+    "copy": "Results/Step101A2/fire_timing_tests.csv",
+    "sha256": "e04389b3ba81cd63387b06ad2e70b6b35ea277f2c0693562890263fa68f10bb0"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A2_code_corrections_20261208T140007_509618Z/notebook_source_patches.json",
+    "copy": "Results/Step101A2/notebook_source_patches.json",
+    "sha256": "42fc28dae5cc68d6648252238bd2c68293c546ee8a5a51bf957c8489d4fc7a42"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A2_code_corrections_20261208T140007_509618Z/parameterized_environment.py",
+    "copy": "Results/Step101A2/parameterized_environment.py",
+    "sha256": "1a439a5d487b83adba5576bb2b7783bd4395d1dae403337728536bbd7002b911"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A2_code_corrections_20261208T140007_509618Z/research_assumptions.json",
+    "copy": "Results/Step101A2/research_assumptions.json",
+    "sha256": "81555b486841e493bd85ae595bb2d527866f98f60d87de18e66bd32aed0a3b21"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101A2_code_corrections_20261208T140007_509618Z/results.json",
+    "copy": "Results/Step101A2/results.json",
+    "sha256": "b49c8192b682dca7473a6207a9fc5503995203e6b8fe64956e9ea82ccea9f165"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101B_large_scale_v1/episode_results.csv",
+    "copy": "Results/Step101B/episode_results.csv",
+    "sha256": "0d8ca039d46cf204fb84af6af062f5ea44e23f864e783096646acd4de90087c6"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101B_large_scale_v1/final_success_table.csv",
+    "copy": "Results/Step101B/final_success_table.csv",
+    "sha256": "cc22cc79a6846762985c88038a099b871d99ebcd797d353c6d4e34dfe1e08f6d"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101B_large_scale_v1/large_scale_comparison.png",
+    "copy": "Results/Step101B/large_scale_comparison.png",
+    "sha256": "3f6499e4e7f215934103e57ae1597c9c9db7f1c0a49a56af722dbceb39cdb90c"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101B_large_scale_v1/paired_comparison.csv",
+    "copy": "Results/Step101B/paired_comparison.csv",
+    "sha256": "9f5ebd6b9c2419a8395f9d6fcb0ac7c67656599eca22b5860f14cf9eb85ed2d6"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101B_large_scale_v1/plan.json",
+    "copy": "Results/Step101B/plan.json",
+    "sha256": "3b70be51f0e3ee47f28b49c82294137122fb4eff1b87e3b39051f04e5fb27c28"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101B_large_scale_v1/planner_certificates.json",
+    "copy": "Results/Step101B/planner_certificates.json",
+    "sha256": "dc064da46ba71f65cf76cd1df0e54d41281ffd9afefdac900c082460afb295fb"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101B_large_scale_v1/results.json",
+    "copy": "Results/Step101B/results.json",
+    "sha256": "2dc989a29b3e2cf86b57e56d31a0280e2a16652df0aaebb10a5ad4a1dc204569"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101B_large_scale_v1/room_difficulty.csv",
+    "copy": "Results/Step101B/room_difficulty.csv",
+    "sha256": "8b17b79472ff933f68a4900dfde8abd74eb90aa94b9b0c9e3ff61c1dbb5cf6bc"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101B_large_scale_v1/summary.csv",
+    "copy": "Results/Step101B/summary.csv",
+    "sha256": "c51707f543ce8a02ae8efb40b3a686cfefacfee34ae349ba3918d1a70d1c63c9"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101B_large_scale_v1/uncertified_rooms.json",
+    "copy": "Results/Step101B/uncertified_rooms.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/all_certificates.json",
+    "copy": "Results/Step101C1/all_certificates.json",
+    "sha256": "2fea43e391647db1a170af1b971afdb3399d8fa79cf46e603e0d17267402641e"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/baseline_equivalence.csv",
+    "copy": "Results/Step101C1/baseline_equivalence.csv",
+    "sha256": "b1b51e46138fd5c15a2fd161f43bd92364148976e5da46e5654e7d0226ec8bc6"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/baseline_results.csv",
+    "copy": "Results/Step101C1/baseline_results.csv",
+    "sha256": "7728ec4010366dae86de16940294e68e0737cf49e5054ef800f8930712e153b4"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/certificates_c24_spread25.json",
+    "copy": "Results/Step101C1/certificates_c24_spread25.json",
+    "sha256": "f6b497a9feed9b4c70c795cbccacbd69156fdf83fc1f5cb28cda5a3768e328ed"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/certificates_c36_spread15.json",
+    "copy": "Results/Step101C1/certificates_c36_spread15.json",
+    "sha256": "00c358237cda7b723491a02ec9539eca9651dd0341821356e95336d078c8b6be"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/certificates_c36_spread35.json",
+    "copy": "Results/Step101C1/certificates_c36_spread35.json",
+    "sha256": "f698d97b96eb3e4c515e4dc40004e4f1d7c5b5265f6eadde4f4e8a479e162e68"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/certificates_c36_spreadNone.json",
+    "copy": "Results/Step101C1/certificates_c36_spreadNone.json",
+    "sha256": "cc0c430f8f812414fe42a17cd85b5c11a9483e5f66df7b7bb40318567ed47f8d"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/certificates_c54_spread25.json",
+    "copy": "Results/Step101C1/certificates_c54_spread25.json",
+    "sha256": "36813e46845047e483579a09f3e4a3a3c8f6c1357ecb1526410cf0de67e5a8a4"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/density_statistics.csv",
+    "copy": "Results/Step101C1/density_statistics.csv",
+    "sha256": "45534c0d3f3f6c077384e7abb394ba00de9e1f2fcae42edf7ea6592b525ac969"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/episode_results.csv",
+    "copy": "Results/Step101C1/episode_results.csv",
+    "sha256": "15aa37d2d4b5053a7b0227ddd9fbc96c733c493ee17ec3c7963c241f4d95d290"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/evaluation_source_log.csv",
+    "copy": "Results/Step101C1/evaluation_source_log.csv",
+    "sha256": "b31659c8901f661f4bfe439e50645168aa0cbd3e0d24a1751a35416eda1e429c"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/mean_actions_table.csv",
+    "copy": "Results/Step101C1/mean_actions_table.csv",
+    "sha256": "a1d538d814204b1b33cbd1a037a0e189977c4ff433f8c3397ad94c80342b4970"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/plan.json",
+    "copy": "Results/Step101C1/plan.json",
+    "sha256": "17752da4346964f870f8914db167c51b1fb23bc15e19459b34e3425fdfbfc07a"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/results.json",
+    "copy": "Results/Step101C1/results.json",
+    "sha256": "8dff96f251740e6a38943409a17aff0de544f138d901cb2f76d86c1b3312daf0"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/solvability_summary.csv",
+    "copy": "Results/Step101C1/solvability_summary.csv",
+    "sha256": "303819d2cf7fbf1b15cc771388a3be510da8b2d693533e0cb73c2d5a5cbfc3eb"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/success_table.csv",
+    "copy": "Results/Step101C1/success_table.csv",
+    "sha256": "fe051a4540988a33cf40d0aaa08645abff156d5a65ea8059b31b8a8df3e4f4d6"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/summary.csv",
+    "copy": "Results/Step101C1/summary.csv",
+    "sha256": "0980e364dc9b8717b6841a863da6e75330121bd214ad3dab0cfee34f4b858d42"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/timer_awareness_analysis.csv",
+    "copy": "Results/Step101C1/timer_awareness_analysis.csv",
+    "sha256": "bb9bcce62b1586f30f5ebdfd0f74ce0c22f65227731437f10c10d6143d1fcbfc"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/timing_paired_statistics.csv",
+    "copy": "Results/Step101C1/timing_paired_statistics.csv",
+    "sha256": "d970c6d22568cb2d2b2d5c25722b7099a1eacf1dd5737f0b5a02e943c86184ab"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C1_environment_stress_v1/uncertified_rooms.json",
+    "copy": "Results/Step101C1/uncertified_rooms.json",
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C2_sensor_robustness_v1/baseline_equivalence.csv",
+    "copy": "Results/Step101C2/baseline_equivalence.csv",
+    "sha256": "7728ec4010366dae86de16940294e68e0737cf49e5054ef800f8930712e153b4"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C2_sensor_robustness_v1/distance_noise_table.csv",
+    "copy": "Results/Step101C2/distance_noise_table.csv",
+    "sha256": "c6969107f539f2d793b79f65fdf488a0b3bde1b31378d1cfed8bf850e2d4d9f8"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C2_sensor_robustness_v1/episode_results.csv",
+    "copy": "Results/Step101C2/episode_results.csv",
+    "sha256": "56ff81af6c96d695e80ef4fa866d1b93f12ab0ba12badaa981e082645f901717"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C2_sensor_robustness_v1/per_noise_seed.csv",
+    "copy": "Results/Step101C2/per_noise_seed.csv",
+    "sha256": "0b3e7d5d166e7d7c25fd8874477fd610a0aa5585ef3263f3b4cb30c8229f9a45"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C2_sensor_robustness_v1/per_seed_mcnemar.csv",
+    "copy": "Results/Step101C2/per_seed_mcnemar.csv",
+    "sha256": "e3a3fe8d65edba784ac2c7c23795d7b7fc552b62ede972756fa5220b52e3becb"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C2_sensor_robustness_v1/plan.json",
+    "copy": "Results/Step101C2/plan.json",
+    "sha256": "f65dd674c4c887463905bb1def9586dd95d6173b73511abab834340ff923c8de"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C2_sensor_robustness_v1/results.json",
+    "copy": "Results/Step101C2/results.json",
+    "sha256": "b466d1b9e078f19d898394111c479c65107546eaa3827d4fa20e04f09586d002"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C2_sensor_robustness_v1/summary.csv",
+    "copy": "Results/Step101C2/summary.csv",
+    "sha256": "a7635d7920369b1c0ab52efb6b1c769179d68c501a06e68139ee4ef8bde10cb2"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C2_sensor_robustness_v1/thermal_dropout_table.csv",
+    "copy": "Results/Step101C2/thermal_dropout_table.csv",
+    "sha256": "674cfacb45dda82e274d55fc665f9fd4f32bcfdccb888c4835fc6dd7362e8bc3"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C3_feature_ablation_v1/baseline_equivalence.csv",
+    "copy": "Results/Step101C3/baseline_equivalence.csv",
+    "sha256": "c02f87dfb282310da7abed56f6d12eeab3990e6be62b1ad47ac43a2f4e2b0c13"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C3_feature_ablation_v1/episode_results.csv",
+    "copy": "Results/Step101C3/episode_results.csv",
+    "sha256": "d62720d04ee47e37f5d17fb4335a5b90358f7419c060883915a15aed9a8586e6"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C3_feature_ablation_v1/exploratory_noise_cycle_analysis.csv",
+    "copy": "Results/Step101C3/exploratory_noise_cycle_analysis.csv",
+    "sha256": "657a726da56b31a6ad606ed8ab49f336c8ae26eb04391445c29c832199581991"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C3_feature_ablation_v1/failure_cycles_table.csv",
+    "copy": "Results/Step101C3/failure_cycles_table.csv",
+    "sha256": "e6277eba3cb99fc07c64065fed5bab02a925acbc947b13fab8340f7b189a78f8"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C3_feature_ablation_v1/feature_loss_table.csv",
+    "copy": "Results/Step101C3/feature_loss_table.csv",
+    "sha256": "13d37235f3a010cf56c2c01a4a366b97979d55b36679e0de266c16825de55250"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C3_feature_ablation_v1/mean_actions_table.csv",
+    "copy": "Results/Step101C3/mean_actions_table.csv",
+    "sha256": "bc46e232a3804e388ba467464d17af7854f42c8b798265f215624e05855ec69e"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C3_feature_ablation_v1/paired_feature_comparison.csv",
+    "copy": "Results/Step101C3/paired_feature_comparison.csv",
+    "sha256": "5e4dc4647d1aafe95498534a6697ca231a5a789878b88a0238a908cbd5ffbed9"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C3_feature_ablation_v1/plan.json",
+    "copy": "Results/Step101C3/plan.json",
+    "sha256": "2a8a3d570e858ac87753b78b4adcd1759508bbf008741e4ecba783b6c6703d03"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C3_feature_ablation_v1/results.json",
+    "copy": "Results/Step101C3/results.json",
+    "sha256": "9a042753c4f6a8de7fe51f75013a560fd612986f659e8aa9face890be36c6c92"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C3_feature_ablation_v1/success_table.csv",
+    "copy": "Results/Step101C3/success_table.csv",
+    "sha256": "0c3385371c4062d960158feb325ca304c9465af799015a0e4a9219f476e7f6c7"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101C3_feature_ablation_v1/summary.csv",
+    "copy": "Results/Step101C3/summary.csv",
+    "sha256": "a6df03e648d4e6d65572d5b290722cc6b877f3ff1d753a56649d83053cec225b"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/bootstrap_confidence_intervals.csv",
+    "copy": "Results/Step101D/bootstrap_confidence_intervals.csv",
+    "sha256": "2abd36bc9345daff5ccb3650053289455cfac3e34b0fe6e1a779e891d812fef5"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/detour_success_table.csv",
+    "copy": "Results/Step101D/detour_success_table.csv",
+    "sha256": "fb29c3086d01979b468ef3f3813b35c42f70155e99cb7300da37209cb8e74cf4"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/detour_summary.csv",
+    "copy": "Results/Step101D/detour_summary.csv",
+    "sha256": "beb75fb0b174af09963c9a18173e0150a0bf01c2b1110293467d2f935b3eaa6d"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/difficulty_actions_table.csv",
+    "copy": "Results/Step101D/difficulty_actions_table.csv",
+    "sha256": "87cfed498d3a2bf50d5244dce711c8d80f82de8d3768c2f54eded7198b76fae9"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/difficulty_comparison.png",
+    "copy": "Results/Step101D/difficulty_comparison.png",
+    "sha256": "d6199fd8435184f7683b653f7012d4876795fc869c849099b35c5ec49807d8a0"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/difficulty_success_table.csv",
+    "copy": "Results/Step101D/difficulty_success_table.csv",
+    "sha256": "caafda637f6678e9d75b31f7811719b7f90451f1bf2f2680896d951d7932407f"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/difficulty_summary.csv",
+    "copy": "Results/Step101D/difficulty_summary.csv",
+    "sha256": "0bc0f7c544ddda51ad6a325ba6acfc3f6604c5a1973719f04c9f77862d55dbfc"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/episodes_with_difficulty.csv",
+    "copy": "Results/Step101D/episodes_with_difficulty.csv",
+    "sha256": "0a9e79a6e65c3c81eff3936026e3df073d6f9014d3138f4590666ca8bc72338a"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/observation_improvement_by_difficulty.csv",
+    "copy": "Results/Step101D/observation_improvement_by_difficulty.csv",
+    "sha256": "045390bfc4781b61f57970faab892d871856da4c178eb2bc6c1c01c6c1e01ce0"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/paired_bootstrap_comparison.csv",
+    "copy": "Results/Step101D/paired_bootstrap_comparison.csv",
+    "sha256": "967524fb636feda09ee784535d212587ee94981fc52dcad5812d4012f1c5dca5"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/paired_bootstrap_comparison.png",
+    "copy": "Results/Step101D/paired_bootstrap_comparison.png",
+    "sha256": "f0ab3ca37742b977dc737b46c0f0549966d9c1a55639b097728c38062aa8cff4"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/plan.json",
+    "copy": "Results/Step101D/plan.json",
+    "sha256": "d1c7a7dddcbbf11b3160aa925e649bfe43a15be9f25a29cb8a5af11bbed99d1b"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/results.json",
+    "copy": "Results/Step101D/results.json",
+    "sha256": "62d2a791427e932058da9fcee90464f1f0d81dc5b6bf87c4b9128633f2e4d471"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/room_difficulty.csv",
+    "copy": "Results/Step101D/room_difficulty.csv",
+    "sha256": "5adeb46bba3379e8fc7e97adcb16943dd05bd6efbfb02bb7a9779d8990f71356"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/turn_success_table.csv",
+    "copy": "Results/Step101D/turn_success_table.csv",
+    "sha256": "92f6a9dd60079ebb427c0f7398ef578eb262518384912934cc54529ce9139818"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101D_difficulty_bootstrap_v1/turn_summary.csv",
+    "copy": "Results/Step101D/turn_summary.csv",
+    "sha256": "98c64524cc802db5000e6169c8fa16557addadb0a0924248ef2546d7c4e04c39"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/DQN_final.json",
+    "copy": "Results/Step101E/DQN_final.json",
+    "sha256": "4a20c56e299e67ae5f88c47799ae3c40c014f6a5f2c8f4e1a5234476b55804e4"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/PPO_final.json",
+    "copy": "Results/Step101E/PPO_final.json",
+    "sha256": "49f290f0b4c6cd4e5c1b78d354f045722881711d376682da7fd88a9c038c2f21"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/QR-DQN_final.json",
+    "copy": "Results/Step101E/QR-DQN_final.json",
+    "sha256": "e47f495d7e31497d16f199a274eff242eb44939451275b389903c4738facf835"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/checkpoint_comparison.csv",
+    "copy": "Results/Step101E/checkpoint_comparison.csv",
+    "sha256": "3de0a07834ec34e5ec27199c0988383969f51078e8cc41797830f4f0abbd0c00"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/checkpoint_comparison.png",
+    "copy": "Results/Step101E/checkpoint_comparison.png",
+    "sha256": "ff8117d9795f003755024782f7a855a58cabe4d19f1909e54b8a34ba6a3fbdd4"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/checkpoint_identity.csv",
+    "copy": "Results/Step101E/checkpoint_identity.csv",
+    "sha256": "dc197239a5eeac9b75f43437c11c45ca92a75817c4a99ea55319a991a1f393c3"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/checkpoint_paired_comparison.csv",
+    "copy": "Results/Step101E/checkpoint_paired_comparison.csv",
+    "sha256": "e4427b3ab2f36d357bdc764fbdb6ed33e8467d0a78e48dee532d5425b4ed6cbb"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/ensemble_comparison.csv",
+    "copy": "Results/Step101E/ensemble_comparison.csv",
+    "sha256": "a2eedf5cde500fa37af2e47d4782f0ab380f57ceb18c93b51d87469db15ddce0"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/ensemble_comparison.png",
+    "copy": "Results/Step101E/ensemble_comparison.png",
+    "sha256": "2615944ded5ae9d23a25eb8137254a0361032ece7a3555c1882dd259ef556cf5"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/ensemble_paired_comparison.csv",
+    "copy": "Results/Step101E/ensemble_paired_comparison.csv",
+    "sha256": "f551eac531b49f3f654576df5c142c0e98b96d05a0c4bf94c0e6a49be13dc787"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/ensemble_results.json",
+    "copy": "Results/Step101E/ensemble_results.json",
+    "sha256": "3281c3b6988634137385532a6bc53672446de492ef8b90d050498203cf0637c0"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/episode_results.csv",
+    "copy": "Results/Step101E/episode_results.csv",
+    "sha256": "075731ac78da13242ebadb753fbc5aa9b0c3d9d6380bcf3d6d82f16a11d5203b"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/plan.json",
+    "copy": "Results/Step101E/plan.json",
+    "sha256": "bd5f60e3ee25db11db7c505217d1974ffbe64b5e4407e8e1dac14318742b818c"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/results.json",
+    "copy": "Results/Step101E/results.json",
+    "sha256": "ebad33f9ae1c2e1270a7f929b37af1dda99f10c2e7f774a711f04dc7ff75c7c0"
+  },
+  {
+    "source": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101E_checkpoint_ensemble_v1/summary.csv",
+    "copy": "Results/Step101E/summary.csv",
+    "sha256": "c9fbc1de1e501c9ebcf489ecc519543f815a7381322fb05dcfd3126724dabfcf"
+  }
+]

@@ -1,0 +1,15 @@
+Test,Result,Details
+01 Normal extinguish success,PASS,Expected behaviour confirmed
+02 Success at action 600,PASS,Expected behaviour confirmed
+03 Timeout at action 600,PASS,Expected behaviour confirmed
+04 Wall blocks movement without termination,PASS,Expected behaviour confirmed
+05 Cabinet blocks movement without termination,PASS,Expected behaviour confirmed
+06 Forward into fire is blocked,PASS,Expected behaviour confirmed
+07 Backward into fire is blocked,PASS,Expected behaviour confirmed
+08 Simultaneous cross-spread,PASS,Expected behaviour confirmed
+09 Walls and cabinets block spread,PASS,Expected behaviour confirmed
+10 Spread onto robot is non-terminal,PASS,Expected behaviour confirmed
+11 Fire spreads only once,PASS,Expected behaviour confirmed
+12 Extinguish at action 25 prevents spread,PASS,Expected behaviour confirmed
+13 Distant extinguish is ineffective,PASS,Expected behaviour confirmed
+14 Leave burning cell and extinguish,PASS,Expected behaviour confirmed

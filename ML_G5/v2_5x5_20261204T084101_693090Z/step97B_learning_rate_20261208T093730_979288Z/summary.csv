@@ -1,0 +1,3 @@
+Experiment,Learning rate,Initial success (%),Best success (%),Best checkpoint step,Final success (%),Mean checkpoint success (%),Lowest checkpoint success (%),Checkpoint success SD,Selected mean return,Final mean return,Final mean actions
+Control LR=0.0001,0.0001,60.0,66.0,50000,42.0,47.0,28.0,13.892443989449804,-1.4663497729637496,-3.139264827445297,354.06
+Candidate LR=0.00003,3e-05,60.0,72.0,40000,68.0,58.666666666666664,32.0,13.743685418725535,-0.8532893342127926,-1.7645331634846146,205.08

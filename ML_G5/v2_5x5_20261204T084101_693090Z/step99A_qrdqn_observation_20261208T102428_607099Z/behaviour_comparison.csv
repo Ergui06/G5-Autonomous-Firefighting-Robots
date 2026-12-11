@@ -1,0 +1,3 @@
+Model,Success (%),Timeout rooms,Mean actions (all),Mean actions (success),Mean blocked moves,Mean ineffective extinguish,Rooms with reversal,Failed rooms with cycle
+QR_Control_7D,66.0,17,215.24,17.03030303030303,23.32,0.0,12,17
+QR_Enhanced_25D,96.0,2,44.2,21.041666666666668,0.12,0.02,5,2

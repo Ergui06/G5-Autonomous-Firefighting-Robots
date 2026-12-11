@@ -1,0 +1,22 @@
+Test,Result
+7D observation compatibility,PASS
+14D observation compatibility,PASS
+25D observation compatibility,PASS
+Original room generation preserved,PASS
+Heat-triggered fan collapse,PASS
+Fallen fan blocks actual robot movement,PASS
+Distance sensor detects new obstacle,PASS
+Wooden furniture ignites while remaining an obstacle,PASS
+Progressive secondary fire spread,PASS
+Metal furniture and debris do not ignite,PASS
+Fan collapse deferred until robot leaves,PASS
+Adjacent furniture extinguishing,PASS
+All fires extinguished means success,PASS
+Maximum total ignited cells respected,PASS
+Extinguished cells cannot reignite,PASS
+Stop preserves position but advances time,PASS
+Final fire extinguished on action 600,PASS
+Timeout with remaining fires,PASS
+Same seed and actions reproduce incident,PASS
+Reset clears dynamic fire and debris,PASS
+Original package unchanged,PASS

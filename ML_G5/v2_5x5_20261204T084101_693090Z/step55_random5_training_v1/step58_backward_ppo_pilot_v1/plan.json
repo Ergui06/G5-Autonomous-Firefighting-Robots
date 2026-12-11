@@ -1,0 +1,4549 @@
+{
+  "environment": {
+    "rows": 5,
+    "cols": 5,
+    "cabinets": 3,
+    "max_actions": 100
+  },
+  "specification": {
+    "learning_settings": {
+      "learning_rate": 0.0003,
+      "n_steps": 1000,
+      "batch_size": 50,
+      "n_epochs": 10,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_range": 0.2,
+      "ent_coef": 0.0,
+      "vf_coef": 0.5,
+      "max_grad_norm": 0.5
+    },
+    "policy_kwargs": {
+      "net_arch": {
+        "pi": [
+          64,
+          64
+        ],
+        "vf": [
+          64,
+          64
+        ]
+      }
+    }
+  },
+  "base_plan_signature": "e18ed18b0b14a8f20f3b58a028b5c27b042908722aaed9616a122e925ea9fe26",
+  "base_test_signature": "0bbc1930087fcc4a799bc8d132bf0e08b0e945a0887d2f2cd4ad574b41d2aa92",
+  "validation": [
+    {
+      "seed": 10000,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "fire": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 10001,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fire": [
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 10002,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          3
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fire": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 10003,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "fire": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 10004,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 10005,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "fire": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 10006,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 10007,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 10008,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "fire": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 10009,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          1
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "fire": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 10010,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          2
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "fire": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 10011,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fire": [
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 10012,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ]
+        ],
+        "fire": [
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 10013,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 10014,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "fire": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 10015,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          2
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "fire": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 10016,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          3
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "fire": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 10017,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          3
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "fire": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 10018,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          3
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 10019,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          2
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "fire": [
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 10020,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 10021,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "fire": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 10022,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          3
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "fire": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 10023,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "fire": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 10024,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "fire": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 10025,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 10026,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          2
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "fire": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 10027,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "fire": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 10028,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 10029,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 10030,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "fire": [
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 10031,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "fire": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 10032,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          3
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "fire": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 10033,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          1
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "fire": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 10034,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          1
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ]
+        ],
+        "fire": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 10035,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "fire": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 10036,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fire": [
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 10037,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 10038,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 10039,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "fire": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 10040,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 10041,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "fire": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 10042,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          2
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "fire": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 10043,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "fire": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 10044,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "fire": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 10045,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "fire": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 10046,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 10047,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "fire": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 10048,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          3
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 10049,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "fire": [
+          4,
+          4
+        ]
+      }
+    }
+  ],
+  "development_cases": [
+    {
+      "seed": 90000,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          3
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "fire": [
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90001,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "fire": [
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90002,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          1
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "fire": [
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90003,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          2
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "fire": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90004,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90005,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "fire": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90006,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90007,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "fire": [
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90008,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          1
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90009,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          2
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90010,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90011,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "fire": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90012,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          2
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "fire": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90013,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "fire": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90014,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90015,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 90016,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "fire": [
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90017,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90018,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ]
+        ],
+        "fire": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 90019,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90020,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          2
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90021,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          3
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "fire": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90022,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          3
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "fire": [
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 90023,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          3
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            1
+          ]
+        ],
+        "fire": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90024,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          2
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90025,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90026,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "fire": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90027,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          2
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90028,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90029,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            3,
+            0
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90030,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90031,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          2
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "fire": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90032,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          3
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "fire": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90033,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "fire": [
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90034,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fire": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90035,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90036,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          1
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fire": [
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 90037,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "fire": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 90038,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          3
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "fire": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90039,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "fire": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90040,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          0,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90041,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          1
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "fire": [
+          3,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90042,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          3
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "fire": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90043,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "fire": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90044,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "fire": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90045,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90046,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "fire": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90047,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "fire": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90048,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          2
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "fire": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90049,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90050,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90051,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          2
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "fire": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 90052,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          1
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "fire": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90053,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fire": [
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90054,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          2
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90055,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 90056,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          1
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90057,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          2
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "fire": [
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90058,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          3
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90059,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90060,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            2,
+            4
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90061,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          2
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90062,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90063,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          1
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90064,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fire": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90065,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "fire": [
+          0,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90066,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          2
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90067,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fire": [
+          2,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 90068,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          1
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "fire": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90069,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "fire": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90070,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          3
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90071,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          3
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "fire": [
+          4,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 90072,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90073,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          3
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "fire": [
+          2,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90074,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          3
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            0
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90075,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          3
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fire": [
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90076,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "fire": [
+          4,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90077,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            3
+          ]
+        ],
+        "fire": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90078,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 90079,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          2
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90080,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "fire": [
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 90081,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90082,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "fire": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90083,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          3
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "fire": [
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90084,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          3
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          4,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90085,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "fire": [
+          4,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90086,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90087,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          3
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          2,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90088,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90089,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            0
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "fire": [
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 90090,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          4
+        ],
+        "initial_heading": 2,
+        "cabinets": [
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          1,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90091,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          1,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            3,
+            4
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90092,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            2,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "fire": [
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90093,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          2
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "fire": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "seed": 90094,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          2
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            1
+          ]
+        ],
+        "fire": [
+          3,
+          1
+        ]
+      }
+    },
+    {
+      "seed": 90095,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          4,
+          1
+        ],
+        "initial_heading": 3,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            4
+          ]
+        ],
+        "fire": [
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "seed": 90096,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          2
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            0
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "fire": [
+          4,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90097,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          0,
+          1
+        ],
+        "initial_heading": 1,
+        "cabinets": [
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        "fire": [
+          0,
+          4
+        ]
+      }
+    },
+    {
+      "seed": 90098,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          3,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            1
+          ]
+        ],
+        "fire": [
+          2,
+          3
+        ]
+      }
+    },
+    {
+      "seed": 90099,
+      "scenario": {
+        "rows": 5,
+        "cols": 5,
+        "entrance": [
+          2,
+          0
+        ],
+        "initial_heading": 0,
+        "cabinets": [
+          [
+            0,
+            2
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            4,
+            3
+          ]
+        ],
+        "fire": [
+          1,
+          3
+        ]
+      }
+    }
+  ],
+  "seed": 42,
+  "budget": 150000,
+  "check_every": 10000,
+  "env_code_sha256": "f5ac45232737e358de18ee4d38c7a2108d14da9266554fc0db8e206cd3f35e54",
+  "helpers_sha256": "717ccc2bcc528ea853856b5dd23f5fc9dbfef3b7bdad4507aab29f4c700a413b",
+  "base_environment_sha256": "1a9e1a6d23df346b44191608b47e672841bf63bac10cb9c0f544a05e943ea974",
+  "status": "Experimental only. Adoption and proposal changes NOT decided.",
+  "comparison": "Same generator, held-out exclusions, observations, reward coefficients, horizon, hyperparameters and interaction budget. Six outputs require a fresh network; one seed is a preliminary comparison.",
+  "evaluation_label": "Original test cases now used as development comparison; NOT a new untouched final test. No guard."
+}

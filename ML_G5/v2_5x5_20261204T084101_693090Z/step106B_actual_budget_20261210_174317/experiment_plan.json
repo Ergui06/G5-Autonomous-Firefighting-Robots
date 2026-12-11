@@ -1,0 +1,46 @@
+{
+  "budgets": [
+    400,
+    500,
+    600,
+    700,
+    800
+  ],
+  "algorithms": [
+    "DQN",
+    "QR-DQN",
+    "PPO"
+  ],
+  "versions": {
+    "DQN": "Enhanced 25D",
+    "QR-DQN": "Enhanced 25D",
+    "PPO": "Reward 25D"
+  },
+  "seeds": [
+    1822000000,
+    1822000001,
+    1822000002,
+    1822000003,
+    1822000004,
+    1822000005,
+    1822000006,
+    1822000007,
+    1822000008,
+    1822000009,
+    1822000010,
+    1822000011,
+    1822000012,
+    1822000013,
+    1822000014,
+    1822000015,
+    1822000016,
+    1822000017,
+    1822000018,
+    1822000019
+  ],
+  "progressive_fire": true,
+  "falling_objects": true,
+  "deterministic": true,
+  "selection_rule": "Highest pooled success rate, then lowest mean actions",
+  "training_performed": false
+}

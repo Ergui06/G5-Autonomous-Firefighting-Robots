@@ -1,0 +1,9 @@
+Condition,Candidates,Certified solvable,Not certified
+Normal,100,100,0
+Early accurate,100,100,0
+Early outdated,100,100,0
+Late accurate,100,100,0
+Late outdated,100,100,0
+No spread,100,100,0
+Low density 8%,100,100,0
+High density 18%,100,100,0

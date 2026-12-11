@@ -1,0 +1,4 @@
+Algorithm,Success_500_pct,Success_600_pct,Improvement_pp,Additional_Successes,Mean_Actions_500,Mean_Actions_600,Longest_Successful_Mission
+DQN,94.0,94.0,0.0,0,66.23,72.23,249
+QR-DQN,93.0,93.0,0.0,0,63.02,70.02,150
+PPO,95.0,95.0,0.0,0,50.34,55.34,202

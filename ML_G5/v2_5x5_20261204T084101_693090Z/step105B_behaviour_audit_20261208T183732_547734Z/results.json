@@ -1,0 +1,112 @@
+{
+  "controllers": 3,
+  "rooms_per_controller": 30,
+  "episodes_inspected": 90,
+  "source": "Existing Step102C replays",
+  "detection_tests_passed": 8,
+  "new_training": false,
+  "new_simulation": false,
+  "reward_modified": false,
+  "original_replays_modified": false,
+  "model_weights_modified": false,
+  "summary": [
+    {
+      "Controller": "DQN | Enhanced 25D",
+      "Rooms": 30,
+      "Success": 28,
+      "Success_Rate": 93.3333333333,
+      "Total_Actions": 2226,
+      "Mean_Actions": 74.2,
+      "Total_Reversals": 384,
+      "Mean_Reversals": 12.8,
+      "Total_Two_Cell_Loops": 346,
+      "Total_Four_Step_Loops": 8,
+      "Total_Blocked": 854,
+      "Total_Repeated_Blockages": 841,
+      "Total_Turning_Loops": 7,
+      "Total_Stop_Actions": 10,
+      "Total_Flagged_Actions": 1250,
+      "Reversal_Rate_Percent": 17.2506738544,
+      "Flagged_Action_Rate": 56.1545372866
+    },
+    {
+      "Controller": "QR-DQN | Enhanced 25D",
+      "Rooms": 30,
+      "Success": 29,
+      "Success_Rate": 96.6666666667,
+      "Total_Actions": 1455,
+      "Mean_Actions": 48.5,
+      "Total_Reversals": 264,
+      "Mean_Reversals": 8.8,
+      "Total_Two_Cell_Loops": 11,
+      "Total_Four_Step_Loops": 408,
+      "Total_Blocked": 81,
+      "Total_Repeated_Blockages": 67,
+      "Total_Turning_Loops": 0,
+      "Total_Stop_Actions": 0,
+      "Total_Flagged_Actions": 551,
+      "Reversal_Rate_Percent": 18.1443298969,
+      "Flagged_Action_Rate": 37.8694158076
+    },
+    {
+      "Controller": "PPO | Enhanced 25D",
+      "Rooms": 30,
+      "Success": 27,
+      "Success_Rate": 90.0,
+      "Total_Actions": 2476,
+      "Mean_Actions": 82.5333333333,
+      "Total_Reversals": 0,
+      "Mean_Reversals": 0.0,
+      "Total_Two_Cell_Loops": 0,
+      "Total_Four_Step_Loops": 0,
+      "Total_Blocked": 1808,
+      "Total_Repeated_Blockages": 1796,
+      "Total_Turning_Loops": 0,
+      "Total_Stop_Actions": 0,
+      "Total_Flagged_Actions": 1808,
+      "Reversal_Rate_Percent": 0.0,
+      "Flagged_Action_Rate": 73.0210016155
+    }
+  ],
+  "affected_rooms": [
+    {
+      "Controller": "DQN | Enhanced 25D",
+      "Immediate_Reversals": 5,
+      "Two_Cell_Loops": 2,
+      "Four_Step_Loops": 2,
+      "Blocked_Moves": 8,
+      "Repeated_Blockages": 6,
+      "Turning_Loops": 1,
+      "Stop_Actions": 4
+    },
+    {
+      "Controller": "QR-DQN | Enhanced 25D",
+      "Immediate_Reversals": 7,
+      "Two_Cell_Loops": 3,
+      "Four_Step_Loops": 3,
+      "Blocked_Moves": 4,
+      "Repeated_Blockages": 3,
+      "Turning_Loops": 0,
+      "Stop_Actions": 0
+    },
+    {
+      "Controller": "PPO | Enhanced 25D",
+      "Immediate_Reversals": 0,
+      "Two_Cell_Loops": 0,
+      "Four_Step_Loops": 0,
+      "Blocked_Moves": 7,
+      "Repeated_Blockages": 4,
+      "Turning_Loops": 0,
+      "Stop_Actions": 0
+    }
+  ],
+  "limitations": [
+    "Behaviour flags are diagnostic indicators.",
+    "Some reversals and turns are necessary.",
+    "Overlapping loop windows are counted separately.",
+    "Flagged actions are deduplicated.",
+    "Longer cycles with intervening actions may not be detected.",
+    "Historical rooms are not a fresh test set.",
+    "Geometric unreachability may contribute to repeated blocked behaviour."
+  ]
+}

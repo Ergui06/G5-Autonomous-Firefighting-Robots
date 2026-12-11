@@ -1,0 +1,66 @@
+{
+  "bug": "Manhattan adjacency allowed distance zero",
+  "correction": "Manhattan adjacency equals one",
+  "original_reproduced_episodes": 200,
+  "corrected_evaluation_episodes": 200,
+  "comparison": [
+    {
+      "Dataset": "Step94",
+      "Controller": "Original Guard",
+      "Success (%)": 100.0,
+      "Timeout rooms": 0,
+      "Mean actions": 21.78,
+      "Mean actions (success)": 21.78,
+      "Mean return": 1.1467971,
+      "Mean blocked moves": 0.0,
+      "Mean ineffective extinguish": 0.0,
+      "Spread onto robot": 0,
+      "Rooms with reversal": 8
+    },
+    {
+      "Dataset": "Step94",
+      "Controller": "Corrected Guard",
+      "Success (%)": 100.0,
+      "Timeout rooms": 0,
+      "Mean actions": 21.78,
+      "Mean actions (success)": 21.78,
+      "Mean return": 1.1467971,
+      "Mean blocked moves": 0.0,
+      "Mean ineffective extinguish": 0.0,
+      "Spread onto robot": 0,
+      "Rooms with reversal": 8
+    },
+    {
+      "Dataset": "Step99B",
+      "Controller": "Original Guard",
+      "Success (%)": 100.0,
+      "Timeout rooms": 0,
+      "Mean actions": 24.87,
+      "Mean actions (success)": 24.87,
+      "Mean return": 1.1363921794,
+      "Mean blocked moves": 0.0,
+      "Mean ineffective extinguish": 0.0,
+      "Spread onto robot": 3,
+      "Rooms with reversal": 12
+    },
+    {
+      "Dataset": "Step99B",
+      "Controller": "Corrected Guard",
+      "Success (%)": 100.0,
+      "Timeout rooms": 0,
+      "Mean actions": 24.87,
+      "Mean actions (success)": 24.87,
+      "Mean return": 1.1363921794,
+      "Mean blocked moves": 0.0,
+      "Mean ineffective extinguish": 0.0,
+      "Spread onto robot": 3,
+      "Rooms with reversal": 12
+    }
+  ],
+  "original_guard_preserved": true,
+  "corrected_controller": "GuardOnly101A",
+  "environment_modified": false,
+  "training_performed": false,
+  "weights_modified": false,
+  "historical_results_overwritten": false
+}

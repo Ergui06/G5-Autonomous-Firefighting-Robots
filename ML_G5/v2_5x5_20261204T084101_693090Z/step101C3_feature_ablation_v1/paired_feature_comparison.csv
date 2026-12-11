@@ -1,0 +1,10 @@
+Controller,Condition,Rooms,Full success (%),Ablated success (%),Success loss (pp),Loss CI low (pp),Loss CI high (pp),Both success,Full only success,Ablated only success,Both timeout,Full mean actions,Ablated mean actions,Mean action change,Full failure cycles,Ablated failure cycles,Exact McNemar p,Holm adjusted p,Significant at 0.05
+DQN | Enhanced 25D,Without Thermal,100,100.0,95.0,5.0,1.0,10.0,95,5,0,0,29.36,61.79,32.43,0,5,0.0625,0.375,False
+DQN | Enhanced 25D,Without Time,100,100.0,100.0,0.0,0.0,0.0,100,0,0,0,29.36,25.82,-3.539999999999999,0,0,1.0,1.0,False
+DQN | Enhanced 25D,Without Memory,100,100.0,73.0,27.0,19.0,36.0,73,27,0,0,29.36,206.38,177.01999999999998,0,26,1.4901161193847656e-08,1.341104507446289e-07,True
+QR-DQN | Enhanced 25D,Without Thermal,100,96.0,92.0,4.0,-1.0,10.0,90,6,2,2,49.85,72.22,22.369999999999997,4,8,0.2890625,1.0,False
+QR-DQN | Enhanced 25D,Without Time,100,96.0,95.0,1.0,-3.0,5.0,93,3,2,2,49.85,52.5,2.6499999999999986,4,5,1.0,1.0,False
+QR-DQN | Enhanced 25D,Without Memory,100,96.0,73.0,23.0,14.000000000000002,33.0,70,26,3,1,49.85,181.21,131.36,4,27,1.5236437320709229e-05,0.0001066550612449646,True
+PPO | Enhanced 25D,Without Thermal,100,97.0,72.0,25.0,17.0,33.0,72,25,0,3,40.03,199.72,159.69,3,28,5.960464477539063e-08,4.76837158203125e-07,True
+PPO | Enhanced 25D,Without Time,100,97.0,98.0,-1.0,-3.0,0.0,97,0,1,2,40.03,34.5,-5.530000000000001,3,2,1.0,1.0,False
+PPO | Enhanced 25D,Without Memory,100,97.0,93.0,4.0,1.0,8.0,93,4,0,3,40.03,81.22,41.19,3,7,0.125,0.625,False

@@ -1,0 +1,46 @@
+{
+  "plan_signature": "ebdbe6366372ffd7ddd298c78109ee609fd638f7cef882c5396885bf3ad73586",
+  "summary": [
+    {
+      "policy": "Random actions",
+      "episodes": 500,
+      "success": 5.6000000000000005,
+      "collision": 92.4,
+      "fire_entry_attempt": 2.0,
+      "timeout": 0.0,
+      "successful_actions": 18.0,
+      "mean_return": -1.0313831473157526
+    },
+    {
+      "policy": "DQN",
+      "episodes": 50,
+      "success": 80.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 20.0,
+      "successful_actions": 11.175,
+      "mean_return": 0.49184854249281573
+    },
+    {
+      "policy": "QR-DQN",
+      "episodes": 50,
+      "success": 86.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 14.000000000000002,
+      "successful_actions": 9.55813953488372,
+      "mean_return": 0.8850768978978433
+    },
+    {
+      "policy": "PPO",
+      "episodes": 50,
+      "success": 98.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 2.0,
+      "successful_actions": 10.73469387755102,
+      "mean_return": 1.2365409999479264
+    }
+  ],
+  "reserved_test_scored": false
+}

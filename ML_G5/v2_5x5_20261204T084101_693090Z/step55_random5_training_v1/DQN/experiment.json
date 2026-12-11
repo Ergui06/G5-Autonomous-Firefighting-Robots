@@ -1,0 +1,1205 @@
+{
+  "algorithm": "DQN",
+  "plan_signature": "e18ed18b0b14a8f20f3b58a028b5c27b042908722aaed9616a122e925ea9fe26",
+  "seed": 42,
+  "actual_training_steps": 150000,
+  "selected": {
+    "step": 70000,
+    "phase": "checkpoint",
+    "success": 98.0,
+    "collision": 0.0,
+    "fire_entry_attempt": 0.0,
+    "timeout": 2.0,
+    "cases": 50,
+    "mean_return": 1.2534601002117822,
+    "successful_actions": 4.489795918367347
+  },
+  "history": [
+    {
+      "step": 10000,
+      "phase": "checkpoint",
+      "success": 22.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 78.0,
+      "cases": 50,
+      "mean_return": -1.052273636048539,
+      "successful_actions": 2.090909090909091
+    },
+    {
+      "step": 20000,
+      "phase": "checkpoint",
+      "success": 20.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 80.0,
+      "cases": 50,
+      "mean_return": -1.0985525370991924,
+      "successful_actions": 4.7
+    },
+    {
+      "step": 30000,
+      "phase": "checkpoint",
+      "success": 26.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 74.0,
+      "cases": 50,
+      "mean_return": -0.9410879259642317,
+      "successful_actions": 3.769230769230769
+    },
+    {
+      "step": 40000,
+      "phase": "checkpoint",
+      "success": 30.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 70.0,
+      "cases": 50,
+      "mean_return": -0.720280022892005,
+      "successful_actions": 3.4
+    },
+    {
+      "step": 50000,
+      "phase": "checkpoint",
+      "success": 57.99999999999999,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 42.0,
+      "cases": 50,
+      "mean_return": 0.044425064781492836,
+      "successful_actions": 4.655172413793103
+    },
+    {
+      "step": 60000,
+      "phase": "checkpoint",
+      "success": 66.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 34.0,
+      "cases": 50,
+      "mean_return": 0.2928286427067055,
+      "successful_actions": 4.454545454545454
+    },
+    {
+      "step": 70000,
+      "phase": "checkpoint",
+      "success": 98.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 2.0,
+      "cases": 50,
+      "mean_return": 1.2534601002117822,
+      "successful_actions": 4.489795918367347
+    },
+    {
+      "step": 80000,
+      "phase": "checkpoint",
+      "success": 98.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 2.0,
+      "cases": 50,
+      "mean_return": 1.251460100211782,
+      "successful_actions": 4.6938775510204085
+    },
+    {
+      "step": 90000,
+      "phase": "checkpoint",
+      "success": 88.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 12.0,
+      "cases": 50,
+      "mean_return": 1.0505956341177147,
+      "successful_actions": 5.159090909090909
+    },
+    {
+      "step": 100000,
+      "phase": "checkpoint",
+      "success": 90.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 10.0,
+      "cases": 50,
+      "mean_return": 1.079553788286534,
+      "successful_actions": 5.044444444444444
+    },
+    {
+      "step": 110000,
+      "phase": "checkpoint",
+      "success": 64.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 36.0,
+      "cases": 50,
+      "mean_return": 0.49742849766581193,
+      "successful_actions": 5.375
+    },
+    {
+      "step": 120000,
+      "phase": "checkpoint",
+      "success": 48.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 52.0,
+      "cases": 50,
+      "mean_return": 0.17968474429251657,
+      "successful_actions": 5.166666666666667
+    },
+    {
+      "step": 130000,
+      "phase": "checkpoint",
+      "success": 68.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 32.0,
+      "cases": 50,
+      "mean_return": 0.39545952597887096,
+      "successful_actions": 4.794117647058823
+    },
+    {
+      "step": 140000,
+      "phase": "checkpoint",
+      "success": 48.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 52.0,
+      "cases": 50,
+      "mean_return": 0.2656302604562699,
+      "successful_actions": 5.458333333333333
+    },
+    {
+      "step": 150000,
+      "phase": "checkpoint",
+      "success": 50.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 50.0,
+      "cases": 50,
+      "mean_return": 0.20526491903883798,
+      "successful_actions": 5.08
+    },
+    {
+      "step": 150000,
+      "phase": "final",
+      "success": 48.0,
+      "collision": 0.0,
+      "fire_entry_attempt": 0.0,
+      "timeout": 52.0,
+      "cases": 50,
+      "mean_return": 0.17314077343374712,
+      "successful_actions": 5.208333333333333
+    }
+  ],
+  "selected_validation": [
+    {
+      "seed": 10000,
+      "repeat": 0,
+      "steps": 7,
+      "return": 1.4820922915590256,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10001,
+      "repeat": 0,
+      "steps": 6,
+      "return": 1.2935533905932737,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10002,
+      "repeat": 0,
+      "steps": 8,
+      "return": 1.533792719745458,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10003,
+      "repeat": 0,
+      "steps": 5,
+      "return": 1.5020922915590256,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10004,
+      "repeat": 0,
+      "steps": 3,
+      "return": 1.3235533905932737,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10005,
+      "repeat": 0,
+      "steps": 7,
+      "return": 1.543792719745458,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10006,
+      "repeat": 0,
+      "steps": 3,
+      "return": 1.1885080122244105,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10007,
+      "repeat": 0,
+      "steps": 3,
+      "return": 1.1885080122244105,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10008,
+      "repeat": 0,
+      "steps": 7,
+      "return": 1.503223304703363,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10009,
+      "repeat": 0,
+      "steps": 2,
+      "return": 1.156776695296637,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10010,
+      "repeat": 0,
+      "steps": 2,
+      "return": 1.0532233047033632,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10011,
+      "repeat": 0,
+      "steps": 6,
+      "return": 1.3222402990783104,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10012,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.8649546216311373,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10013,
+      "repeat": 0,
+      "steps": 7,
+      "return": 1.2532233047033632,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10014,
+      "repeat": 0,
+      "steps": 4,
+      "return": 1.4903300858899104,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10015,
+      "repeat": 0,
+      "steps": 3,
+      "return": 1.1885080122244105,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10016,
+      "repeat": 0,
+      "steps": 5,
+      "return": 1.126776695296637,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10017,
+      "repeat": 0,
+      "steps": 8,
+      "return": 1.493223304703363,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10018,
+      "repeat": 0,
+      "steps": 2,
+      "return": 1.0532233047033632,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10019,
+      "repeat": 0,
+      "steps": 7,
+      "return": 1.543792719745458,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10020,
+      "repeat": 0,
+      "steps": 5,
+      "return": 1.5020922915590256,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10021,
+      "repeat": 0,
+      "steps": 3,
+      "return": 1.3235533905932737,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10022,
+      "repeat": 0,
+      "steps": 5,
+      "return": 1.3322402990783107,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10023,
+      "repeat": 0,
+      "steps": 4,
+      "return": 1.1785080122244105,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10024,
+      "repeat": 0,
+      "steps": 2,
+      "return": 1.156776695296637,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10025,
+      "repeat": 0,
+      "steps": 4,
+      "return": 1.1785080122244105,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10026,
+      "repeat": 0,
+      "steps": 6,
+      "return": 1.3222402990783104,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10027,
+      "repeat": 0,
+      "steps": 3,
+      "return": 1.1885080122244105,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10028,
+      "repeat": 0,
+      "steps": 4,
+      "return": 1.3422402990783104,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10029,
+      "repeat": 0,
+      "steps": 4,
+      "return": 1.3422402990783104,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10030,
+      "repeat": 0,
+      "steps": 1,
+      "return": 0.99,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10031,
+      "repeat": 0,
+      "steps": 7,
+      "return": 1.2835533905932737,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10032,
+      "repeat": 0,
+      "steps": 4,
+      "return": 1.1785080122244105,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10033,
+      "repeat": 0,
+      "steps": 6,
+      "return": 1.3222402990783104,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10034,
+      "repeat": 0,
+      "steps": 7,
+      "return": 1.390600743902461,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10035,
+      "repeat": 0,
+      "steps": 7,
+      "return": 1.503223304703363,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10036,
+      "repeat": 0,
+      "steps": 5,
+      "return": 1.5020922915590256,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10037,
+      "repeat": 0,
+      "steps": 1,
+      "return": 0.99,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10038,
+      "repeat": 0,
+      "steps": 2,
+      "return": 1.0532233047033632,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10039,
+      "repeat": 0,
+      "steps": 4,
+      "return": 1.1785080122244105,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10040,
+      "repeat": 0,
+      "steps": 8,
+      "return": 1.6271067811865474,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10041,
+      "repeat": 0,
+      "steps": 2,
+      "return": 1.156776695296637,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10042,
+      "repeat": 0,
+      "steps": 5,
+      "return": 1.2732233047033632,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10043,
+      "repeat": 0,
+      "steps": 3,
+      "return": 1.0432233047033632,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10044,
+      "repeat": 0,
+      "steps": 6,
+      "return": 1.400600743902461,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10045,
+      "repeat": 0,
+      "steps": 4,
+      "return": 1.4903300858899104,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10046,
+      "repeat": 0,
+      "steps": 5,
+      "return": 1.5020922915590256,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10047,
+      "repeat": 0,
+      "steps": 1,
+      "return": 0.99,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10048,
+      "repeat": 0,
+      "steps": 2,
+      "return": 1.0532233047033632,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10049,
+      "repeat": 0,
+      "steps": 5,
+      "return": 1.5020922915590256,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    }
+  ],
+  "final_validation": [
+    {
+      "seed": 10000,
+      "repeat": 0,
+      "steps": 11,
+      "return": 1.4420922915590255,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10001,
+      "repeat": 0,
+      "steps": 6,
+      "return": 1.2935533905932737,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10002,
+      "repeat": 0,
+      "steps": 8,
+      "return": 1.533792719745458,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10003,
+      "repeat": 0,
+      "steps": 100,
+      "return": -1.4911310131443387,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10004,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.6464466094067268,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10005,
+      "repeat": 0,
+      "steps": 7,
+      "return": 1.543792719745458,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10006,
+      "repeat": 0,
+      "steps": 100,
+      "return": -1.0000000000000007,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10007,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.8547152924789532,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10008,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.8873774391990987,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10009,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.8232233047033637,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10010,
+      "repeat": 0,
+      "steps": 100,
+      "return": -2.0000000000000013,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10011,
+      "repeat": 0,
+      "steps": 6,
+      "return": 1.3222402990783104,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10012,
+      "repeat": 0,
+      "steps": 100,
+      "return": -1.0000000000000007,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10013,
+      "repeat": 0,
+      "steps": 7,
+      "return": 1.2532233047033632,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10014,
+      "repeat": 0,
+      "steps": 4,
+      "return": 1.4903300858899104,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10015,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.8547152924789532,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10016,
+      "repeat": 0,
+      "steps": 100,
+      "return": -1.0417313169277744,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10017,
+      "repeat": 0,
+      "steps": 8,
+      "return": 1.493223304703363,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10018,
+      "repeat": 0,
+      "steps": 100,
+      "return": -1.0000000000000007,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10019,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.7094305849579058,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10020,
+      "repeat": 0,
+      "steps": 5,
+      "return": 1.5020922915590256,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10021,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.6464466094067268,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10022,
+      "repeat": 0,
+      "steps": 6,
+      "return": 1.3222402990783104,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10023,
+      "repeat": 0,
+      "steps": 4,
+      "return": 1.1785080122244105,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10024,
+      "repeat": 0,
+      "steps": 2,
+      "return": 1.156776695296637,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10025,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.8547152924789532,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10026,
+      "repeat": 0,
+      "steps": 6,
+      "return": 1.3222402990783104,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10027,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.8547152924789532,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10028,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.6909830056250531,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10029,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.61775970092169,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10030,
+      "repeat": 0,
+      "steps": 1,
+      "return": 0.99,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10031,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.71966991411009,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10032,
+      "repeat": 0,
+      "steps": 5,
+      "return": 1.1685080122244105,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10033,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.6909830056250531,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10034,
+      "repeat": 0,
+      "steps": 7,
+      "return": 1.390600743902461,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10035,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.645284707521048,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10036,
+      "repeat": 0,
+      "steps": 5,
+      "return": 1.5020922915590256,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10037,
+      "repeat": 0,
+      "steps": 1,
+      "return": 0.99,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10038,
+      "repeat": 0,
+      "steps": 100,
+      "return": -1.0000000000000007,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10039,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.8547152924789532,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10040,
+      "repeat": 0,
+      "steps": 8,
+      "return": 1.6271067811865474,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10041,
+      "repeat": 0,
+      "steps": 3,
+      "return": 1.1467766952966367,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10042,
+      "repeat": 0,
+      "steps": 5,
+      "return": 1.2732233047033632,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10043,
+      "repeat": 0,
+      "steps": 100,
+      "return": -1.0000000000000007,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10044,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.8626225608009025,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10045,
+      "repeat": 0,
+      "steps": 4,
+      "return": 1.4903300858899104,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10046,
+      "repeat": 0,
+      "steps": 100,
+      "return": -0.5211310131443381,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10047,
+      "repeat": 0,
+      "steps": 1,
+      "return": 0.99,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    },
+    {
+      "seed": 10048,
+      "repeat": 0,
+      "steps": 100,
+      "return": -1.0000000000000007,
+      "success": false,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": true
+    },
+    {
+      "seed": 10049,
+      "repeat": 0,
+      "steps": 5,
+      "return": 1.5020922915590256,
+      "success": true,
+      "collision": false,
+      "fire_entry_attempt": false,
+      "timeout": false
+    }
+  ],
+  "training_and_validation_seconds": 177.4900837389996,
+  "optimizer": "Adam",
+  "optimizer_eps": 1e-08,
+  "weights_sha256": "aedcb23c2335628efd24fc1ab1a3992373ebcd227cdae0e83a47d144d0f470ce",
+  "monitor_sha256": "55980901a44543499d5735641399f200c4a62d8a783d2c8ddcf6fb6f492b3444",
+  "weights_purpose": "Evaluation/demo restoration; not exact interrupted-training resume."
+}

@@ -1,0 +1,4 @@
+Target update interval,Source,Initial success (%),Best success (%),Best checkpoint step,Final success (%),Mean checkpoint success (%),Lowest checkpoint success (%),Selected mean return,Final mean return,Final mean actions
+10000,Cached control,60.0,60.0,0,54.0,46.0,26.0,-1.8399731130804087,-3.1755339427182583,284.84
+2000,New trial,60.0,60.0,0,56.0,41.666666666666664,30.0,-1.8399731130804087,-2.9456022871132506,272.6
+500,New trial,60.0,66.0,50000,42.0,47.0,28.0,-1.4663497729637496,-3.139264827445297,354.06

@@ -1,0 +1,119 @@
+[
+  {
+    "layout": "Train A",
+    "algorithm": "DQN",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "success_mean": 90.0,
+    "success_sample_sd": 17.320508075688775,
+    "return_mean": 1.0794062701121223,
+    "return_sample_sd": 0.49281078547604906
+  },
+  {
+    "layout": "Train A",
+    "algorithm": "QR-DQN",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "success_mean": 80.0,
+    "success_sample_sd": 13.228756555322953,
+    "return_mean": 0.8481530375990669,
+    "return_sample_sd": 0.3462865684791495
+  },
+  {
+    "layout": "Train A",
+    "algorithm": "PPO",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "success_mean": 100.0,
+    "success_sample_sd": 0.0,
+    "return_mean": 1.3660137136022346,
+    "return_sample_sd": 0.000577350269189434
+  },
+  {
+    "layout": "New B",
+    "algorithm": "DQN",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "success_mean": 65.0,
+    "success_sample_sd": 9.999999999999996,
+    "return_mean": 0.4052753784183607,
+    "return_sample_sd": 0.2705696330610333
+  },
+  {
+    "layout": "New B",
+    "algorithm": "QR-DQN",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "success_mean": 81.66666666666667,
+    "success_sample_sd": 12.583057392117917,
+    "return_mean": 0.8754357802530949,
+    "return_sample_sd": 0.3367629024530604
+  },
+  {
+    "layout": "New B",
+    "algorithm": "PPO",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "success_mean": 100.0,
+    "success_sample_sd": 0.0,
+    "return_mean": 1.3674871197886442,
+    "return_sample_sd": 0.0002886751345947811
+  },
+  {
+    "layout": "New C",
+    "algorithm": "DQN",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "success_mean": 78.33333333333333,
+    "success_sample_sd": 12.583057392117917,
+    "return_mean": 0.7580465779073727,
+    "return_sample_sd": 0.36965985181355765
+  },
+  {
+    "layout": "New C",
+    "algorithm": "QR-DQN",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "success_mean": 71.66666666666667,
+    "success_sample_sd": 16.072751268321593,
+    "return_mean": 0.597379911240706,
+    "return_sample_sd": 0.4359292911328156
+  },
+  {
+    "layout": "New C",
+    "algorithm": "PPO",
+    "seeds": [
+      42,
+      43,
+      44
+    ],
+    "success_mean": 95.0,
+    "success_sample_sd": 0.0,
+    "return_mean": 1.2413206880641516,
+    "return_sample_sd": 0.002369110593560723
+  }
+]

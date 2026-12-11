@@ -1,0 +1,4 @@
+Algorithm,Rooms,Standard success (%),Advanced success (%),Change (pp),Both success,Standard only success,Advanced only success,Both failed,Standard mean actions,Advanced mean actions
+DQN,30,100.0,93.33333333333333,-6.666666666666665,28,2,0,0,22.333333333333332,74.2
+QR-DQN,30,100.0,96.66666666666667,-3.3333333333333326,29,1,0,0,21.2,48.5
+PPO,30,86.66666666666667,90.0,3.3333333333333326,25,1,2,2,95.73333333333333,82.53333333333333

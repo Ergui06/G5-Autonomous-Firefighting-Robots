@@ -1,0 +1,57 @@
+Condition,Controller,Source condition,Reused timer-free results,Rooms,Success count
+Normal,DQN | Trained 7D,Normal,False,100,63
+Normal,DQN | Enhanced 25D,Normal,False,100,100
+Normal,QR-DQN | Trained 7D,Normal,False,100,65
+Normal,QR-DQN | Enhanced 25D,Normal,False,100,96
+Normal,PPO | Trained 7D,Normal,False,100,97
+Normal,PPO | Enhanced 25D,Normal,False,100,97
+Normal,Guard-only (corrected),Normal,False,100,100
+Early accurate,DQN | Trained 7D,Early accurate,False,100,60
+Early accurate,DQN | Enhanced 25D,Early accurate,False,100,100
+Early accurate,QR-DQN | Trained 7D,Early accurate,False,100,61
+Early accurate,QR-DQN | Enhanced 25D,Early accurate,False,100,95
+Early accurate,PPO | Trained 7D,Early accurate,False,100,94
+Early accurate,PPO | Enhanced 25D,Early accurate,False,100,97
+Early accurate,Guard-only (corrected),Early accurate,False,100,100
+Early outdated,DQN | Trained 7D,Early accurate,True,100,60
+Early outdated,DQN | Enhanced 25D,Early outdated,False,100,100
+Early outdated,QR-DQN | Trained 7D,Early accurate,True,100,61
+Early outdated,QR-DQN | Enhanced 25D,Early outdated,False,100,96
+Early outdated,PPO | Trained 7D,Early accurate,True,100,94
+Early outdated,PPO | Enhanced 25D,Early outdated,False,100,97
+Early outdated,Guard-only (corrected),Early accurate,True,100,100
+Late accurate,DQN | Trained 7D,Late accurate,False,100,64
+Late accurate,DQN | Enhanced 25D,Late accurate,False,100,100
+Late accurate,QR-DQN | Trained 7D,Late accurate,False,100,66
+Late accurate,QR-DQN | Enhanced 25D,Late accurate,False,100,98
+Late accurate,PPO | Trained 7D,Late accurate,False,100,98
+Late accurate,PPO | Enhanced 25D,Late accurate,False,100,97
+Late accurate,Guard-only (corrected),Late accurate,False,100,100
+Late outdated,DQN | Trained 7D,Late accurate,True,100,64
+Late outdated,DQN | Enhanced 25D,Late outdated,False,100,100
+Late outdated,QR-DQN | Trained 7D,Late accurate,True,100,66
+Late outdated,QR-DQN | Enhanced 25D,Late outdated,False,100,98
+Late outdated,PPO | Trained 7D,Late accurate,True,100,98
+Late outdated,PPO | Enhanced 25D,Late outdated,False,100,97
+Late outdated,Guard-only (corrected),Late accurate,True,100,100
+No spread,DQN | Trained 7D,No spread,False,100,58
+No spread,DQN | Enhanced 25D,No spread,False,100,100
+No spread,QR-DQN | Trained 7D,No spread,False,100,59
+No spread,QR-DQN | Enhanced 25D,No spread,False,100,98
+No spread,PPO | Trained 7D,No spread,False,100,98
+No spread,PPO | Enhanced 25D,No spread,False,100,97
+No spread,Guard-only (corrected),No spread,False,100,100
+Low density 8%,DQN | Trained 7D,Low density 8%,False,100,71
+Low density 8%,DQN | Enhanced 25D,Low density 8%,False,100,100
+Low density 8%,QR-DQN | Trained 7D,Low density 8%,False,100,73
+Low density 8%,QR-DQN | Enhanced 25D,Low density 8%,False,100,93
+Low density 8%,PPO | Trained 7D,Low density 8%,False,100,96
+Low density 8%,PPO | Enhanced 25D,Low density 8%,False,100,100
+Low density 8%,Guard-only (corrected),Low density 8%,False,100,100
+High density 18%,DQN | Trained 7D,High density 18%,False,100,44
+High density 18%,DQN | Enhanced 25D,High density 18%,False,100,95
+High density 18%,QR-DQN | Trained 7D,High density 18%,False,100,46
+High density 18%,QR-DQN | Enhanced 25D,High density 18%,False,100,93
+High density 18%,PPO | Trained 7D,High density 18%,False,100,86
+High density 18%,PPO | Enhanced 25D,High density 18%,False,100,92
+High density 18%,Guard-only (corrected),High density 18%,False,100,100

@@ -1,0 +1,5 @@
+Controller,Success (%),Timeout (%),CI low (%),CI high (%),Mean actions (all),Mean actions (success),Mean fires remaining,Mean blocked moves,Mean ineffective extinguish,Rooms with reversal,Spread onto robot
+PPO,96.0,4.0,90.16278276739264,98.4336949448152,43.13,19.92708333333333,0.15,5.68,5.93,0,4
+DQN,52.0,48.0,42.31640509017654,61.53561567991945,296.77,16.865384615384617,1.83,0.0,29.35,17,1
+QR-DQN,50.0,50.0,40.38298285901472,59.61701714098528,308.04,16.08,1.69,0.0,139.16,13,1
+Guard-only,100.0,0.0,96.30051925239981,99.99999999999999,21.78,21.78,0.0,0.0,0.0,8,0

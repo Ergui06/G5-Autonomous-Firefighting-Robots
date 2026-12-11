@@ -1,0 +1,124 @@
+{
+  "algorithms": [
+    "DQN",
+    "QR-DQN",
+    "PPO"
+  ],
+  "groups": [
+    "Frozen Baseline",
+    "Fine-tuning Control",
+    "Behaviour-aware Reward"
+  ],
+  "training_seed": 43,
+  "training_room_seed_start": 1810000000,
+  "training_budgets": {
+    "DQN": 10000,
+    "QR-DQN": 10000,
+    "PPO": 10000
+  },
+  "learning_rate_scale": 0.3333333333333333,
+  "loop_penalty": 0.03,
+  "repeated_blockage_penalty": 0.02,
+  "configurations": {
+    "DQN": {
+      "learning_rate": 9.999999999999999e-06,
+      "buffer_size": 20000,
+      "learning_starts": 100,
+      "batch_size": 32,
+      "tau": 1.0,
+      "gamma": 0.99,
+      "train_freq": 4,
+      "gradient_steps": 1,
+      "target_update_interval": 500,
+      "exploration_fraction": 0.5,
+      "exploration_initial_eps": 0.05,
+      "exploration_final_eps": 0.05,
+      "max_grad_norm": 10.0
+    },
+    "QR-DQN": {
+      "learning_rate": 9.999999999999999e-06,
+      "buffer_size": 20000,
+      "learning_starts": 100,
+      "batch_size": 32,
+      "tau": 1.0,
+      "gamma": 0.99,
+      "train_freq": 4,
+      "gradient_steps": 1,
+      "target_update_interval": 500,
+      "exploration_fraction": 0.5,
+      "exploration_initial_eps": 0.05,
+      "exploration_final_eps": 0.05,
+      "max_grad_norm": 10.0
+    },
+    "PPO": {
+      "learning_rate": 9.999999999999999e-05,
+      "n_steps": 1000,
+      "batch_size": 50,
+      "n_epochs": 10,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_range": 0.2,
+      "ent_coef": 0.0,
+      "vf_coef": 0.5,
+      "max_grad_norm": 0.5
+    }
+  },
+  "frozen_archives": {
+    "DQN": {
+      "path": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101F_clean_package_20261208T151536_205509Z/Models/DQN_Enhanced_25D/policy_weights.pt",
+      "sha256": "32923edcf2512f50c712593cd3ab7888c5833c3b6b7a8fb0d016aef584d84348"
+    },
+    "QR-DQN": {
+      "path": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101F_clean_package_20261208T151536_205509Z/Models/QR-DQN_Enhanced_25D/policy_weights.pt",
+      "sha256": "92e20ae2e690c6467bc636ae38f85b1414663b539b4da41aa85a9f7b143b43e3"
+    },
+    "PPO": {
+      "path": "/content/drive/MyDrive/ML_G5/v2_5x5_20261204T084101_693090Z/step101F_clean_package_20261208T151536_205509Z/Models/PPO_Enhanced_25D/policy_weights.pt",
+      "sha256": "e817e420c24637f8ba3fe6bfcbd70c984ded5191704a283faa918d9c94276967"
+    }
+  },
+  "screening_seeds": [
+    1811000000,
+    1811000001,
+    1811000002,
+    1811000003,
+    1811000004,
+    1811000005,
+    1811000006,
+    1811000007,
+    1811000008,
+    1811000009,
+    1811000010,
+    1811000011,
+    1811000012,
+    1811000013,
+    1811000014,
+    1811000015,
+    1811000016,
+    1811000017,
+    1811000018,
+    1811000019,
+    1811000020,
+    1811000021,
+    1811000022,
+    1811000023,
+    1811000024,
+    1811000025,
+    1811000026,
+    1811000027,
+    1811000028,
+    1811000029
+  ],
+  "diagnostic_seeds": [
+    1300001,
+    1300012,
+    1300014,
+    1300020,
+    1300026
+  ],
+  "training_environment": "Advanced",
+  "evaluation_reward": "Original reward",
+  "checkpoint_selection": "Final checkpoint only",
+  "training_runs_per_group": 1,
+  "production_model_replacement": false
+}

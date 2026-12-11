@@ -1,0 +1,4 @@
+Controller,forward,turn_left,turn_right,stop,extinguish,backward,Total actions,Stop frequency (%),Rooms using Stop,Successful rooms using Stop
+DQN | Enhanced 25D,347,124,105,10,126,1514,2226,0.44923629829290207,4,3
+QR-DQN | Enhanced 25D,575,180,4,0,118,578,1455,0.0,0,0
+PPO | Enhanced 25D,2267,54,64,0,91,0,2476,0.0,0,0
