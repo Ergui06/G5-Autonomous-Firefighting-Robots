@@ -2,7 +2,7 @@ streamlit
 gymnasium==1.4.0
 stable-baselines3==2.9.2
 sb3-contrib==2.9.2
-torch
+torch==2.15.0
 numpy
 pandas
 matplotlib
